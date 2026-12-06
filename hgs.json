@@ -1,0 +1,10 @@
+{
+  "validFrom": "1 Temmuz 2026",
+  "items": [
+    { "name": "Osmangazi Köprüsü", "price": 1170 },
+    { "name": "1915 Çanakkale Köprüsü", "price": 1170 },
+    { "name": "Yavuz Sultan Selim Köprüsü", "price": 110 },
+    { "name": "15 Temmuz Şehitler Köprüsü", "price": 59, "note": "Avrupa → Asya yönünde ücretli" },
+    { "name": "Fatih Sultan Mehmet Köprüsü", "price": 59, "note": "Avrupa → Asya yönünde ücretli" }
+  ]
+}
