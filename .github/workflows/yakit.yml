@@ -2,7 +2,7 @@ name: Yakıt fiyatları
 
 on:
   schedule:
-    - cron: "17 4 * * *"   # Her gün 07:17 (Türkiye saati)
+        - cron: "7 */2 * * *"   # 2 saatte bir
   workflow_dispatch:        # Actions sekmesinden elle çalıştırmak için
 
 permissions:
