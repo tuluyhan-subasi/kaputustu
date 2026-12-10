@@ -2,7 +2,7 @@
 Kaput Üstü – günlük akaryakıt fiyatları.
 
 GitHub Actions her sabah bu betiği çalıştırır:
-  1. Her il için Opet ve Petrol Ofisi'nin sitelerinde yayınladığı pompa fiyatlarını çeker.
+  1. Her il için Opet, Petrol Ofisi, Shell ve Aytemiz'in sitelerinde yayınladığı pompa fiyatlarını çeker.
   2. Benzin (kurşunsuz 95), motorin ve LPG için il fiyatını (ilçelerin ortancası) hesaplar.
   3. Sonucu depodaki yakit.json dosyasına yazar. Uygulama sadece bu dosyayı okur.
 
@@ -192,6 +192,84 @@ def petrol_ofisi(plate: int) -> dict:
 SOURCES = [("Opet", opet), ("Petrol Ofisi", petrol_ofisi)]
 
 
+# Tüm Türkiye'yi tek seferde veren kaynaklar: {plaka: {benzin, motorin, lpg}}
+
+SHELL_CODES = {"37": "benzin", "34": "motorin", "5": "lpg"}
+
+
+def shell_parse(body: str) -> dict:
+    data = json.loads(body)
+    result = {}
+    for group in data.get("groups", []):
+        try:
+            plate = int(str(group.get("cityCode", "")).strip())
+        except ValueError:
+            continue
+        if plate not in ILLER:
+            continue
+        found: dict = {}
+        for county in group.get("counties", []):
+            for code, value in (county.get("prices") or {}).items():
+                kind = SHELL_CODES.get(str(code).strip())
+                v = to_float(value)
+                if kind and v is not None and plausible(v):
+                    found.setdefault(kind, []).append(v)
+        if found:
+            result[plate] = {k: statistics.median(v) for k, v in found.items()}
+    return result
+
+
+def shell_all() -> dict:
+    status, body = fetch("https://pompafiyat.turkiyeshell.com/api/Public/prices", "application/json",
+                         "https://pompafiyat.turkiyeshell.com/")
+    save_debug("shell.txt", f"HTTP {status}\n{body[:3000]}")
+    if status != 200:
+        return {}
+    try:
+        return shell_parse(body)
+    except ValueError:
+        return {}
+
+
+SLUG_TO_PLATE = {ascii_slug(name): plate for plate, name in ILLER.items()}
+
+
+def aytemiz_parse(page: str, columns: dict) -> dict:
+    """Satır: <a href=".../<il>-...">İl</a><td>fiyat<td>fiyat... columns: {sütun sırası: tür}"""
+    result: dict = {}
+    for row in re.split(r"<tr[^>]*>", page, flags=re.I):
+        m = re.search(r'href="[^"]*/([a-z0-9-]+?)-(?:benzin|lpg|motorin)-fiyati', row)
+        if not m:
+            continue
+        plate = SLUG_TO_PLATE.get(m.group(1))
+        if not plate:
+            continue
+        cells = re.findall(r"<td[^>]*>\s*(\d{1,3},\d{2})", row)
+        for index, kind in columns.items():
+            if index < len(cells):
+                v = float(cells[index].replace(",", "."))
+                if plausible(v):
+                    result.setdefault(plate, {})[kind] = v
+    return result
+
+
+def aytemiz_all() -> dict:
+    base = "https://www.aytemiz.com.tr/akaryakit-fiyatlari/"
+    result: dict = {}
+    status, body = fetch(base + "benzin-fiyatlari", "text/html", base)
+    save_debug("aytemiz.txt", f"HTTP {status}\n{body[:3000]}")
+    if status == 200:
+        result = aytemiz_parse(body, {0: "benzin", 1: "motorin"})
+    status, body = fetch(base + "lpg-fiyatlari", "text/html", base)
+    if status == 200:
+        for plate, prices in aytemiz_parse(body, {0: "lpg"}).items():
+            result.setdefault(plate, {}).update(prices)
+    return result
+
+
+BULK_SOURCES = [("Shell", shell_all), ("Aytemiz", aytemiz_all)]
+
+
 # ---------------------------------------------------------------- ana akış
 
 def main() -> None:
@@ -202,36 +280,75 @@ def main() -> None:
     except (OSError, ValueError):
         previous = {}
 
+    bulk = {}
+    for source_name, func in BULK_SOURCES:
+        try:
+            bulk[source_name] = func()
+        except Exception as e:
+            bulk[source_name] = {}
+            print(f"{source_name} hata: {e}")
+        print(f"{source_name}: {len(bulk[source_name])} il")
+
     provinces = {}
     report = []
     for plate, name in ILLER.items():
         entry = {"ad": name, "tarih": today}
         sources = {}
+        brands = {}
         for source_name, func in SOURCES:
             try:
                 prices = func(plate)
             except Exception as e:
                 report.append(f"{plate} {source_name} hata: {e}")
                 prices = {}
-            for kind in ("benzin", "motorin", "lpg"):
-                if kind not in entry and kind in prices:
-                    entry[kind] = round(prices[kind], 2)
-                    sources[kind] = source_name
+            if prices:
+                brands[source_name] = prices
             time.sleep(0.4)  # sitelere yük bindirmemek için
+        for source_name, data in bulk.items():
+            if data.get(plate):
+                brands[source_name] = data[plate]
 
+        # Eski alanlar (uygulamanın 1.1 sürümü bunları okur): Opet > PO > Shell > Aytemiz
+        for source_name in ("Opet", "Petrol Ofisi", "Shell", "Aytemiz"):
+            for kind in ("benzin", "motorin", "lpg"):
+                if kind not in entry and kind in brands.get(source_name, {}):
+                    entry[kind] = round(brands[source_name][kind], 2)
+                    sources[kind] = source_name
+
+        old = previous.get(str(plate)) or {}
         if not any(k in entry for k in ("benzin", "motorin", "lpg")):
-            old = previous.get(str(plate))
             if old:
                 provinces[str(plate)] = old  # bugün alınamadı: dünkü değer kalsın
             report.append(f"{plate} {name}: veri yok")
             continue
         entry["kaynak"] = sources
+
+        # Marka marka fiyatlar ve değişim için bir önceki farklı değer
+        old_brands = old.get("markalar", {})
+        old_prev = old.get("onceki", {})
+        markalar, onceki = {}, {}
+        for brand, prices in brands.items():
+            markalar[brand] = {k: round(v, 2) for k, v in prices.items() if k in ("benzin", "motorin", "lpg")}
+            for kind, value in markalar[brand].items():
+                before = old_brands.get(brand, {}).get(kind)
+                if before is not None and abs(before - value) >= 0.005:
+                    onceki.setdefault(brand, {})[kind] = before
+                elif kind in old_prev.get(brand, {}):
+                    onceki.setdefault(brand, {})[kind] = old_prev[brand][kind]
+        # Bugün alınamayan marka: dünkü değeri tarihiyle kalsın
+        for brand, prices in old_brands.items():
+            if brand not in markalar:
+                markalar[brand] = dict(prices, eski=prices.get("eski") or old.get("tarih"))
+        entry["markalar"] = markalar
+        if onceki:
+            entry["onceki"] = onceki
         provinces[str(plate)] = entry
-        report.append(f"{plate} {name}: " + ", ".join(f"{k}={entry.get(k)}" for k in ("benzin", "motorin", "lpg")))
+        report.append(f"{plate} {name}: " + ", ".join(f"{k}={entry.get(k)}" for k in ("benzin", "motorin", "lpg"))
+                      + " | " + ", ".join(sorted(brands)))
 
     out = {
         "guncelleme": dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
-        "aciklama": "İl ortalaması (ilçelerin ortancası), TL/litre. Benzin: kurşunsuz 95, motorin: standart, LPG: otogaz.",
+        "aciklama": "İl ortalaması (ilçelerin ortancası), TL/litre. Benzin: kurşunsuz 95, motorin: standart, LPG: otogaz. markalar: şirket şirket il fiyatı; onceki: bir önceki farklı değer; eski: o markanın son alınabildiği tarih.",
         "iller": provinces,
     }
     with open(OUT, "w", encoding="utf-8") as f:
