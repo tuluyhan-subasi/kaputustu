@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-10T10:20:21Z",
+ "guncelleme": "2026-12-10T10:29:37Z",
  "aciklama": "İl ortalaması (ilçelerin ortancası), TL/litre. Benzin: kurşunsuz 95, motorin: standart, LPG: otogaz. markalar: şirket şirket il fiyatı; onceki: bir önceki farklı değer; eski: o markanın son alınabildiği tarih.",
  "iller": {
   "1": {
@@ -2673,6 +2673,80 @@
      "lpg": 46.49
     }
    }
+  }
+ },
+ "sarj": {
+  "ZES": {
+   "ac": [
+    10.99,
+    10.99
+   ],
+   "dc": [
+    12.99,
+    16.49
+   ],
+   "tarih": "2026-12-10",
+   "kaynak": "https://zes.net/tr/fiyatlandirma"
+  },
+  "Trugo": {
+   "ac": [
+    9.95,
+    9.95
+   ],
+   "dc": [
+    12.0,
+    14.98
+   ],
+   "tarih": "2026-12-10",
+   "kaynak": "https://www.trugo.com.tr/price"
+  },
+  "OtoPriz": {
+   "ac": [
+    7.92,
+    9.9
+   ],
+   "dc": [
+    9.73,
+    13.9
+   ],
+   "tarih": "2026-12-10",
+   "kaynak": "https://otopriz.com.tr/uyelik-ve-tarifeler"
+  },
+  "Aksa Şarj": {
+   "ac": [
+    9.9,
+    10.9
+   ],
+   "dc": [
+    11.99,
+    13.99
+   ],
+   "tarih": "2026-12-10",
+   "kaynak": "https://www.aksasarj.com.tr/ucretler"
+  },
+  "WAT Mobilite": {
+   "ac": [
+    9.99,
+    10.99
+   ],
+   "dc": [
+    11.99,
+    14.49
+   ],
+   "tarih": "2026-12-10",
+   "kaynak": "https://www.watmobilite.com/cozumler/kamusal-alanlar"
+  },
+  "Toger": {
+   "ac": [
+    9.9,
+    9.9
+   ],
+   "dc": [
+    13.39,
+    13.39
+   ],
+   "tarih": "2026-12-10",
+   "kaynak": "https://www.toger.co/"
   }
  }
 }
