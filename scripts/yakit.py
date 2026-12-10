@@ -270,15 +270,84 @@ def aytemiz_all() -> dict:
 BULK_SOURCES = [("Shell", shell_all), ("Aytemiz", aytemiz_all)]
 
 
+# ---------------------------------------------------------------- şarj (elektrik)
+# Şarj şirketlerinin kendi sitelerindeki kWh fiyatları (Türkiye geneli, KDV dahil).
+# Siteler fiyatı çoğu zaman aralık olarak verir ("9,90 - 10,90"): en düşük ve en yüksek saklanır.
+# (şirket, adres, [(etiket, tür)]): etiketten sonraki ilk fiyatlar o türe aittir.
+CHARGERS = [
+    ("ZES", "https://zes.net/tr/fiyatlandirma", [(r"Fiyatlandırma AC", "ac"), (r"DC-1", "dc")]),
+    ("Trugo", "https://www.trugo.com.tr/price", [(r"AC cihazlar için", "ac"), (r"DC cihazlar için", "dc")]),
+    ("OtoPriz", "https://otopriz.com.tr/uyelik-ve-tarifeler", [(r"AC Şarj Tarifeleri", "ac"), (r"DC Şarj Tarifeleri", "dc")]),
+    ("Aksa Şarj", "https://www.aksasarj.com.tr/ucretler", [(r"Ücretler AC", "ac"), (r"TL / kWh DC", "dc")]),
+    ("WAT Mobilite", "https://www.watmobilite.com/cozumler/kamusal-alanlar", [(r"AC Tarife AC:", "ac"), (r"DC Tarife DC:", "dc")]),
+    ("Toger", "https://www.toger.co/", [(r"AC Sarj", "ac"), (r"DC Sarj", "dc")]),
+]
+
+
+def page_text(body: str) -> str:
+    body = re.sub(r"<script.*?</script>|<style.*?</style>", " ", body, flags=re.S | re.I)
+    text = html.unescape(re.sub(r"<[^>]+>", " ", body))
+    return re.sub(r"\s+", " ", text)
+
+
+def charger_prices(text: str, labels: list) -> dict:
+    result = {}
+    for label, kind in labels:
+        m = re.search(label, text)
+        if not m:
+            continue
+        window = text[m.end(): m.end() + 220]
+        # Bir sonraki etikete kadar (AC fiyatı DC'ninkine karışmasın)
+        for other, other_kind in labels:
+            if other_kind != kind:
+                n = re.search(other, window)
+                if n:
+                    window = window[: n.start()]
+        values = [float(v.replace(",", ".")) for v in re.findall(r"(?<![\d.,])(\d{1,2}[.,]\d{2})(?![.,]?\d)", window)]
+        values = [v for v in values if 3 <= v <= 40]
+        if values:
+            result[kind] = [min(values), max(values)]
+    return result
+
+
+def chargers_all(previous: dict, today: str) -> dict:
+    out = {}
+    for name, url, labels in CHARGERS:
+        status, body = fetch(url, "text/html", url)
+        prices = charger_prices(page_text(body), labels) if status == 200 else {}
+        old = previous.get(name)
+        if prices.get("ac") or prices.get("dc"):
+            entry = {"ac": prices.get("ac"), "dc": prices.get("dc"), "tarih": today, "kaynak": url}
+            if old:
+                if old.get("ac") and old.get("ac") != entry["ac"] and entry["ac"]:
+                    entry["onceki_ac"] = old["ac"][0]
+                elif old.get("onceki_ac"):
+                    entry["onceki_ac"] = old["onceki_ac"]
+                if old.get("dc") and old.get("dc") != entry["dc"] and entry["dc"]:
+                    entry["onceki_dc"] = old["dc"][0]
+                elif old.get("onceki_dc"):
+                    entry["onceki_dc"] = old["onceki_dc"]
+            out[name] = entry
+            print(f"Şarj {name}: AC {entry['ac']} DC {entry['dc']}")
+        elif old:
+            out[name] = old  # bugün alınamadı: eski fiyat tarihiyle kalsın
+            print(f"Şarj {name}: alınamadı (HTTP {status}), eski değer")
+        else:
+            print(f"Şarj {name}: alınamadı (HTTP {status})")
+        time.sleep(0.4)
+    return out
+
+
 # ---------------------------------------------------------------- ana akış
 
 def main() -> None:
     today = dt.datetime.now(dt.timezone(dt.timedelta(hours=3))).date().isoformat()
     try:
         with open(OUT, encoding="utf-8") as f:
-            previous = json.load(f).get("iller", {})
+            previous_file = json.load(f)
     except (OSError, ValueError):
-        previous = {}
+        previous_file = {}
+    previous = previous_file.get("iller", {})
 
     bulk = {}
     for source_name, func in BULK_SOURCES:
@@ -350,6 +419,7 @@ def main() -> None:
         "guncelleme": dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
         "aciklama": "İl ortalaması (ilçelerin ortancası), TL/litre. Benzin: kurşunsuz 95, motorin: standart, LPG: otogaz. markalar: şirket şirket il fiyatı; onceki: bir önceki farklı değer; eski: o markanın son alınabildiği tarih.",
         "iller": provinces,
+        "sarj": chargers_all(previous_file.get("sarj", {}), today),
     }
     with open(OUT, "w", encoding="utf-8") as f:
         json.dump(out, f, ensure_ascii=False, indent=1)
