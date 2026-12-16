@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-16T05:54:05Z",
+ "guncelleme": "2026-12-16T17:03:21Z",
  "aciklama": "İl ortalaması (ilçelerin ortancası), TL/litre. Benzin: kurşunsuz 95, motorin: standart, LPG: otogaz. markalar: şirket şirket il fiyatı; onceki: bir önceki farklı değer; eski: o markanın son alınabildiği tarih.",
  "iller": {
   "1": {
@@ -4015,7 +4015,7 @@
     12.99,
     16.49
    ],
-   "tarih": "2026-12-15",
+   "tarih": "2026-12-16",
    "kaynak": "https://zes.net/tr/fiyatlandirma"
   },
   "Trugo": {
