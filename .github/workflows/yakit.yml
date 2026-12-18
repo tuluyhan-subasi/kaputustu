@@ -19,8 +19,16 @@ jobs:
         with:
           python-version: "3.12"
 
+      - name: Önceki kaydı sakla
+        run: git show HEAD:yakit.json > "$RUNNER_TEMP/onceki.json" || echo "{}" > "$RUNNER_TEMP/onceki.json"
+
       - name: Fiyatları çek
         run: python scripts/yakit.py
+
+      # Bozuk veri (eksik il, mantıksız fiyat, ani sıçrama) bulunursa iş burada durur,
+      # yakit.json kaydedilmez ve uygulama bir önceki doğru veriyi göstermeye devam eder.
+      - name: Veriyi kontrol et
+        run: python scripts/yakit_kontrol.py yakit.json "$RUNNER_TEMP/onceki.json"
 
       - name: Kaydet
         run: |
