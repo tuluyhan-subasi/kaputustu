@@ -1,12 +1,12 @@
 {
- "guncelleme": "2026-12-21T14:55:01Z",
+ "guncelleme": "2026-12-21T22:58:05Z",
  "aciklama": "İl ortalaması (ilçelerin ortancası), TL/litre. Benzin: kurşunsuz 95, motorin: standart, LPG: otogaz. markalar: şirket şirket il fiyatı; onceki: bir önceki farklı değer; eski: o markanın son alınabildiği tarih.",
  "iller": {
   "1": {
    "ad": "Adana",
-   "tarih": "2026-12-21",
-   "benzin": 76.78,
-   "motorin": 87.85,
+   "tarih": "2026-12-22",
+   "benzin": 76.88,
+   "motorin": 91.09,
    "lpg": 46.91,
    "kaynak": {
     "benzin": "Opet",
@@ -15,12 +15,12 @@
    },
    "markalar": {
     "Opet": {
-     "benzin": 76.78,
-     "motorin": 87.85
+     "benzin": 76.88,
+     "motorin": 91.09
     },
     "Petrol Ofisi": {
      "benzin": 76.8,
-     "motorin": 87.9,
+     "motorin": 91.1,
      "lpg": 46.91
     },
     "Shell": {
@@ -30,18 +30,18 @@
     },
     "Aytemiz": {
      "benzin": 76.76,
-     "motorin": 87.83,
+     "motorin": 91.02,
      "lpg": 46.98
     }
    },
    "onceki": {
     "Opet": {
-     "benzin": 76.65,
-     "motorin": 87.75
+     "benzin": 76.78,
+     "motorin": 87.85
     },
     "Petrol Ofisi": {
      "benzin": 76.7,
-     "motorin": 87.8
+     "motorin": 87.9
     },
     "Shell": {
      "motorin": 87.8,
@@ -49,16 +49,16 @@
     },
     "Aytemiz": {
      "benzin": 64.86,
-     "motorin": 67.17,
+     "motorin": 87.83,
      "lpg": 32.33
     }
    }
   },
   "2": {
    "ad": "Adıyaman",
-   "tarih": "2026-12-21",
-   "benzin": 77.13,
-   "motorin": 88.22,
+   "tarih": "2026-12-22",
+   "benzin": 77.23,
+   "motorin": 91.45,
    "lpg": 47.14,
    "kaynak": {
     "benzin": "Opet",
@@ -67,12 +67,12 @@
    },
    "markalar": {
     "Opet": {
-     "benzin": 77.13,
-     "motorin": 88.22
+     "benzin": 77.23,
+     "motorin": 91.45
     },
     "Petrol Ofisi": {
      "benzin": 77.2,
-     "motorin": 88.3,
+     "motorin": 91.5,
      "lpg": 47.14
     },
     "Shell": {
@@ -82,18 +82,18 @@
     },
     "Aytemiz": {
      "benzin": 77.1,
-     "motorin": 88.2,
+     "motorin": 91.42,
      "lpg": 47.26
     }
    },
    "onceki": {
     "Opet": {
-     "benzin": 77.0,
-     "motorin": 88.12
+     "benzin": 77.13,
+     "motorin": 88.22
     },
     "Petrol Ofisi": {
      "benzin": 77.1,
-     "motorin": 88.2
+     "motorin": 88.3
     },
     "Shell": {
      "motorin": 88.1,
@@ -101,16 +101,16 @@
     },
     "Aytemiz": {
      "benzin": 65.2,
-     "motorin": 67.54,
+     "motorin": 88.2,
      "lpg": 32.51
     }
    }
   },
   "3": {
    "ad": "Afyonkarahisar",
-   "tarih": "2026-12-21",
-   "benzin": 77.06,
-   "motorin": 88.27,
+   "tarih": "2026-12-22",
+   "benzin": 77.16,
+   "motorin": 91.51,
    "lpg": 46.5,
    "kaynak": {
     "benzin": "Opet",
@@ -119,12 +119,12 @@
    },
    "markalar": {
     "Opet": {
-     "benzin": 77.06,
-     "motorin": 88.27
+     "benzin": 77.16,
+     "motorin": 91.51
     },
     "Petrol Ofisi": {
      "benzin": 77.1,
-     "motorin": 88.3,
+     "motorin": 91.5,
      "lpg": 46.5
     },
     "Shell": {
@@ -134,14 +134,17 @@
     },
     "Aytemiz": {
      "benzin": 77.03,
-     "motorin": 88.25,
+     "motorin": 91.42,
      "lpg": 46.85
     }
    },
    "onceki": {
     "Opet": {
-     "benzin": 76.93,
-     "motorin": 88.17
+     "benzin": 77.06,
+     "motorin": 88.27
+    },
+    "Petrol Ofisi": {
+     "motorin": 88.3
     },
     "Shell": {
      "motorin": 88.2,
@@ -149,16 +152,16 @@
     },
     "Aytemiz": {
      "benzin": 65.08,
-     "motorin": 67.53,
+     "motorin": 88.25,
      "lpg": 32.0
     }
    }
   },
   "4": {
    "ad": "Ağrı",
-   "tarih": "2026-12-21",
-   "benzin": 77.51,
-   "motorin": 88.59,
+   "tarih": "2026-12-22",
+   "benzin": 77.61,
+   "motorin": 91.83,
    "lpg": 48.49,
    "kaynak": {
     "benzin": "Opet",
@@ -167,12 +170,12 @@
    },
    "markalar": {
     "Opet": {
-     "benzin": 77.51,
-     "motorin": 88.59
+     "benzin": 77.61,
+     "motorin": 91.83
     },
     "Petrol Ofisi": {
      "benzin": 77.6,
-     "motorin": 88.7,
+     "motorin": 91.9,
      "lpg": 48.49
     },
     "Shell": {
@@ -182,18 +185,18 @@
     },
     "Aytemiz": {
      "benzin": 77.47,
-     "motorin": 88.57,
+     "motorin": 91.82,
      "lpg": 48.65
     }
    },
    "onceki": {
     "Opet": {
-     "benzin": 77.38,
-     "motorin": 88.49
+     "benzin": 77.51,
+     "motorin": 88.59
     },
     "Petrol Ofisi": {
      "benzin": 77.5,
-     "motorin": 88.6
+     "motorin": 88.7
     },
     "Shell": {
      "motorin": 88.5,
@@ -201,16 +204,16 @@
     },
     "Aytemiz": {
      "benzin": 65.35,
-     "motorin": 67.67,
+     "motorin": 88.57,
      "lpg": 33.2
     }
    }
   },
   "5": {
    "ad": "Amasya",
-   "tarih": "2026-12-21",
-   "benzin": 76.55,
-   "motorin": 87.6,
+   "tarih": "2026-12-22",
+   "benzin": 76.65,
+   "motorin": 90.84,
    "lpg": 47.09,
    "kaynak": {
     "benzin": "Opet",
@@ -219,12 +222,12 @@
    },
    "markalar": {
     "Opet": {
-     "benzin": 76.55,
-     "motorin": 87.6
+     "benzin": 76.65,
+     "motorin": 90.84
     },
     "Petrol Ofisi": {
      "benzin": 76.6,
-     "motorin": 87.7,
+     "motorin": 90.9,
      "lpg": 47.09
     },
     "Shell": {
@@ -234,18 +237,18 @@
     },
     "Aytemiz": {
      "benzin": 76.52,
-     "motorin": 87.58,
+     "motorin": 90.82,
      "lpg": 47.25
     }
    },
    "onceki": {
     "Opet": {
-     "benzin": 76.42,
-     "motorin": 87.5
+     "benzin": 76.55,
+     "motorin": 87.6
     },
     "Petrol Ofisi": {
      "benzin": 76.5,
-     "motorin": 87.6
+     "motorin": 87.7
     },
     "Shell": {
      "motorin": 87.5,
@@ -253,16 +256,16 @@
     },
     "Aytemiz": {
      "benzin": 64.62,
-     "motorin": 66.92,
+     "motorin": 87.58,
      "lpg": 32.6
     }
    }
   },
   "6": {
    "ad": "Ankara",
-   "tarih": "2026-12-21",
-   "benzin": 75.95,
-   "motorin": 87.02,
+   "tarih": "2026-12-22",
+   "benzin": 76.05,
+   "motorin": 90.26,
    "lpg": 46.59,
    "kaynak": {
     "benzin": "Opet",
@@ -271,12 +274,12 @@
    },
    "markalar": {
     "Opet": {
-     "benzin": 75.95,
-     "motorin": 87.02
+     "benzin": 76.05,
+     "motorin": 90.26
     },
     "Petrol Ofisi": {
      "benzin": 76.0,
-     "motorin": 87.1,
+     "motorin": 90.3,
      "lpg": 46.59
     },
     "Shell": {
@@ -286,18 +289,18 @@
     },
     "Aytemiz": {
      "benzin": 75.92,
-     "motorin": 87.0,
+     "motorin": 90.2,
      "lpg": 46.71
     }
    },
    "onceki": {
     "Opet": {
-     "benzin": 75.82,
-     "motorin": 86.92
+     "benzin": 75.95,
+     "motorin": 87.02
     },
     "Petrol Ofisi": {
      "benzin": 75.9,
-     "motorin": 87.0
+     "motorin": 87.1
     },
     "Shell": {
      "motorin": 87.0,
@@ -305,16 +308,16 @@
     },
     "Aytemiz": {
      "benzin": 64.02,
-     "motorin": 66.34,
+     "motorin": 87.0,
      "lpg": 32.06
     }
    }
   },
   "7": {
    "ad": "Antalya",
-   "tarih": "2026-12-21",
-   "benzin": 77.21,
-   "motorin": 88.33,
+   "tarih": "2026-12-22",
+   "benzin": 77.31,
+   "motorin": 91.57,
    "lpg": 46.7,
    "kaynak": {
     "benzin": "Opet",
@@ -323,12 +326,12 @@
    },
    "markalar": {
     "Opet": {
-     "benzin": 77.21,
-     "motorin": 88.33
+     "benzin": 77.31,
+     "motorin": 91.57
     },
     "Petrol Ofisi": {
      "benzin": 77.2,
-     "motorin": 88.4,
+     "motorin": 91.6,
      "lpg": 46.7
     },
     "Shell": {
@@ -338,18 +341,18 @@
     },
     "Aytemiz": {
      "benzin": 77.17,
-     "motorin": 88.31,
+     "motorin": 91.52,
      "lpg": 46.91
     }
    },
    "onceki": {
     "Opet": {
-     "benzin": 77.08,
-     "motorin": 88.23
+     "benzin": 77.21,
+     "motorin": 88.33
     },
     "Petrol Ofisi": {
      "benzin": 77.1,
-     "motorin": 88.3
+     "motorin": 88.4
     },
     "Shell": {
      "motorin": 88.3,
@@ -357,16 +360,16 @@
     },
     "Aytemiz": {
      "benzin": 65.24,
-     "motorin": 67.65,
+     "motorin": 88.31,
      "lpg": 32.16
     }
    }
   },
   "8": {
    "ad": "Artvin",
-   "tarih": "2026-12-21",
-   "benzin": 76.85,
-   "motorin": 87.93,
+   "tarih": "2026-12-22",
+   "benzin": 76.95,
+   "motorin": 91.17,
    "lpg": 47.99,
    "kaynak": {
     "benzin": "Opet",
@@ -375,12 +378,12 @@
    },
    "markalar": {
     "Opet": {
-     "benzin": 76.85,
-     "motorin": 87.93
+     "benzin": 76.95,
+     "motorin": 91.17
     },
     "Petrol Ofisi": {
      "benzin": 76.9,
-     "motorin": 88.0,
+     "motorin": 91.2,
      "lpg": 47.99
     },
     "Shell": {
@@ -390,18 +393,18 @@
     },
     "Aytemiz": {
      "benzin": 76.82,
-     "motorin": 87.91,
+     "motorin": 91.12,
      "lpg": 48.07
     }
    },
    "onceki": {
     "Opet": {
-     "benzin": 76.72,
-     "motorin": 87.83
+     "benzin": 76.85,
+     "motorin": 87.93
     },
     "Petrol Ofisi": {
      "benzin": 76.8,
-     "motorin": 87.9
+     "motorin": 88.0
     },
     "Shell": {
      "motorin": 87.8,
@@ -409,16 +412,16 @@
     },
     "Aytemiz": {
      "benzin": 64.92,
-     "motorin": 67.22,
+     "motorin": 87.91,
      "lpg": 33.42
     }
    }
   },
   "9": {
    "ad": "Aydın",
-   "tarih": "2026-12-21",
-   "benzin": 76.45,
-   "motorin": 87.56,
+   "tarih": "2026-12-22",
+   "benzin": 76.55,
+   "motorin": 90.8,
    "lpg": 46.6,
    "kaynak": {
     "benzin": "Opet",
@@ -427,12 +430,12 @@
    },
    "markalar": {
     "Opet": {
-     "benzin": 76.45,
-     "motorin": 87.56
+     "benzin": 76.55,
+     "motorin": 90.8
     },
     "Petrol Ofisi": {
      "benzin": 76.5,
-     "motorin": 87.6,
+     "motorin": 90.8,
      "lpg": 46.6
     },
     "Shell": {
@@ -442,18 +445,18 @@
     },
     "Aytemiz": {
      "benzin": 76.42,
-     "motorin": 87.54,
+     "motorin": 90.72,
      "lpg": 46.8
     }
    },
    "onceki": {
     "Opet": {
-     "benzin": 76.32,
-     "motorin": 87.46
+     "benzin": 76.45,
+     "motorin": 87.56
     },
     "Petrol Ofisi": {
      "benzin": 76.4,
-     "motorin": 87.5
+     "motorin": 87.6
     },
     "Shell": {
      "motorin": 87.5,
@@ -461,16 +464,16 @@
     },
     "Aytemiz": {
      "benzin": 64.52,
-     "motorin": 66.85,
+     "motorin": 87.54,
      "lpg": 32.05
     }
    }
   },
   "10": {
    "ad": "Balıkesir",
-   "tarih": "2026-12-21",
-   "benzin": 76.54,
-   "motorin": 87.64,
+   "tarih": "2026-12-22",
+   "benzin": 76.64,
+   "motorin": 90.88,
    "lpg": 46.0,
    "kaynak": {
     "benzin": "Opet",
@@ -479,12 +482,12 @@
    },
    "markalar": {
     "Opet": {
-     "benzin": 76.54,
-     "motorin": 87.64
+     "benzin": 76.64,
+     "motorin": 90.88
     },
     "Petrol Ofisi": {
      "benzin": 76.6,
-     "motorin": 87.7,
+     "motorin": 90.9,
      "lpg": 46.0
     },
     "Shell": {
@@ -494,18 +497,18 @@
     },
     "Aytemiz": {
      "benzin": 76.52,
-     "motorin": 87.63,
+     "motorin": 90.82,
      "lpg": 46.17
     }
    },
    "onceki": {
     "Opet": {
-     "benzin": 76.41,
-     "motorin": 87.54
+     "benzin": 76.54,
+     "motorin": 87.64
     },
     "Petrol Ofisi": {
      "benzin": 76.5,
-     "motorin": 87.6
+     "motorin": 87.7
     },
     "Shell": {
      "motorin": 87.6,
@@ -513,16 +516,16 @@
     },
     "Aytemiz": {
      "benzin": 64.62,
-     "motorin": 66.94,
+     "motorin": 87.63,
      "lpg": 31.62
     }
    }
   },
   "11": {
    "ad": "Bilecik",
-   "tarih": "2026-12-21",
-   "benzin": 75.92,
-   "motorin": 86.78,
+   "tarih": "2026-12-22",
+   "benzin": 76.02,
+   "motorin": 90.02,
    "lpg": 45.9,
    "kaynak": {
     "benzin": "Opet",
@@ -531,12 +534,12 @@
    },
    "markalar": {
     "Opet": {
-     "benzin": 75.92,
-     "motorin": 86.78
+     "benzin": 76.02,
+     "motorin": 90.02
     },
     "Petrol Ofisi": {
      "benzin": 76.0,
-     "motorin": 86.9,
+     "motorin": 90.1,
      "lpg": 45.9
     },
     "Shell": {
@@ -546,18 +549,18 @@
     },
     "Aytemiz": {
      "benzin": 75.89,
-     "motorin": 86.75,
+     "motorin": 90.02,
      "lpg": 46.04
     }
    },
    "onceki": {
     "Opet": {
-     "benzin": 75.79,
-     "motorin": 86.68
+     "benzin": 75.92,
+     "motorin": 86.78
     },
     "Petrol Ofisi": {
      "benzin": 75.9,
-     "motorin": 86.8
+     "motorin": 86.9
     },
     "Shell": {
      "motorin": 86.7,
@@ -565,16 +568,16 @@
     },
     "Aytemiz": {
      "benzin": 63.99,
-     "motorin": 66.09,
+     "motorin": 86.75,
      "lpg": 31.49
     }
    }
   },
   "12": {
    "ad": "Bingöl",
-   "tarih": "2026-12-21",
-   "benzin": 77.51,
-   "motorin": 88.69,
+   "tarih": "2026-12-22",
+   "benzin": 77.61,
+   "motorin": 91.93,
    "lpg": 47.59,
    "kaynak": {
     "benzin": "Opet",
@@ -583,12 +586,12 @@
    },
    "markalar": {
     "Opet": {
-     "benzin": 77.51,
-     "motorin": 88.69
+     "benzin": 77.61,
+     "motorin": 91.93
     },
     "Petrol Ofisi": {
      "benzin": 77.6,
-     "motorin": 88.8,
+     "motorin": 92.0,
      "lpg": 47.59
     },
     "Shell": {
@@ -598,18 +601,18 @@
     },
     "Aytemiz": {
      "benzin": 77.49,
-     "motorin": 88.67,
+     "motorin": 91.92,
      "lpg": 47.82
     }
    },
    "onceki": {
     "Opet": {
-     "benzin": 77.38,
-     "motorin": 88.59
+     "benzin": 77.51,
+     "motorin": 88.69
     },
     "Petrol Ofisi": {
      "benzin": 77.5,
-     "motorin": 88.7
+     "motorin": 88.8
     },
     "Shell": {
      "motorin": 88.6,
@@ -617,16 +620,16 @@
     },
     "Aytemiz": {
      "benzin": 65.52,
-     "motorin": 67.98,
+     "motorin": 88.67,
      "lpg": 32.77
     }
    }
   },
   "13": {
    "ad": "Bitlis",
-   "tarih": "2026-12-21",
-   "benzin": 77.56,
-   "motorin": 88.76,
+   "tarih": "2026-12-22",
+   "benzin": 77.66,
+   "motorin": 92.0,
    "lpg": 47.21,
    "kaynak": {
     "benzin": "Opet",
@@ -635,12 +638,12 @@
    },
    "markalar": {
     "Opet": {
-     "benzin": 77.56,
-     "motorin": 88.76
+     "benzin": 77.66,
+     "motorin": 92.0
     },
     "Petrol Ofisi": {
      "benzin": 77.7,
-     "motorin": 88.8,
+     "motorin": 92.0,
      "lpg": 47.21
     },
     "Shell": {
@@ -650,18 +653,18 @@
     },
     "Aytemiz": {
      "benzin": 77.54,
-     "motorin": 88.73,
+     "motorin": 91.92,
      "lpg": 47.45
     }
    },
    "onceki": {
     "Opet": {
-     "benzin": 77.44,
-     "motorin": 88.66
+     "benzin": 77.56,
+     "motorin": 88.76
     },
     "Petrol Ofisi": {
      "benzin": 77.6,
-     "motorin": 88.7
+     "motorin": 88.8
     },
     "Shell": {
      "motorin": 88.7,
@@ -669,16 +672,16 @@
     },
     "Aytemiz": {
      "benzin": 65.61,
-     "motorin": 68.07,
+     "motorin": 88.73,
      "lpg": 32.6
     }
    }
   },
   "14": {
    "ad": "Bolu",
-   "tarih": "2026-12-21",
-   "benzin": 76.04,
-   "motorin": 86.88,
+   "tarih": "2026-12-22",
+   "benzin": 76.14,
+   "motorin": 90.12,
    "lpg": 46.29,
    "kaynak": {
     "benzin": "Opet",
@@ -687,12 +690,12 @@
    },
    "markalar": {
     "Opet": {
-     "benzin": 76.04,
-     "motorin": 86.88
+     "benzin": 76.14,
+     "motorin": 90.12
     },
     "Petrol Ofisi": {
      "benzin": 76.0,
-     "motorin": 86.9,
+     "motorin": 90.1,
      "lpg": 46.29
     },
     "Shell": {
@@ -702,18 +705,18 @@
     },
     "Aytemiz": {
      "benzin": 76.01,
-     "motorin": 86.87,
+     "motorin": 90.02,
      "lpg": 46.46
     }
    },
    "onceki": {
     "Opet": {
-     "benzin": 75.91,
-     "motorin": 86.78
+     "benzin": 76.04,
+     "motorin": 86.88
     },
     "Petrol Ofisi": {
      "benzin": 75.9,
-     "motorin": 86.8
+     "motorin": 86.9
     },
     "Shell": {
      "motorin": 86.8,
@@ -721,16 +724,16 @@
     },
     "Aytemiz": {
      "benzin": 64.11,
-     "motorin": 66.21,
+     "motorin": 86.87,
      "lpg": 31.81
     }
    }
   },
   "15": {
    "ad": "Burdur",
-   "tarih": "2026-12-21",
-   "benzin": 77.0,
-   "motorin": 88.17,
+   "tarih": "2026-12-22",
+   "benzin": 77.1,
+   "motorin": 91.41,
    "lpg": 46.7,
    "kaynak": {
     "benzin": "Opet",
@@ -739,12 +742,12 @@
    },
    "markalar": {
     "Opet": {
-     "benzin": 77.0,
-     "motorin": 88.17
+     "benzin": 77.1,
+     "motorin": 91.41
     },
     "Petrol Ofisi": {
      "benzin": 77.1,
-     "motorin": 88.3,
+     "motorin": 91.5,
      "lpg": 46.7
     },
     "Shell": {
@@ -754,18 +757,18 @@
     },
     "Aytemiz": {
      "benzin": 76.98,
-     "motorin": 88.15,
+     "motorin": 91.42,
      "lpg": 46.86
     }
    },
    "onceki": {
     "Opet": {
-     "benzin": 76.87,
-     "motorin": 88.07
+     "benzin": 77.0,
+     "motorin": 88.17
     },
     "Petrol Ofisi": {
      "benzin": 77.0,
-     "motorin": 88.2
+     "motorin": 88.3
     },
     "Shell": {
      "motorin": 88.1,
@@ -773,16 +776,16 @@
     },
     "Aytemiz": {
      "benzin": 65.08,
-     "motorin": 67.49,
+     "motorin": 88.15,
      "lpg": 32.11
     }
    }
   },
   "16": {
    "ad": "Bursa",
-   "tarih": "2026-12-21",
-   "benzin": 76.03,
-   "motorin": 86.91,
+   "tarih": "2026-12-22",
+   "benzin": 76.13,
+   "motorin": 90.15,
    "lpg": 45.9,
    "kaynak": {
     "benzin": "Opet",
@@ -791,12 +794,12 @@
    },
    "markalar": {
     "Opet": {
-     "benzin": 76.03,
-     "motorin": 86.91
+     "benzin": 76.13,
+     "motorin": 90.15
     },
     "Petrol Ofisi": {
      "benzin": 76.1,
-     "motorin": 87.0,
+     "motorin": 90.2,
      "lpg": 45.9
     },
     "Shell": {
@@ -806,18 +809,18 @@
     },
     "Aytemiz": {
      "benzin": 76.01,
-     "motorin": 86.89,
+     "motorin": 90.12,
      "lpg": 46.05
     }
    },
    "onceki": {
     "Opet": {
-     "benzin": 75.9,
-     "motorin": 86.81
+     "benzin": 76.03,
+     "motorin": 86.91
     },
     "Petrol Ofisi": {
      "benzin": 76.0,
-     "motorin": 86.9
+     "motorin": 87.0
     },
     "Shell": {
      "motorin": 86.9,
@@ -825,16 +828,16 @@
     },
     "Aytemiz": {
      "benzin": 64.11,
-     "motorin": 66.23,
+     "motorin": 86.89,
      "lpg": 31.5
     }
    }
   },
   "17": {
    "ad": "Çanakkale",
-   "tarih": "2026-12-21",
-   "benzin": 76.6,
-   "motorin": 87.68,
+   "tarih": "2026-12-22",
+   "benzin": 76.7,
+   "motorin": 90.92,
    "lpg": 46.1,
    "kaynak": {
     "benzin": "Opet",
@@ -843,12 +846,12 @@
    },
    "markalar": {
     "Opet": {
-     "benzin": 76.6,
-     "motorin": 87.68
+     "benzin": 76.7,
+     "motorin": 90.92
     },
     "Petrol Ofisi": {
      "benzin": 76.6,
-     "motorin": 87.7,
+     "motorin": 90.9,
      "lpg": 46.1
     },
     "Shell": {
@@ -858,18 +861,18 @@
     },
     "Aytemiz": {
      "benzin": 76.58,
-     "motorin": 87.67,
+     "motorin": 90.82,
      "lpg": 46.38
     }
    },
    "onceki": {
     "Opet": {
-     "benzin": 76.47,
-     "motorin": 87.58
+     "benzin": 76.6,
+     "motorin": 87.68
     },
     "Petrol Ofisi": {
      "benzin": 76.5,
-     "motorin": 87.6
+     "motorin": 87.7
     },
     "Shell": {
      "motorin": 87.6,
@@ -877,16 +880,16 @@
     },
     "Aytemiz": {
      "benzin": 64.68,
-     "motorin": 66.98,
+     "motorin": 87.67,
      "lpg": 31.73
     }
    }
   },
   "18": {
    "ad": "Çankırı",
-   "tarih": "2026-12-21",
-   "benzin": 76.36,
-   "motorin": 87.44,
+   "tarih": "2026-12-22",
+   "benzin": 76.46,
+   "motorin": 90.68,
    "lpg": 46.79,
    "kaynak": {
     "benzin": "Opet",
@@ -895,12 +898,12 @@
    },
    "markalar": {
     "Opet": {
-     "benzin": 76.36,
-     "motorin": 87.44
+     "benzin": 76.46,
+     "motorin": 90.68
     },
     "Petrol Ofisi": {
      "benzin": 76.4,
-     "motorin": 87.5,
+     "motorin": 90.7,
      "lpg": 46.79
     },
     "Shell": {
@@ -910,18 +913,18 @@
     },
     "Aytemiz": {
      "benzin": 76.33,
-     "motorin": 87.41,
+     "motorin": 90.62,
      "lpg": 46.97
     }
    },
    "onceki": {
     "Opet": {
-     "benzin": 76.23,
-     "motorin": 87.34
+     "benzin": 76.36,
+     "motorin": 87.44
     },
     "Petrol Ofisi": {
      "benzin": 76.3,
-     "motorin": 87.4
+     "motorin": 87.5
     },
     "Shell": {
      "motorin": 87.4,
@@ -929,16 +932,16 @@
     },
     "Aytemiz": {
      "benzin": 64.43,
-     "motorin": 66.75,
+     "motorin": 87.41,
      "lpg": 32.22
     }
    }
   },
   "19": {
    "ad": "Çorum",
-   "tarih": "2026-12-21",
-   "benzin": 76.55,
-   "motorin": 87.6,
+   "tarih": "2026-12-22",
+   "benzin": 76.65,
+   "motorin": 90.84,
    "lpg": 46.69,
    "kaynak": {
     "benzin": "Opet",
@@ -947,12 +950,12 @@
    },
    "markalar": {
     "Opet": {
-     "benzin": 76.55,
-     "motorin": 87.6
+     "benzin": 76.65,
+     "motorin": 90.84
     },
     "Petrol Ofisi": {
-     "benzin": 76.6,
-     "motorin": 87.7,
+     "benzin": 76.7,
+     "motorin": 90.9,
      "lpg": 46.69
     },
     "Shell": {
@@ -962,18 +965,18 @@
     },
     "Aytemiz": {
      "benzin": 76.53,
-     "motorin": 87.58,
+     "motorin": 90.82,
      "lpg": 46.81
     }
    },
    "onceki": {
     "Opet": {
-     "benzin": 76.42,
-     "motorin": 87.5
+     "benzin": 76.55,
+     "motorin": 87.6
     },
     "Petrol Ofisi": {
-     "benzin": 76.5,
-     "motorin": 87.6
+     "benzin": 76.6,
+     "motorin": 87.7
     },
     "Shell": {
      "motorin": 87.5,
@@ -981,16 +984,16 @@
     },
     "Aytemiz": {
      "benzin": 64.63,
-     "motorin": 66.92,
+     "motorin": 87.58,
      "lpg": 32.16
     }
    }
   },
   "20": {
    "ad": "Denizli",
-   "tarih": "2026-12-21",
-   "benzin": 76.71,
-   "motorin": 87.84,
+   "tarih": "2026-12-22",
+   "benzin": 76.81,
+   "motorin": 91.08,
    "lpg": 46.4,
    "kaynak": {
     "benzin": "Opet",
@@ -999,12 +1002,12 @@
    },
    "markalar": {
     "Opet": {
-     "benzin": 76.71,
-     "motorin": 87.84
+     "benzin": 76.81,
+     "motorin": 91.08
     },
     "Petrol Ofisi": {
      "benzin": 76.8,
-     "motorin": 87.9,
+     "motorin": 91.1,
      "lpg": 46.4
     },
     "Shell": {
@@ -1014,18 +1017,18 @@
     },
     "Aytemiz": {
      "benzin": 76.68,
-     "motorin": 87.82,
+     "motorin": 91.02,
      "lpg": 46.48
     }
    },
    "onceki": {
     "Opet": {
-     "benzin": 76.58,
-     "motorin": 87.74
+     "benzin": 76.71,
+     "motorin": 87.84
     },
     "Petrol Ofisi": {
      "benzin": 76.7,
-     "motorin": 87.8
+     "motorin": 87.9
     },
     "Shell": {
      "motorin": 87.8,
@@ -1033,16 +1036,16 @@
     },
     "Aytemiz": {
      "benzin": 64.75,
-     "motorin": 67.13,
+     "motorin": 87.82,
      "lpg": 31.83
     }
    }
   },
   "21": {
    "ad": "Diyarbakır",
-   "tarih": "2026-12-21",
-   "benzin": 77.42,
-   "motorin": 88.6,
+   "tarih": "2026-12-22",
+   "benzin": 77.52,
+   "motorin": 91.84,
    "lpg": 47.56,
    "kaynak": {
     "benzin": "Opet",
@@ -1051,12 +1054,12 @@
    },
    "markalar": {
     "Opet": {
-     "benzin": 77.42,
-     "motorin": 88.6
+     "benzin": 77.52,
+     "motorin": 91.84
     },
     "Petrol Ofisi": {
      "benzin": 77.5,
-     "motorin": 88.7,
+     "motorin": 91.9,
      "lpg": 47.56
     },
     "Shell": {
@@ -1066,18 +1069,18 @@
     },
     "Aytemiz": {
      "benzin": 77.39,
-     "motorin": 88.58,
+     "motorin": 91.82,
      "lpg": 47.76
     }
    },
    "onceki": {
     "Opet": {
-     "benzin": 77.29,
-     "motorin": 88.5
+     "benzin": 77.42,
+     "motorin": 88.6
     },
     "Petrol Ofisi": {
      "benzin": 77.4,
-     "motorin": 88.6
+     "motorin": 88.7
     },
     "Shell": {
      "motorin": 88.5,
@@ -1085,16 +1088,16 @@
     },
     "Aytemiz": {
      "benzin": 65.49,
-     "motorin": 67.92,
+     "motorin": 88.58,
      "lpg": 32.71
     }
    }
   },
   "22": {
    "ad": "Edirne",
-   "tarih": "2026-12-21",
-   "benzin": 76.08,
-   "motorin": 87.17,
+   "tarih": "2026-12-22",
+   "benzin": 76.18,
+   "motorin": 90.41,
    "lpg": 46.6,
    "kaynak": {
     "benzin": "Opet",
@@ -1103,12 +1106,12 @@
    },
    "markalar": {
     "Opet": {
-     "benzin": 76.08,
-     "motorin": 87.17
+     "benzin": 76.18,
+     "motorin": 90.41
     },
     "Petrol Ofisi": {
      "benzin": 76.1,
-     "motorin": 87.2,
+     "motorin": 90.4,
      "lpg": 46.6
     },
     "Shell": {
@@ -1118,18 +1121,18 @@
     },
     "Aytemiz": {
      "benzin": 76.05,
-     "motorin": 87.15,
+     "motorin": 90.32,
      "lpg": 46.76
     }
    },
    "onceki": {
     "Opet": {
-     "benzin": 75.95,
-     "motorin": 87.07
+     "benzin": 76.08,
+     "motorin": 87.17
     },
     "Petrol Ofisi": {
      "benzin": 76.0,
-     "motorin": 87.1
+     "motorin": 87.2
     },
     "Shell": {
      "motorin": 87.1,
@@ -1137,16 +1140,16 @@
     },
     "Aytemiz": {
      "benzin": 64.15,
-     "motorin": 66.49,
+     "motorin": 87.15,
      "lpg": 32.21
     }
    }
   },
   "23": {
    "ad": "Elazığ",
-   "tarih": "2026-12-21",
-   "benzin": 77.6,
-   "motorin": 88.74,
+   "tarih": "2026-12-22",
+   "benzin": 77.7,
+   "motorin": 91.98,
    "lpg": 47.11,
    "kaynak": {
     "benzin": "Opet",
@@ -1155,12 +1158,12 @@
    },
    "markalar": {
     "Opet": {
-     "benzin": 77.6,
-     "motorin": 88.74
+     "benzin": 77.7,
+     "motorin": 91.98
     },
     "Petrol Ofisi": {
-     "benzin": 77.6,
-     "motorin": 88.7,
+     "benzin": 77.7,
+     "motorin": 91.9,
      "lpg": 47.11
     },
     "Shell": {
@@ -1170,18 +1173,18 @@
     },
     "Aytemiz": {
      "benzin": 77.54,
-     "motorin": 88.71,
+     "motorin": 91.82,
      "lpg": 47.27
     }
    },
    "onceki": {
     "Opet": {
-     "benzin": 77.47,
-     "motorin": 88.64
+     "benzin": 77.6,
+     "motorin": 88.74
     },
     "Petrol Ofisi": {
-     "benzin": 77.5,
-     "motorin": 88.6
+     "benzin": 77.6,
+     "motorin": 88.7
     },
     "Shell": {
      "motorin": 88.6,
@@ -1189,16 +1192,16 @@
     },
     "Aytemiz": {
      "benzin": 65.61,
-     "motorin": 68.05,
+     "motorin": 88.71,
      "lpg": 32.32
     }
    }
   },
   "24": {
    "ad": "Erzincan",
-   "tarih": "2026-12-21",
-   "benzin": 76.96,
-   "motorin": 88.05,
+   "tarih": "2026-12-22",
+   "benzin": 77.06,
+   "motorin": 91.29,
    "lpg": 47.99,
    "kaynak": {
     "benzin": "Opet",
@@ -1207,12 +1210,12 @@
    },
    "markalar": {
     "Opet": {
-     "benzin": 76.96,
-     "motorin": 88.05
+     "benzin": 77.06,
+     "motorin": 91.29
     },
     "Petrol Ofisi": {
      "benzin": 77.0,
-     "motorin": 88.1,
+     "motorin": 91.3,
      "lpg": 47.99
     },
     "Shell": {
@@ -1222,18 +1225,18 @@
     },
     "Aytemiz": {
      "benzin": 76.93,
-     "motorin": 88.03,
+     "motorin": 91.22,
      "lpg": 48.15
     }
    },
    "onceki": {
     "Opet": {
-     "benzin": 76.83,
-     "motorin": 87.95
+     "benzin": 76.96,
+     "motorin": 88.05
     },
     "Petrol Ofisi": {
      "benzin": 76.9,
-     "motorin": 88.0
+     "motorin": 88.1
     },
     "Shell": {
      "motorin": 88.0,
@@ -1241,16 +1244,16 @@
     },
     "Aytemiz": {
      "benzin": 65.03,
-     "motorin": 67.34,
+     "motorin": 88.03,
      "lpg": 32.8
     }
    }
   },
   "25": {
    "ad": "Erzurum",
-   "tarih": "2026-12-21",
-   "benzin": 77.01,
-   "motorin": 88.11,
+   "tarih": "2026-12-22",
+   "benzin": 77.11,
+   "motorin": 91.35,
    "lpg": 47.69,
    "kaynak": {
     "benzin": "Opet",
@@ -1259,12 +1262,12 @@
    },
    "markalar": {
     "Opet": {
-     "benzin": 77.01,
-     "motorin": 88.11
+     "benzin": 77.11,
+     "motorin": 91.35
     },
     "Petrol Ofisi": {
      "benzin": 77.0,
-     "motorin": 88.1,
+     "motorin": 91.3,
      "lpg": 47.69
     },
     "Shell": {
@@ -1274,18 +1277,18 @@
     },
     "Aytemiz": {
      "benzin": 76.98,
-     "motorin": 88.09,
+     "motorin": 91.22,
      "lpg": 47.86
     }
    },
    "onceki": {
     "Opet": {
-     "benzin": 76.88,
-     "motorin": 88.01
+     "benzin": 77.01,
+     "motorin": 88.11
     },
     "Petrol Ofisi": {
      "benzin": 74.8,
-     "motorin": 88.0
+     "motorin": 88.1
     },
     "Shell": {
      "motorin": 88.0,
@@ -1293,16 +1296,16 @@
     },
     "Aytemiz": {
      "benzin": 65.08,
-     "motorin": 67.4,
+     "motorin": 88.09,
      "lpg": 32.61
     }
    }
   },
   "26": {
    "ad": "Eskişehir",
-   "tarih": "2026-12-21",
-   "benzin": 76.23,
-   "motorin": 87.1,
+   "tarih": "2026-12-22",
+   "benzin": 76.33,
+   "motorin": 90.34,
    "lpg": 46.0,
    "kaynak": {
     "benzin": "Opet",
@@ -1311,12 +1314,12 @@
    },
    "markalar": {
     "Opet": {
-     "benzin": 76.23,
-     "motorin": 87.1
+     "benzin": 76.33,
+     "motorin": 90.34
     },
     "Petrol Ofisi": {
      "benzin": 76.2,
-     "motorin": 87.1,
+     "motorin": 90.3,
      "lpg": 46.0
     },
     "Shell": {
@@ -1326,18 +1329,18 @@
     },
     "Aytemiz": {
      "benzin": 76.2,
-     "motorin": 87.08,
+     "motorin": 90.22,
      "lpg": 46.22
     }
    },
    "onceki": {
     "Opet": {
-     "benzin": 76.1,
-     "motorin": 87.0
+     "benzin": 76.23,
+     "motorin": 87.1
     },
     "Petrol Ofisi": {
      "benzin": 76.1,
-     "motorin": 87.0
+     "motorin": 87.1
     },
     "Shell": {
      "motorin": 87.0,
@@ -1345,16 +1348,16 @@
     },
     "Aytemiz": {
      "benzin": 64.3,
-     "motorin": 66.42,
+     "motorin": 87.08,
      "lpg": 31.67
     }
    }
   },
   "27": {
    "ad": "Gaziantep",
-   "tarih": "2026-12-21",
-   "benzin": 76.93,
-   "motorin": 87.98,
+   "tarih": "2026-12-22",
+   "benzin": 77.03,
+   "motorin": 91.22,
    "lpg": 46.71,
    "kaynak": {
     "benzin": "Opet",
@@ -1363,12 +1366,12 @@
    },
    "markalar": {
     "Opet": {
-     "benzin": 76.93,
-     "motorin": 87.98
+     "benzin": 77.03,
+     "motorin": 91.22
     },
     "Petrol Ofisi": {
      "benzin": 76.9,
-     "motorin": 88.0,
+     "motorin": 91.2,
      "lpg": 46.71
     },
     "Shell": {
@@ -1378,18 +1381,18 @@
     },
     "Aytemiz": {
      "benzin": 76.9,
-     "motorin": 87.96,
+     "motorin": 91.12,
      "lpg": 46.85
     }
    },
    "onceki": {
     "Opet": {
-     "benzin": 76.8,
-     "motorin": 87.88
+     "benzin": 76.93,
+     "motorin": 87.98
     },
     "Petrol Ofisi": {
      "benzin": 76.8,
-     "motorin": 87.9
+     "motorin": 88.0
     },
     "Shell": {
      "motorin": 87.9,
@@ -1397,16 +1400,16 @@
     },
     "Aytemiz": {
      "benzin": 65.0,
-     "motorin": 67.3,
+     "motorin": 87.96,
      "lpg": 32.1
     }
    }
   },
   "28": {
    "ad": "Giresun",
-   "tarih": "2026-12-21",
-   "benzin": 76.75,
-   "motorin": 87.86,
+   "tarih": "2026-12-22",
+   "benzin": 76.85,
+   "motorin": 91.1,
    "lpg": 47.29,
    "kaynak": {
     "benzin": "Opet",
@@ -1415,12 +1418,12 @@
    },
    "markalar": {
     "Opet": {
-     "benzin": 76.75,
-     "motorin": 87.86
+     "benzin": 76.85,
+     "motorin": 91.1
     },
     "Petrol Ofisi": {
      "benzin": 76.8,
-     "motorin": 87.9,
+     "motorin": 91.1,
      "lpg": 47.29
     },
     "Shell": {
@@ -1430,18 +1433,18 @@
     },
     "Aytemiz": {
      "benzin": 76.74,
-     "motorin": 87.85,
+     "motorin": 91.02,
      "lpg": 47.44
     }
    },
    "onceki": {
     "Opet": {
-     "benzin": 76.62,
-     "motorin": 87.76
+     "benzin": 76.75,
+     "motorin": 87.86
     },
     "Petrol Ofisi": {
      "benzin": 76.7,
-     "motorin": 87.8
+     "motorin": 87.9
     },
     "Shell": {
      "motorin": 87.8,
@@ -1449,16 +1452,16 @@
     },
     "Aytemiz": {
      "benzin": 64.84,
-     "motorin": 67.16,
+     "motorin": 87.85,
      "lpg": 32.69
     }
    }
   },
   "29": {
    "ad": "Gümüşhane",
-   "tarih": "2026-12-21",
-   "benzin": 76.72,
-   "motorin": 87.81,
+   "tarih": "2026-12-22",
+   "benzin": 76.82,
+   "motorin": 91.05,
    "lpg": 47.29,
    "kaynak": {
     "benzin": "Opet",
@@ -1467,12 +1470,12 @@
    },
    "markalar": {
     "Opet": {
-     "benzin": 76.72,
-     "motorin": 87.81
+     "benzin": 76.82,
+     "motorin": 91.05
     },
     "Petrol Ofisi": {
      "benzin": 76.7,
-     "motorin": 87.8,
+     "motorin": 91.0,
      "lpg": 47.29
     },
     "Shell": {
@@ -1482,18 +1485,18 @@
     },
     "Aytemiz": {
      "benzin": 76.7,
-     "motorin": 87.79,
+     "motorin": 90.92,
      "lpg": 47.44
     }
    },
    "onceki": {
     "Opet": {
-     "benzin": 76.59,
-     "motorin": 87.71
+     "benzin": 76.72,
+     "motorin": 87.81
     },
     "Petrol Ofisi": {
      "benzin": 74.5,
-     "motorin": 87.7
+     "motorin": 87.8
     },
     "Shell": {
      "motorin": 87.7,
@@ -1501,16 +1504,16 @@
     },
     "Aytemiz": {
      "benzin": 64.8,
-     "motorin": 67.1,
+     "motorin": 87.79,
      "lpg": 32.79
     }
    }
   },
   "30": {
    "ad": "Hakkari",
-   "tarih": "2026-12-21",
-   "benzin": 77.59,
-   "motorin": 88.75,
+   "tarih": "2026-12-22",
+   "benzin": 77.69,
+   "motorin": 91.99,
    "lpg": 48.27,
    "kaynak": {
     "benzin": "Opet",
@@ -1519,12 +1522,12 @@
    },
    "markalar": {
     "Opet": {
-     "benzin": 77.59,
-     "motorin": 88.75
+     "benzin": 77.69,
+     "motorin": 91.99
     },
     "Petrol Ofisi": {
      "benzin": 77.7,
-     "motorin": 88.8,
+     "motorin": 92.0,
      "lpg": 48.27
     },
     "Shell": {
@@ -1533,18 +1536,18 @@
     },
     "Aytemiz": {
      "benzin": 77.55,
-     "motorin": 88.73,
+     "motorin": 91.92,
      "lpg": 48.41
     }
    },
    "onceki": {
     "Opet": {
-     "benzin": 77.47,
-     "motorin": 88.65
+     "benzin": 77.59,
+     "motorin": 88.75
     },
     "Petrol Ofisi": {
      "benzin": 77.6,
-     "motorin": 88.7
+     "motorin": 88.8
     },
     "Shell": {
      "motorin": 88.7,
@@ -1552,16 +1555,16 @@
     },
     "Aytemiz": {
      "benzin": 65.62,
-     "motorin": 68.07,
+     "motorin": 88.73,
      "lpg": 33.26
     }
    }
   },
   "31": {
    "ad": "Hatay",
-   "tarih": "2026-12-21",
-   "benzin": 76.68,
-   "motorin": 87.77,
+   "tarih": "2026-12-22",
+   "benzin": 76.78,
+   "motorin": 91.01,
    "lpg": 46.81,
    "kaynak": {
     "benzin": "Opet",
@@ -1570,12 +1573,12 @@
    },
    "markalar": {
     "Opet": {
-     "benzin": 76.68,
-     "motorin": 87.77
+     "benzin": 76.78,
+     "motorin": 91.01
     },
     "Petrol Ofisi": {
      "benzin": 76.7,
-     "motorin": 87.8,
+     "motorin": 91.0,
      "lpg": 46.81
     },
     "Shell": {
@@ -1585,18 +1588,18 @@
     },
     "Aytemiz": {
      "benzin": 76.66,
-     "motorin": 87.75,
+     "motorin": 90.92,
      "lpg": 46.94
     }
    },
    "onceki": {
     "Opet": {
-     "benzin": 76.55,
-     "motorin": 87.67
+     "benzin": 76.68,
+     "motorin": 87.77
     },
     "Petrol Ofisi": {
      "benzin": 76.6,
-     "motorin": 87.7
+     "motorin": 87.8
     },
     "Shell": {
      "motorin": 87.7,
@@ -1604,16 +1607,16 @@
     },
     "Aytemiz": {
      "benzin": 64.73,
-     "motorin": 67.06,
+     "motorin": 87.75,
      "lpg": 32.19
     }
    }
   },
   "32": {
    "ad": "Isparta",
-   "tarih": "2026-12-21",
-   "benzin": 77.06,
-   "motorin": 88.24,
+   "tarih": "2026-12-22",
+   "benzin": 77.16,
+   "motorin": 91.48,
    "lpg": 46.6,
    "kaynak": {
     "benzin": "Opet",
@@ -1622,12 +1625,12 @@
    },
    "markalar": {
     "Opet": {
-     "benzin": 77.06,
-     "motorin": 88.24
+     "benzin": 77.16,
+     "motorin": 91.48
     },
     "Petrol Ofisi": {
      "benzin": 77.1,
-     "motorin": 88.3,
+     "motorin": 91.5,
      "lpg": 46.6
     },
     "Shell": {
@@ -1637,18 +1640,18 @@
     },
     "Aytemiz": {
      "benzin": 77.03,
-     "motorin": 88.21,
+     "motorin": 91.42,
      "lpg": 46.72
     }
    },
    "onceki": {
     "Opet": {
-     "benzin": 76.93,
-     "motorin": 88.14
+     "benzin": 77.06,
+     "motorin": 88.24
     },
     "Petrol Ofisi": {
      "benzin": 77.0,
-     "motorin": 88.2
+     "motorin": 88.3
     },
     "Shell": {
      "motorin": 88.2,
@@ -1656,16 +1659,16 @@
     },
     "Aytemiz": {
      "benzin": 65.08,
-     "motorin": 67.55,
+     "motorin": 88.21,
      "lpg": 32.07
     }
    }
   },
   "33": {
    "ad": "Mersin",
-   "tarih": "2026-12-21",
-   "benzin": 76.78,
-   "motorin": 87.84,
+   "tarih": "2026-12-22",
+   "benzin": 76.88,
+   "motorin": 91.08,
    "lpg": 47.21,
    "kaynak": {
     "benzin": "Opet",
@@ -1674,12 +1677,12 @@
    },
    "markalar": {
     "Opet": {
-     "benzin": 76.78,
-     "motorin": 87.84
+     "benzin": 76.88,
+     "motorin": 91.08
     },
     "Petrol Ofisi": {
      "benzin": 76.8,
-     "motorin": 87.9,
+     "motorin": 91.1,
      "lpg": 47.21
     },
     "Shell": {
@@ -1689,18 +1692,18 @@
     },
     "Aytemiz": {
      "benzin": 76.75,
-     "motorin": 87.82,
+     "motorin": 91.02,
      "lpg": 47.32
     }
    },
    "onceki": {
     "Opet": {
-     "benzin": 76.65,
-     "motorin": 87.74
+     "benzin": 76.78,
+     "motorin": 87.84
     },
     "Petrol Ofisi": {
      "benzin": 76.7,
-     "motorin": 87.8
+     "motorin": 87.9
     },
     "Shell": {
      "motorin": 87.8,
@@ -1708,16 +1711,16 @@
     },
     "Aytemiz": {
      "benzin": 64.85,
-     "motorin": 67.16,
+     "motorin": 87.82,
      "lpg": 32.67
     }
    }
   },
   "34": {
    "ad": "İstanbul",
-   "tarih": "2026-12-21",
-   "benzin": 74.79,
-   "motorin": 85.83,
+   "tarih": "2026-12-22",
+   "benzin": 74.89,
+   "motorin": 89.07,
    "lpg": 46.5,
    "kaynak": {
     "benzin": "Opet",
@@ -1726,12 +1729,12 @@
    },
    "markalar": {
     "Opet": {
-     "benzin": 74.79,
-     "motorin": 85.83
+     "benzin": 74.89,
+     "motorin": 89.07
     },
     "Petrol Ofisi": {
      "benzin": 75.0,
-     "motorin": 86.0,
+     "motorin": 89.2,
      "lpg": 46.5
     },
     "Shell": {
@@ -1741,18 +1744,18 @@
     },
     "Aytemiz": {
      "benzin": 74.92,
-     "motorin": 85.91,
+     "motorin": 89.12,
      "lpg": 46.71
     }
    },
    "onceki": {
     "Opet": {
-     "benzin": 74.66,
-     "motorin": 85.73
+     "benzin": 74.79,
+     "motorin": 85.83
     },
     "Petrol Ofisi": {
      "benzin": 74.9,
-     "motorin": 85.9
+     "motorin": 86.0
     },
     "Shell": {
      "motorin": 85.9,
@@ -1760,16 +1763,16 @@
     },
     "Aytemiz": {
      "benzin": 63.07,
-     "motorin": 65.22,
+     "motorin": 85.91,
      "lpg": 32.16
     }
    }
   },
   "35": {
    "ad": "İzmir",
-   "tarih": "2026-12-21",
-   "benzin": 76.23,
-   "motorin": 87.33,
+   "tarih": "2026-12-22",
+   "benzin": 76.33,
+   "motorin": 90.57,
    "lpg": 46.5,
    "kaynak": {
     "benzin": "Opet",
@@ -1778,12 +1781,12 @@
    },
    "markalar": {
     "Opet": {
-     "benzin": 76.23,
-     "motorin": 87.33
+     "benzin": 76.33,
+     "motorin": 90.57
     },
     "Petrol Ofisi": {
-     "benzin": 76.2,
-     "motorin": 87.3,
+     "benzin": 76.3,
+     "motorin": 90.5,
      "lpg": 46.5
     },
     "Shell": {
@@ -1793,18 +1796,18 @@
     },
     "Aytemiz": {
      "benzin": 76.21,
-     "motorin": 87.31,
+     "motorin": 90.43,
      "lpg": 46.76
     }
    },
    "onceki": {
     "Opet": {
-     "benzin": 76.1,
-     "motorin": 87.23
+     "benzin": 76.23,
+     "motorin": 87.33
     },
     "Petrol Ofisi": {
-     "benzin": 76.1,
-     "motorin": 87.2
+     "benzin": 76.2,
+     "motorin": 87.3
     },
     "Shell": {
      "motorin": 87.2,
@@ -1812,16 +1815,16 @@
     },
     "Aytemiz": {
      "benzin": 64.31,
-     "motorin": 66.62,
+     "motorin": 87.31,
      "lpg": 32.11
     }
    }
   },
   "36": {
    "ad": "Kars",
-   "tarih": "2026-12-21",
-   "benzin": 77.02,
-   "motorin": 88.12,
+   "tarih": "2026-12-22",
+   "benzin": 77.12,
+   "motorin": 91.35,
    "lpg": 47.59,
    "kaynak": {
     "benzin": "Opet",
@@ -1830,12 +1833,12 @@
    },
    "markalar": {
     "Opet": {
-     "benzin": 77.02,
-     "motorin": 88.12
+     "benzin": 77.12,
+     "motorin": 91.35
     },
     "Petrol Ofisi": {
      "benzin": 77.1,
-     "motorin": 88.2,
+     "motorin": 91.4,
      "lpg": 47.59
     },
     "Shell": {
@@ -1845,18 +1848,18 @@
     },
     "Aytemiz": {
      "benzin": 76.99,
-     "motorin": 88.09,
+     "motorin": 91.32,
      "lpg": 47.69
     }
    },
    "onceki": {
     "Opet": {
-     "benzin": 76.89,
-     "motorin": 88.02
+     "benzin": 77.02,
+     "motorin": 88.12
     },
     "Petrol Ofisi": {
      "benzin": 77.0,
-     "motorin": 88.1
+     "motorin": 88.2
     },
     "Shell": {
      "motorin": 88.0,
@@ -1864,16 +1867,16 @@
     },
     "Aytemiz": {
      "benzin": 65.09,
-     "motorin": 67.4,
+     "motorin": 88.09,
      "lpg": 33.04
     }
    }
   },
   "37": {
    "ad": "Kastamonu",
-   "tarih": "2026-12-21",
-   "benzin": 76.65,
-   "motorin": 87.7,
+   "tarih": "2026-12-22",
+   "benzin": 76.75,
+   "motorin": 90.94,
    "lpg": 47.29,
    "kaynak": {
     "benzin": "Opet",
@@ -1882,12 +1885,12 @@
    },
    "markalar": {
     "Opet": {
-     "benzin": 76.65,
-     "motorin": 87.7
+     "benzin": 76.75,
+     "motorin": 90.94
     },
     "Petrol Ofisi": {
      "benzin": 76.7,
-     "motorin": 87.8,
+     "motorin": 91.0,
      "lpg": 47.29
     },
     "Shell": {
@@ -1897,18 +1900,18 @@
     },
     "Aytemiz": {
      "benzin": 76.63,
-     "motorin": 87.68,
+     "motorin": 90.92,
      "lpg": 47.53
     }
    },
    "onceki": {
     "Opet": {
-     "benzin": 76.52,
-     "motorin": 87.6
+     "benzin": 76.65,
+     "motorin": 87.7
     },
     "Petrol Ofisi": {
      "benzin": 74.5,
-     "motorin": 87.7
+     "motorin": 87.8
     },
     "Shell": {
      "motorin": 87.6,
@@ -1916,16 +1919,16 @@
     },
     "Aytemiz": {
      "benzin": 64.73,
-     "motorin": 67.02,
+     "motorin": 87.68,
      "lpg": 32.68
     }
    }
   },
   "38": {
    "ad": "Kayseri",
-   "tarih": "2026-12-21",
-   "benzin": 76.95,
-   "motorin": 88.03,
+   "tarih": "2026-12-22",
+   "benzin": 77.05,
+   "motorin": 91.27,
    "lpg": 46.59,
    "kaynak": {
     "benzin": "Opet",
@@ -1934,12 +1937,12 @@
    },
    "markalar": {
     "Opet": {
-     "benzin": 76.95,
-     "motorin": 88.03
+     "benzin": 77.05,
+     "motorin": 91.27
     },
     "Petrol Ofisi": {
      "benzin": 77.0,
-     "motorin": 88.1,
+     "motorin": 91.3,
      "lpg": 46.59
     },
     "Shell": {
@@ -1949,18 +1952,18 @@
     },
     "Aytemiz": {
      "benzin": 76.93,
-     "motorin": 88.01,
+     "motorin": 91.22,
      "lpg": 46.83
     }
    },
    "onceki": {
     "Opet": {
-     "benzin": 76.82,
-     "motorin": 87.93
+     "benzin": 76.95,
+     "motorin": 88.03
     },
     "Petrol Ofisi": {
      "benzin": 76.9,
-     "motorin": 88.0
+     "motorin": 88.1
     },
     "Shell": {
      "motorin": 88.0,
@@ -1968,16 +1971,16 @@
     },
     "Aytemiz": {
      "benzin": 65.03,
-     "motorin": 67.35,
+     "motorin": 88.01,
      "lpg": 32.08
     }
    }
   },
   "39": {
    "ad": "Kırklareli",
-   "tarih": "2026-12-21",
-   "benzin": 76.06,
-   "motorin": 87.14,
+   "tarih": "2026-12-22",
+   "benzin": 76.16,
+   "motorin": 90.38,
    "lpg": 46.5,
    "kaynak": {
     "benzin": "Opet",
@@ -1986,12 +1989,12 @@
    },
    "markalar": {
     "Opet": {
-     "benzin": 76.06,
-     "motorin": 87.14
+     "benzin": 76.16,
+     "motorin": 90.38
     },
     "Petrol Ofisi": {
      "benzin": 76.1,
-     "motorin": 87.2,
+     "motorin": 90.4,
      "lpg": 46.5
     },
     "Shell": {
@@ -2001,18 +2004,18 @@
     },
     "Aytemiz": {
      "benzin": 76.04,
-     "motorin": 87.13,
+     "motorin": 90.32,
      "lpg": 46.64
     }
    },
    "onceki": {
     "Opet": {
-     "benzin": 75.93,
-     "motorin": 87.04
+     "benzin": 76.06,
+     "motorin": 87.14
     },
     "Petrol Ofisi": {
      "benzin": 76.0,
-     "motorin": 87.1
+     "motorin": 87.2
     },
     "Shell": {
      "motorin": 87.1,
@@ -2020,16 +2023,16 @@
     },
     "Aytemiz": {
      "benzin": 64.14,
-     "motorin": 66.47,
+     "motorin": 87.13,
      "lpg": 32.19
     }
    }
   },
   "40": {
    "ad": "Kırşehir",
-   "tarih": "2026-12-21",
-   "benzin": 76.29,
-   "motorin": 87.38,
+   "tarih": "2026-12-22",
+   "benzin": 76.39,
+   "motorin": 90.62,
    "lpg": 46.49,
    "kaynak": {
     "benzin": "Opet",
@@ -2038,12 +2041,12 @@
    },
    "markalar": {
     "Opet": {
-     "benzin": 76.29,
-     "motorin": 87.38
+     "benzin": 76.39,
+     "motorin": 90.62
     },
     "Petrol Ofisi": {
      "benzin": 76.3,
-     "motorin": 87.4,
+     "motorin": 90.6,
      "lpg": 46.49
     },
     "Shell": {
@@ -2053,18 +2056,18 @@
     },
     "Aytemiz": {
      "benzin": 76.27,
-     "motorin": 87.36,
+     "motorin": 90.52,
      "lpg": 46.61
     }
    },
    "onceki": {
     "Opet": {
-     "benzin": 76.16,
-     "motorin": 87.28
+     "benzin": 76.29,
+     "motorin": 87.38
     },
     "Petrol Ofisi": {
      "benzin": 76.2,
-     "motorin": 87.3
+     "motorin": 87.4
     },
     "Shell": {
      "motorin": 87.3,
@@ -2072,16 +2075,16 @@
     },
     "Aytemiz": {
      "benzin": 64.37,
-     "motorin": 66.7,
+     "motorin": 87.36,
      "lpg": 31.96
     }
    }
   },
   "41": {
    "ad": "Kocaeli",
-   "tarih": "2026-12-21",
-   "benzin": 75.4,
-   "motorin": 86.27,
+   "tarih": "2026-12-22",
+   "benzin": 75.5,
+   "motorin": 89.51,
    "lpg": 45.7,
    "kaynak": {
     "benzin": "Opet",
@@ -2090,12 +2093,12 @@
    },
    "markalar": {
     "Opet": {
-     "benzin": 75.4,
-     "motorin": 86.27
+     "benzin": 75.5,
+     "motorin": 89.51
     },
     "Petrol Ofisi": {
      "benzin": 75.4,
-     "motorin": 86.3,
+     "motorin": 89.5,
      "lpg": 45.7
     },
     "Shell": {
@@ -2105,18 +2108,18 @@
     },
     "Aytemiz": {
      "benzin": 75.37,
-     "motorin": 86.25,
+     "motorin": 89.42,
      "lpg": 45.83
     }
    },
    "onceki": {
     "Opet": {
-     "benzin": 75.27,
-     "motorin": 86.17
+     "benzin": 75.4,
+     "motorin": 86.27
     },
     "Petrol Ofisi": {
      "benzin": 75.3,
-     "motorin": 86.2
+     "motorin": 86.3
     },
     "Shell": {
      "motorin": 86.2,
@@ -2124,16 +2127,16 @@
     },
     "Aytemiz": {
      "benzin": 63.47,
-     "motorin": 65.59,
+     "motorin": 86.25,
      "lpg": 31.28
     }
    }
   },
   "42": {
    "ad": "Konya",
-   "tarih": "2026-12-21",
-   "benzin": 76.97,
-   "motorin": 88.18,
+   "tarih": "2026-12-22",
+   "benzin": 77.07,
+   "motorin": 91.42,
    "lpg": 46.59,
    "kaynak": {
     "benzin": "Opet",
@@ -2142,12 +2145,12 @@
    },
    "markalar": {
     "Opet": {
-     "benzin": 76.97,
-     "motorin": 88.18
+     "benzin": 77.07,
+     "motorin": 91.42
     },
     "Petrol Ofisi": {
      "benzin": 77.0,
-     "motorin": 88.2,
+     "motorin": 91.4,
      "lpg": 46.59
     },
     "Shell": {
@@ -2157,18 +2160,18 @@
     },
     "Aytemiz": {
      "benzin": 76.94,
-     "motorin": 88.16,
+     "motorin": 91.32,
      "lpg": 46.72
     }
    },
    "onceki": {
     "Opet": {
-     "benzin": 76.84,
-     "motorin": 88.08
+     "benzin": 76.97,
+     "motorin": 88.18
     },
     "Petrol Ofisi": {
      "benzin": 76.9,
-     "motorin": 88.1
+     "motorin": 88.2
     },
     "Shell": {
      "motorin": 88.1,
@@ -2176,16 +2179,16 @@
     },
     "Aytemiz": {
      "benzin": 65.04,
-     "motorin": 67.5,
+     "motorin": 88.16,
      "lpg": 32.07
     }
    }
   },
   "43": {
    "ad": "Kütahya",
-   "tarih": "2026-12-21",
-   "benzin": 76.91,
-   "motorin": 87.78,
+   "tarih": "2026-12-22",
+   "benzin": 77.01,
+   "motorin": 91.02,
    "lpg": 46.6,
    "kaynak": {
     "benzin": "Opet",
@@ -2194,12 +2197,12 @@
    },
    "markalar": {
     "Opet": {
-     "benzin": 76.91,
-     "motorin": 87.78
+     "benzin": 77.01,
+     "motorin": 91.02
     },
     "Petrol Ofisi": {
      "benzin": 76.9,
-     "motorin": 87.8,
+     "motorin": 91.0,
      "lpg": 46.6
     },
     "Shell": {
@@ -2209,18 +2212,18 @@
     },
     "Aytemiz": {
      "benzin": 76.88,
-     "motorin": 87.76,
+     "motorin": 90.92,
      "lpg": 46.73
     }
    },
    "onceki": {
     "Opet": {
-     "benzin": 76.78,
-     "motorin": 87.68
+     "benzin": 76.91,
+     "motorin": 87.78
     },
     "Petrol Ofisi": {
      "benzin": 76.8,
-     "motorin": 87.7
+     "motorin": 87.8
     },
     "Shell": {
      "motorin": 87.7,
@@ -2228,16 +2231,16 @@
     },
     "Aytemiz": {
      "benzin": 64.95,
-     "motorin": 67.1,
+     "motorin": 87.76,
      "lpg": 32.08
     }
    }
   },
   "44": {
    "ad": "Malatya",
-   "tarih": "2026-12-21",
-   "benzin": 77.12,
-   "motorin": 88.21,
+   "tarih": "2026-12-22",
+   "benzin": 77.22,
+   "motorin": 91.45,
    "lpg": 47.07,
    "kaynak": {
     "benzin": "Opet",
@@ -2246,12 +2249,12 @@
    },
    "markalar": {
     "Opet": {
-     "benzin": 77.12,
-     "motorin": 88.21
+     "benzin": 77.22,
+     "motorin": 91.45
     },
     "Petrol Ofisi": {
-     "benzin": 77.1,
-     "motorin": 88.2,
+     "benzin": 77.2,
+     "motorin": 91.4,
      "lpg": 47.07
     },
     "Shell": {
@@ -2261,18 +2264,18 @@
     },
     "Aytemiz": {
      "benzin": 77.1,
-     "motorin": 88.19,
+     "motorin": 91.32,
      "lpg": 47.19
     }
    },
    "onceki": {
     "Opet": {
-     "benzin": 76.99,
-     "motorin": 88.11
+     "benzin": 77.12,
+     "motorin": 88.21
     },
     "Petrol Ofisi": {
-     "benzin": 77.0,
-     "motorin": 88.1
+     "benzin": 77.1,
+     "motorin": 88.2
     },
     "Shell": {
      "motorin": 88.1,
@@ -2280,16 +2283,16 @@
     },
     "Aytemiz": {
      "benzin": 65.2,
-     "motorin": 67.53,
+     "motorin": 88.19,
      "lpg": 32.54
     }
    }
   },
   "45": {
    "ad": "Manisa",
-   "tarih": "2026-12-21",
-   "benzin": 76.31,
-   "motorin": 87.4,
+   "tarih": "2026-12-22",
+   "benzin": 76.41,
+   "motorin": 90.64,
    "lpg": 46.5,
    "kaynak": {
     "benzin": "Opet",
@@ -2298,12 +2301,12 @@
    },
    "markalar": {
     "Opet": {
-     "benzin": 76.31,
-     "motorin": 87.4
+     "benzin": 76.41,
+     "motorin": 90.64
     },
     "Petrol Ofisi": {
-     "benzin": 76.3,
-     "motorin": 87.4,
+     "benzin": 76.4,
+     "motorin": 90.6,
      "lpg": 46.5
     },
     "Shell": {
@@ -2313,18 +2316,18 @@
     },
     "Aytemiz": {
      "benzin": 76.29,
-     "motorin": 87.38,
+     "motorin": 90.52,
      "lpg": 46.63
     }
    },
    "onceki": {
     "Opet": {
-     "benzin": 76.18,
-     "motorin": 87.3
+     "benzin": 76.31,
+     "motorin": 87.4
     },
     "Petrol Ofisi": {
-     "benzin": 76.2,
-     "motorin": 87.3
+     "benzin": 76.3,
+     "motorin": 87.4
     },
     "Shell": {
      "motorin": 87.3,
@@ -2332,16 +2335,16 @@
     },
     "Aytemiz": {
      "benzin": 64.39,
-     "motorin": 66.69,
+     "motorin": 87.38,
      "lpg": 31.98
     }
    }
   },
   "46": {
    "ad": "Kahramanmaraş",
-   "tarih": "2026-12-21",
-   "benzin": 76.91,
-   "motorin": 88.01,
+   "tarih": "2026-12-22",
+   "benzin": 77.01,
+   "motorin": 91.25,
    "lpg": 46.84,
    "kaynak": {
     "benzin": "Opet",
@@ -2350,12 +2353,12 @@
    },
    "markalar": {
     "Opet": {
-     "benzin": 76.91,
-     "motorin": 88.01
+     "benzin": 77.01,
+     "motorin": 91.25
     },
     "Petrol Ofisi": {
      "benzin": 77.0,
-     "motorin": 88.1,
+     "motorin": 91.3,
      "lpg": 46.84
     },
     "Shell": {
@@ -2365,18 +2368,18 @@
     },
     "Aytemiz": {
      "benzin": 76.88,
-     "motorin": 87.99,
+     "motorin": 91.22,
      "lpg": 46.94
     }
    },
    "onceki": {
     "Opet": {
-     "benzin": 76.78,
-     "motorin": 87.91
+     "benzin": 76.91,
+     "motorin": 88.01
     },
     "Petrol Ofisi": {
      "benzin": 76.9,
-     "motorin": 88.0
+     "motorin": 88.1
     },
     "Shell": {
      "motorin": 88.0,
@@ -2384,16 +2387,16 @@
     },
     "Aytemiz": {
      "benzin": 64.98,
-     "motorin": 67.33,
+     "motorin": 87.99,
      "lpg": 32.29
     }
    }
   },
   "47": {
    "ad": "Mardin",
-   "tarih": "2026-12-21",
-   "benzin": 77.43,
-   "motorin": 88.61,
+   "tarih": "2026-12-22",
+   "benzin": 77.53,
+   "motorin": 91.85,
    "lpg": 47.24,
    "kaynak": {
     "benzin": "Opet",
@@ -2402,12 +2405,12 @@
    },
    "markalar": {
     "Opet": {
-     "benzin": 77.43,
-     "motorin": 88.61
+     "benzin": 77.53,
+     "motorin": 91.85
     },
     "Petrol Ofisi": {
      "benzin": 77.5,
-     "motorin": 88.7,
+     "motorin": 91.9,
      "lpg": 47.24
     },
     "Shell": {
@@ -2417,18 +2420,18 @@
     },
     "Aytemiz": {
      "benzin": 77.41,
-     "motorin": 88.59,
+     "motorin": 91.82,
      "lpg": 47.49
     }
    },
    "onceki": {
     "Opet": {
-     "benzin": 77.3,
-     "motorin": 88.51
+     "benzin": 77.43,
+     "motorin": 88.61
     },
     "Petrol Ofisi": {
      "benzin": 77.4,
-     "motorin": 88.6
+     "motorin": 88.7
     },
     "Shell": {
      "motorin": 88.5,
@@ -2436,16 +2439,16 @@
     },
     "Aytemiz": {
      "benzin": 65.51,
-     "motorin": 67.93,
+     "motorin": 88.59,
      "lpg": 32.54
     }
    }
   },
   "48": {
    "ad": "Muğla",
-   "tarih": "2026-12-21",
-   "benzin": 76.72,
-   "motorin": 87.83,
+   "tarih": "2026-12-22",
+   "benzin": 76.82,
+   "motorin": 91.07,
    "lpg": 46.5,
    "kaynak": {
     "benzin": "Opet",
@@ -2454,12 +2457,12 @@
    },
    "markalar": {
     "Opet": {
-     "benzin": 76.72,
-     "motorin": 87.83
+     "benzin": 76.82,
+     "motorin": 91.07
     },
     "Petrol Ofisi": {
      "benzin": 76.8,
-     "motorin": 87.9,
+     "motorin": 91.1,
      "lpg": 46.5
     },
     "Shell": {
@@ -2469,18 +2472,18 @@
     },
     "Aytemiz": {
      "benzin": 76.69,
-     "motorin": 87.81,
+     "motorin": 91.02,
      "lpg": 46.82
     }
    },
    "onceki": {
     "Opet": {
-     "benzin": 76.59,
-     "motorin": 87.73
+     "benzin": 76.72,
+     "motorin": 87.83
     },
     "Petrol Ofisi": {
      "benzin": 76.7,
-     "motorin": 87.8
+     "motorin": 87.9
     },
     "Shell": {
      "motorin": 87.8,
@@ -2488,16 +2491,16 @@
     },
     "Aytemiz": {
      "benzin": 64.79,
-     "motorin": 67.12,
+     "motorin": 87.81,
      "lpg": 31.97
     }
    }
   },
   "49": {
    "ad": "Muş",
-   "tarih": "2026-12-21",
-   "benzin": 77.56,
-   "motorin": 88.73,
+   "tarih": "2026-12-22",
+   "benzin": 77.66,
+   "motorin": 91.97,
    "lpg": 47.58,
    "kaynak": {
     "benzin": "Opet",
@@ -2506,12 +2509,12 @@
    },
    "markalar": {
     "Opet": {
-     "benzin": 77.56,
-     "motorin": 88.73
+     "benzin": 77.66,
+     "motorin": 91.97
     },
     "Petrol Ofisi": {
      "benzin": 77.6,
-     "motorin": 88.7,
+     "motorin": 91.9,
      "lpg": 47.58
     },
     "Shell": {
@@ -2521,18 +2524,18 @@
     },
     "Aytemiz": {
      "benzin": 77.54,
-     "motorin": 88.71,
+     "motorin": 91.82,
      "lpg": 47.95
     }
    },
    "onceki": {
     "Opet": {
-     "benzin": 77.43,
-     "motorin": 88.63
+     "benzin": 77.56,
+     "motorin": 88.73
     },
     "Petrol Ofisi": {
      "benzin": 77.5,
-     "motorin": 88.6
+     "motorin": 88.7
     },
     "Shell": {
      "motorin": 88.7,
@@ -2540,16 +2543,16 @@
     },
     "Aytemiz": {
      "benzin": 65.54,
-     "motorin": 67.99,
+     "motorin": 88.71,
      "lpg": 32.9
     }
    }
   },
   "50": {
    "ad": "Nevşehir",
-   "tarih": "2026-12-21",
-   "benzin": 76.85,
-   "motorin": 87.94,
+   "tarih": "2026-12-22",
+   "benzin": 76.95,
+   "motorin": 91.18,
    "lpg": 46.59,
    "kaynak": {
     "benzin": "Opet",
@@ -2558,12 +2561,12 @@
    },
    "markalar": {
     "Opet": {
-     "benzin": 76.85,
-     "motorin": 87.94
+     "benzin": 76.95,
+     "motorin": 91.18
     },
     "Petrol Ofisi": {
      "benzin": 76.9,
-     "motorin": 88.0,
+     "motorin": 91.2,
      "lpg": 46.59
     },
     "Shell": {
@@ -2573,18 +2576,18 @@
     },
     "Aytemiz": {
      "benzin": 76.83,
-     "motorin": 87.92,
+     "motorin": 91.12,
      "lpg": 46.64
     }
    },
    "onceki": {
     "Opet": {
-     "benzin": 76.72,
-     "motorin": 87.84
+     "benzin": 76.85,
+     "motorin": 87.94
     },
     "Petrol Ofisi": {
      "benzin": 76.8,
-     "motorin": 87.9
+     "motorin": 88.0
     },
     "Shell": {
      "motorin": 87.9,
@@ -2592,16 +2595,16 @@
     },
     "Aytemiz": {
      "benzin": 64.93,
-     "motorin": 67.26,
+     "motorin": 87.92,
      "lpg": 31.99
     }
    }
   },
   "51": {
    "ad": "Niğde",
-   "tarih": "2026-12-21",
-   "benzin": 76.78,
-   "motorin": 87.84,
+   "tarih": "2026-12-22",
+   "benzin": 76.88,
+   "motorin": 91.08,
    "lpg": 46.29,
    "kaynak": {
     "benzin": "Opet",
@@ -2610,12 +2613,12 @@
    },
    "markalar": {
     "Opet": {
-     "benzin": 76.78,
-     "motorin": 87.84
+     "benzin": 76.88,
+     "motorin": 91.08
     },
     "Petrol Ofisi": {
      "benzin": 76.8,
-     "motorin": 87.9,
+     "motorin": 91.1,
      "lpg": 46.29
     },
     "Shell": {
@@ -2625,18 +2628,18 @@
     },
     "Aytemiz": {
      "benzin": 76.75,
-     "motorin": 87.83,
+     "motorin": 91.02,
      "lpg": 46.59
     }
    },
    "onceki": {
     "Opet": {
-     "benzin": 76.65,
-     "motorin": 87.74
+     "benzin": 76.78,
+     "motorin": 87.84
     },
     "Petrol Ofisi": {
      "benzin": 76.7,
-     "motorin": 87.8
+     "motorin": 87.9
     },
     "Shell": {
      "motorin": 87.8,
@@ -2644,16 +2647,16 @@
     },
     "Aytemiz": {
      "benzin": 64.85,
-     "motorin": 67.17,
+     "motorin": 87.83,
      "lpg": 31.94
     }
    }
   },
   "52": {
    "ad": "Ordu",
-   "tarih": "2026-12-21",
-   "benzin": 76.56,
-   "motorin": 87.6,
+   "tarih": "2026-12-22",
+   "benzin": 76.66,
+   "motorin": 90.84,
    "lpg": 46.89,
    "kaynak": {
     "benzin": "Opet",
@@ -2662,12 +2665,12 @@
    },
    "markalar": {
     "Opet": {
-     "benzin": 76.56,
-     "motorin": 87.6
+     "benzin": 76.66,
+     "motorin": 90.84
     },
     "Petrol Ofisi": {
      "benzin": 76.6,
-     "motorin": 87.7,
+     "motorin": 90.9,
      "lpg": 46.89
     },
     "Shell": {
@@ -2677,18 +2680,18 @@
     },
     "Aytemiz": {
      "benzin": 76.54,
-     "motorin": 87.58,
+     "motorin": 90.82,
      "lpg": 46.99
     }
    },
    "onceki": {
     "Opet": {
-     "benzin": 76.43,
-     "motorin": 87.5
+     "benzin": 76.56,
+     "motorin": 87.6
     },
     "Petrol Ofisi": {
      "benzin": 76.5,
-     "motorin": 87.6
+     "motorin": 87.7
     },
     "Shell": {
      "motorin": 87.5,
@@ -2696,16 +2699,16 @@
     },
     "Aytemiz": {
      "benzin": 64.64,
-     "motorin": 66.92,
+     "motorin": 87.58,
      "lpg": 32.34
     }
    }
   },
   "53": {
    "ad": "Rize",
-   "tarih": "2026-12-21",
-   "benzin": 76.7,
-   "motorin": 87.79,
+   "tarih": "2026-12-22",
+   "benzin": 76.81,
+   "motorin": 91.03,
    "lpg": 47.29,
    "kaynak": {
     "benzin": "Opet",
@@ -2714,12 +2717,12 @@
    },
    "markalar": {
     "Opet": {
-     "benzin": 76.7,
-     "motorin": 87.79
+     "benzin": 76.81,
+     "motorin": 91.03
     },
     "Petrol Ofisi": {
      "benzin": 76.7,
-     "motorin": 87.8,
+     "motorin": 91.0,
      "lpg": 47.29
     },
     "Shell": {
@@ -2729,18 +2732,18 @@
     },
     "Aytemiz": {
      "benzin": 76.68,
-     "motorin": 87.77,
+     "motorin": 90.92,
      "lpg": 47.41
     }
    },
    "onceki": {
     "Opet": {
-     "benzin": 76.57,
-     "motorin": 87.69
+     "benzin": 76.7,
+     "motorin": 87.79
     },
     "Petrol Ofisi": {
      "benzin": 74.5,
-     "motorin": 87.7
+     "motorin": 87.8
     },
     "Shell": {
      "motorin": 87.7,
@@ -2748,16 +2751,16 @@
     },
     "Aytemiz": {
      "benzin": 64.78,
-     "motorin": 67.08,
+     "motorin": 87.77,
      "lpg": 32.76
     }
    }
   },
   "54": {
    "ad": "Sakarya",
-   "tarih": "2026-12-21",
-   "benzin": 75.71,
-   "motorin": 86.57,
+   "tarih": "2026-12-22",
+   "benzin": 75.81,
+   "motorin": 89.81,
    "lpg": 45.8,
    "kaynak": {
     "benzin": "Opet",
@@ -2766,12 +2769,12 @@
    },
    "markalar": {
     "Opet": {
-     "benzin": 75.71,
-     "motorin": 86.57
+     "benzin": 75.81,
+     "motorin": 89.81
     },
     "Petrol Ofisi": {
      "benzin": 75.7,
-     "motorin": 86.6,
+     "motorin": 89.8,
      "lpg": 45.8
     },
     "Shell": {
@@ -2781,18 +2784,18 @@
     },
     "Aytemiz": {
      "benzin": 75.69,
-     "motorin": 86.55,
+     "motorin": 89.72,
      "lpg": 45.95
     }
    },
    "onceki": {
     "Opet": {
-     "benzin": 75.58,
-     "motorin": 86.47
+     "benzin": 75.71,
+     "motorin": 86.57
     },
     "Petrol Ofisi": {
      "benzin": 75.6,
-     "motorin": 86.5
+     "motorin": 86.6
     },
     "Shell": {
      "motorin": 86.5,
@@ -2800,16 +2803,16 @@
     },
     "Aytemiz": {
      "benzin": 63.79,
-     "motorin": 65.89,
+     "motorin": 86.55,
      "lpg": 31.4
     }
    }
   },
   "55": {
    "ad": "Samsun",
-   "tarih": "2026-12-21",
-   "benzin": 76.54,
-   "motorin": 87.59,
+   "tarih": "2026-12-22",
+   "benzin": 76.64,
+   "motorin": 90.83,
    "lpg": 46.89,
    "kaynak": {
     "benzin": "Opet",
@@ -2818,12 +2821,12 @@
    },
    "markalar": {
     "Opet": {
-     "benzin": 76.54,
-     "motorin": 87.59
+     "benzin": 76.64,
+     "motorin": 90.83
     },
     "Petrol Ofisi": {
      "benzin": 76.6,
-     "motorin": 87.7,
+     "motorin": 90.9,
      "lpg": 46.89
     },
     "Shell": {
@@ -2833,18 +2836,18 @@
     },
     "Aytemiz": {
      "benzin": 76.51,
-     "motorin": 87.57,
+     "motorin": 90.82,
      "lpg": 47.05
     }
    },
    "onceki": {
     "Opet": {
-     "benzin": 76.41,
-     "motorin": 87.49
+     "benzin": 76.54,
+     "motorin": 87.59
     },
     "Petrol Ofisi": {
      "benzin": 76.5,
-     "motorin": 87.6
+     "motorin": 87.7
     },
     "Shell": {
      "motorin": 87.5,
@@ -2852,16 +2855,16 @@
     },
     "Aytemiz": {
      "benzin": 64.61,
-     "motorin": 66.91,
+     "motorin": 87.57,
      "lpg": 32.3
     }
    }
   },
   "56": {
    "ad": "Siirt",
-   "tarih": "2026-12-21",
-   "benzin": 77.47,
-   "motorin": 88.64,
+   "tarih": "2026-12-22",
+   "benzin": 77.56,
+   "motorin": 91.88,
    "lpg": 47.34,
    "kaynak": {
     "benzin": "Opet",
@@ -2870,12 +2873,12 @@
    },
    "markalar": {
     "Opet": {
-     "benzin": 77.47,
-     "motorin": 88.64
+     "benzin": 77.56,
+     "motorin": 91.88
     },
     "Petrol Ofisi": {
      "benzin": 77.5,
-     "motorin": 88.7,
+     "motorin": 91.9,
      "lpg": 47.34
     },
     "Shell": {
@@ -2885,18 +2888,18 @@
     },
     "Aytemiz": {
      "benzin": 77.44,
-     "motorin": 88.62,
+     "motorin": 91.82,
      "lpg": 47.6
     }
    },
    "onceki": {
     "Opet": {
-     "benzin": 77.34,
-     "motorin": 88.54
+     "benzin": 77.47,
+     "motorin": 88.64
     },
     "Petrol Ofisi": {
      "benzin": 77.4,
-     "motorin": 88.6
+     "motorin": 88.7
     },
     "Shell": {
      "motorin": 88.6,
@@ -2904,16 +2907,16 @@
     },
     "Aytemiz": {
      "benzin": 65.54,
-     "motorin": 67.96,
+     "motorin": 88.62,
      "lpg": 32.75
     }
    }
   },
   "57": {
    "ad": "Sinop",
-   "tarih": "2026-12-21",
-   "benzin": 76.6,
-   "motorin": 87.65,
+   "tarih": "2026-12-22",
+   "benzin": 76.7,
+   "motorin": 90.89,
    "lpg": 47.19,
    "kaynak": {
     "benzin": "Opet",
@@ -2922,12 +2925,12 @@
    },
    "markalar": {
     "Opet": {
-     "benzin": 76.6,
-     "motorin": 87.65
+     "benzin": 76.7,
+     "motorin": 90.89
     },
     "Petrol Ofisi": {
      "benzin": 76.6,
-     "motorin": 87.7,
+     "motorin": 90.9,
      "lpg": 47.19
     },
     "Shell": {
@@ -2937,18 +2940,18 @@
     },
     "Aytemiz": {
      "benzin": 76.57,
-     "motorin": 87.63,
+     "motorin": 90.82,
      "lpg": 47.36
     }
    },
    "onceki": {
     "Opet": {
-     "benzin": 76.47,
-     "motorin": 87.55
+     "benzin": 76.6,
+     "motorin": 87.65
     },
     "Petrol Ofisi": {
      "benzin": 76.5,
-     "motorin": 87.6
+     "motorin": 87.7
     },
     "Shell": {
      "motorin": 87.6,
@@ -2956,16 +2959,16 @@
     },
     "Aytemiz": {
      "benzin": 64.67,
-     "motorin": 66.97,
+     "motorin": 87.63,
      "lpg": 32.71
     }
    }
   },
   "58": {
    "ad": "Sivas",
-   "tarih": "2026-12-21",
-   "benzin": 76.96,
-   "motorin": 88.01,
+   "tarih": "2026-12-22",
+   "benzin": 77.06,
+   "motorin": 91.25,
    "lpg": 46.99,
    "kaynak": {
     "benzin": "Opet",
@@ -2974,12 +2977,12 @@
    },
    "markalar": {
     "Opet": {
-     "benzin": 76.96,
-     "motorin": 88.01
+     "benzin": 77.06,
+     "motorin": 91.25
     },
     "Petrol Ofisi": {
      "benzin": 77.0,
-     "motorin": 88.1,
+     "motorin": 91.3,
      "lpg": 46.99
     },
     "Shell": {
@@ -2989,18 +2992,18 @@
     },
     "Aytemiz": {
      "benzin": 76.93,
-     "motorin": 87.99,
+     "motorin": 91.22,
      "lpg": 47.15
     }
    },
    "onceki": {
     "Opet": {
-     "benzin": 76.83,
-     "motorin": 87.91
+     "benzin": 76.96,
+     "motorin": 88.01
     },
     "Petrol Ofisi": {
      "benzin": 76.9,
-     "motorin": 88.0
+     "motorin": 88.1
     },
     "Shell": {
      "motorin": 88.0,
@@ -3008,16 +3011,16 @@
     },
     "Aytemiz": {
      "benzin": 65.03,
-     "motorin": 67.33,
+     "motorin": 87.99,
      "lpg": 32.5
     }
    }
   },
   "59": {
    "ad": "Tekirdağ",
-   "tarih": "2026-12-21",
-   "benzin": 75.67,
-   "motorin": 86.75,
+   "tarih": "2026-12-22",
+   "benzin": 75.77,
+   "motorin": 89.99,
    "lpg": 46.4,
    "kaynak": {
     "benzin": "Opet",
@@ -3026,12 +3029,12 @@
    },
    "markalar": {
     "Opet": {
-     "benzin": 75.67,
-     "motorin": 86.75
+     "benzin": 75.77,
+     "motorin": 89.99
     },
     "Petrol Ofisi": {
      "benzin": 75.7,
-     "motorin": 86.8,
+     "motorin": 90.0,
      "lpg": 46.4
     },
     "Shell": {
@@ -3041,18 +3044,18 @@
     },
     "Aytemiz": {
      "benzin": 75.64,
-     "motorin": 86.73,
+     "motorin": 89.92,
      "lpg": 46.45
     }
    },
    "onceki": {
     "Opet": {
-     "benzin": 75.54,
-     "motorin": 86.65
+     "benzin": 75.67,
+     "motorin": 86.75
     },
     "Petrol Ofisi": {
      "benzin": 75.6,
-     "motorin": 86.7
+     "motorin": 86.8
     },
     "Shell": {
      "motorin": 86.7,
@@ -3060,16 +3063,16 @@
     },
     "Aytemiz": {
      "benzin": 63.74,
-     "motorin": 66.07,
+     "motorin": 86.73,
      "lpg": 32.0
     }
    }
   },
   "60": {
    "ad": "Tokat",
-   "tarih": "2026-12-21",
-   "benzin": 76.6,
-   "motorin": 87.65,
+   "tarih": "2026-12-22",
+   "benzin": 76.7,
+   "motorin": 90.89,
    "lpg": 47.29,
    "kaynak": {
     "benzin": "Opet",
@@ -3078,12 +3081,12 @@
    },
    "markalar": {
     "Opet": {
-     "benzin": 76.6,
-     "motorin": 87.65
+     "benzin": 76.7,
+     "motorin": 90.89
     },
     "Petrol Ofisi": {
      "benzin": 76.6,
-     "motorin": 87.7,
+     "motorin": 90.9,
      "lpg": 47.29
     },
     "Shell": {
@@ -3093,18 +3096,18 @@
     },
     "Aytemiz": {
      "benzin": 76.57,
-     "motorin": 87.63,
+     "motorin": 90.82,
      "lpg": 47.35
     }
    },
    "onceki": {
     "Opet": {
-     "benzin": 76.47,
-     "motorin": 87.55
+     "benzin": 76.6,
+     "motorin": 87.65
     },
     "Petrol Ofisi": {
      "benzin": 76.5,
-     "motorin": 87.6
+     "motorin": 87.7
     },
     "Shell": {
      "motorin": 87.6,
@@ -3112,16 +3115,16 @@
     },
     "Aytemiz": {
      "benzin": 64.67,
-     "motorin": 66.97,
+     "motorin": 87.63,
      "lpg": 32.7
     }
    }
   },
   "61": {
    "ad": "Trabzon",
-   "tarih": "2026-12-21",
-   "benzin": 76.69,
-   "motorin": 87.78,
+   "tarih": "2026-12-22",
+   "benzin": 76.79,
+   "motorin": 91.02,
    "lpg": 47.29,
    "kaynak": {
     "benzin": "Opet",
@@ -3130,12 +3133,12 @@
    },
    "markalar": {
     "Opet": {
-     "benzin": 76.69,
-     "motorin": 87.78
+     "benzin": 76.79,
+     "motorin": 91.02
     },
     "Petrol Ofisi": {
      "benzin": 76.7,
-     "motorin": 87.8,
+     "motorin": 91.0,
      "lpg": 47.29
     },
     "Shell": {
@@ -3145,18 +3148,18 @@
     },
     "Aytemiz": {
      "benzin": 76.67,
-     "motorin": 87.76,
+     "motorin": 90.92,
      "lpg": 47.44
     }
    },
    "onceki": {
     "Opet": {
-     "benzin": 76.56,
-     "motorin": 87.68
+     "benzin": 76.69,
+     "motorin": 87.78
     },
     "Petrol Ofisi": {
      "benzin": 74.5,
-     "motorin": 87.7
+     "motorin": 87.8
     },
     "Shell": {
      "motorin": 87.7,
@@ -3164,16 +3167,16 @@
     },
     "Aytemiz": {
      "benzin": 64.77,
-     "motorin": 67.07,
+     "motorin": 87.76,
      "lpg": 32.39
     }
    }
   },
   "62": {
    "ad": "Tunceli",
-   "tarih": "2026-12-21",
-   "benzin": 77.54,
-   "motorin": 88.69,
+   "tarih": "2026-12-22",
+   "benzin": 77.64,
+   "motorin": 91.93,
    "lpg": 48.01,
    "kaynak": {
     "benzin": "Opet",
@@ -3182,12 +3185,12 @@
    },
    "markalar": {
     "Opet": {
-     "benzin": 77.54,
-     "motorin": 88.69
+     "benzin": 77.64,
+     "motorin": 91.93
     },
     "Petrol Ofisi": {
      "benzin": 77.6,
-     "motorin": 88.7,
+     "motorin": 91.9,
      "lpg": 48.01
     },
     "Shell": {
@@ -3197,18 +3200,18 @@
     },
     "Aytemiz": {
      "benzin": 77.52,
-     "motorin": 88.67,
+     "motorin": 91.82,
      "lpg": 48.15
     }
    },
    "onceki": {
     "Opet": {
-     "benzin": 77.41,
-     "motorin": 88.59
+     "benzin": 77.54,
+     "motorin": 88.69
     },
     "Petrol Ofisi": {
      "benzin": 77.5,
-     "motorin": 88.6
+     "motorin": 88.7
     },
     "Shell": {
      "motorin": 88.6,
@@ -3216,16 +3219,16 @@
     },
     "Aytemiz": {
      "benzin": 65.52,
-     "motorin": 67.95,
+     "motorin": 88.67,
      "lpg": 33.1
     }
    }
   },
   "63": {
    "ad": "Şanlıurfa",
-   "tarih": "2026-12-21",
-   "benzin": 77.1,
-   "motorin": 88.19,
+   "tarih": "2026-12-22",
+   "benzin": 77.2,
+   "motorin": 91.43,
    "lpg": 47.09,
    "kaynak": {
     "benzin": "Opet",
@@ -3234,12 +3237,12 @@
    },
    "markalar": {
     "Opet": {
-     "benzin": 77.1,
-     "motorin": 88.19
+     "benzin": 77.2,
+     "motorin": 91.43
     },
     "Petrol Ofisi": {
      "benzin": 77.1,
-     "motorin": 88.2,
+     "motorin": 91.4,
      "lpg": 47.09
     },
     "Shell": {
@@ -3249,18 +3252,18 @@
     },
     "Aytemiz": {
      "benzin": 77.08,
-     "motorin": 88.17,
+     "motorin": 91.32,
      "lpg": 47.22
     }
    },
    "onceki": {
     "Opet": {
-     "benzin": 76.97,
-     "motorin": 88.09
+     "benzin": 77.1,
+     "motorin": 88.19
     },
     "Petrol Ofisi": {
      "benzin": 77.0,
-     "motorin": 88.1
+     "motorin": 88.2
     },
     "Shell": {
      "motorin": 88.1,
@@ -3268,16 +3271,16 @@
     },
     "Aytemiz": {
      "benzin": 65.18,
-     "motorin": 67.51,
+     "motorin": 88.17,
      "lpg": 32.57
     }
    }
   },
   "64": {
    "ad": "Uşak",
-   "tarih": "2026-12-21",
-   "benzin": 76.72,
-   "motorin": 87.81,
+   "tarih": "2026-12-22",
+   "benzin": 76.82,
+   "motorin": 91.05,
    "lpg": 46.6,
    "kaynak": {
     "benzin": "Opet",
@@ -3286,12 +3289,12 @@
    },
    "markalar": {
     "Opet": {
-     "benzin": 76.72,
-     "motorin": 87.81
+     "benzin": 76.82,
+     "motorin": 91.05
     },
     "Petrol Ofisi": {
      "benzin": 76.8,
-     "motorin": 87.9,
+     "motorin": 91.1,
      "lpg": 46.6
     },
     "Shell": {
@@ -3301,18 +3304,18 @@
     },
     "Aytemiz": {
      "benzin": 76.69,
-     "motorin": 87.79,
+     "motorin": 91.02,
      "lpg": 46.68
     }
    },
    "onceki": {
     "Opet": {
-     "benzin": 76.59,
-     "motorin": 87.71
+     "benzin": 76.72,
+     "motorin": 87.81
     },
     "Petrol Ofisi": {
      "benzin": 76.7,
-     "motorin": 87.8
+     "motorin": 87.9
     },
     "Shell": {
      "motorin": 87.7,
@@ -3320,16 +3323,16 @@
     },
     "Aytemiz": {
      "benzin": 64.76,
-     "motorin": 67.1,
+     "motorin": 87.79,
      "lpg": 32.03
     }
    }
   },
   "65": {
    "ad": "Van",
-   "tarih": "2026-12-21",
-   "benzin": 77.53,
-   "motorin": 88.65,
+   "tarih": "2026-12-22",
+   "benzin": 77.63,
+   "motorin": 91.89,
    "lpg": 47.61,
    "kaynak": {
     "benzin": "Opet",
@@ -3338,12 +3341,12 @@
    },
    "markalar": {
     "Opet": {
-     "benzin": 77.53,
-     "motorin": 88.65
+     "benzin": 77.63,
+     "motorin": 91.89
     },
     "Petrol Ofisi": {
      "benzin": 77.6,
-     "motorin": 88.7,
+     "motorin": 91.9,
      "lpg": 47.61
     },
     "Shell": {
@@ -3353,18 +3356,18 @@
     },
     "Aytemiz": {
      "benzin": 77.51,
-     "motorin": 88.63,
+     "motorin": 91.82,
      "lpg": 47.85
     }
    },
    "onceki": {
     "Opet": {
-     "benzin": 77.4,
-     "motorin": 88.55
+     "benzin": 77.53,
+     "motorin": 88.65
     },
     "Petrol Ofisi": {
      "benzin": 77.5,
-     "motorin": 88.6
+     "motorin": 88.7
     },
     "Shell": {
      "motorin": 88.6,
@@ -3372,16 +3375,16 @@
     },
     "Aytemiz": {
      "benzin": 65.61,
-     "motorin": 67.97,
+     "motorin": 88.63,
      "lpg": 32.5
     }
    }
   },
   "66": {
    "ad": "Yozgat",
-   "tarih": "2026-12-21",
-   "benzin": 76.64,
-   "motorin": 87.71,
+   "tarih": "2026-12-22",
+   "benzin": 76.74,
+   "motorin": 90.95,
    "lpg": 46.69,
    "kaynak": {
     "benzin": "Opet",
@@ -3390,12 +3393,12 @@
    },
    "markalar": {
     "Opet": {
-     "benzin": 76.64,
-     "motorin": 87.71
+     "benzin": 76.74,
+     "motorin": 90.95
     },
     "Petrol Ofisi": {
-     "benzin": 76.6,
-     "motorin": 87.7,
+     "benzin": 76.7,
+     "motorin": 90.9,
      "lpg": 46.69
     },
     "Shell": {
@@ -3405,18 +3408,18 @@
     },
     "Aytemiz": {
      "benzin": 76.61,
-     "motorin": 87.69,
+     "motorin": 90.82,
      "lpg": 46.81
     }
    },
    "onceki": {
     "Opet": {
-     "benzin": 76.51,
-     "motorin": 87.61
+     "benzin": 76.64,
+     "motorin": 87.71
     },
     "Petrol Ofisi": {
-     "benzin": 76.5,
-     "motorin": 87.6
+     "benzin": 76.6,
+     "motorin": 87.7
     },
     "Shell": {
      "motorin": 87.6,
@@ -3424,16 +3427,16 @@
     },
     "Aytemiz": {
      "benzin": 64.71,
-     "motorin": 67.03,
+     "motorin": 87.69,
      "lpg": 32.16
     }
    }
   },
   "67": {
    "ad": "Zonguldak",
-   "tarih": "2026-12-21",
-   "benzin": 76.22,
-   "motorin": 87.09,
+   "tarih": "2026-12-22",
+   "benzin": 76.32,
+   "motorin": 90.33,
    "lpg": 46.59,
    "kaynak": {
     "benzin": "Opet",
@@ -3442,12 +3445,12 @@
    },
    "markalar": {
     "Opet": {
-     "benzin": 76.22,
-     "motorin": 87.09
+     "benzin": 76.32,
+     "motorin": 90.33
     },
     "Petrol Ofisi": {
      "benzin": 76.2,
-     "motorin": 87.1,
+     "motorin": 90.3,
      "lpg": 46.59
     },
     "Shell": {
@@ -3457,18 +3460,18 @@
     },
     "Aytemiz": {
      "benzin": 76.2,
-     "motorin": 87.08,
+     "motorin": 90.22,
      "lpg": 46.79
     }
    },
    "onceki": {
     "Opet": {
-     "benzin": 76.09,
-     "motorin": 86.99
+     "benzin": 76.22,
+     "motorin": 87.09
     },
     "Petrol Ofisi": {
      "benzin": 76.1,
-     "motorin": 87.0
+     "motorin": 87.1
     },
     "Shell": {
      "motorin": 87.0,
@@ -3476,16 +3479,16 @@
     },
     "Aytemiz": {
      "benzin": 64.3,
-     "motorin": 66.42,
+     "motorin": 87.08,
      "lpg": 32.04
     }
    }
   },
   "68": {
    "ad": "Aksaray",
-   "tarih": "2026-12-21",
-   "benzin": 76.86,
-   "motorin": 87.92,
+   "tarih": "2026-12-22",
+   "benzin": 76.96,
+   "motorin": 91.16,
    "lpg": 46.59,
    "kaynak": {
     "benzin": "Opet",
@@ -3494,12 +3497,12 @@
    },
    "markalar": {
     "Opet": {
-     "benzin": 76.86,
-     "motorin": 87.92
+     "benzin": 76.96,
+     "motorin": 91.16
     },
     "Petrol Ofisi": {
      "benzin": 76.9,
-     "motorin": 88.0,
+     "motorin": 91.2,
      "lpg": 46.59
     },
     "Shell": {
@@ -3509,18 +3512,18 @@
     },
     "Aytemiz": {
      "benzin": 76.83,
-     "motorin": 87.9,
+     "motorin": 91.12,
      "lpg": 46.93
     }
    },
    "onceki": {
     "Opet": {
-     "benzin": 76.73,
-     "motorin": 87.82
+     "benzin": 76.86,
+     "motorin": 87.92
     },
     "Petrol Ofisi": {
      "benzin": 76.8,
-     "motorin": 87.9
+     "motorin": 88.0
     },
     "Shell": {
      "motorin": 87.8,
@@ -3528,16 +3531,16 @@
     },
     "Aytemiz": {
      "benzin": 64.93,
-     "motorin": 67.24,
+     "motorin": 87.9,
      "lpg": 32.18
     }
    }
   },
   "69": {
    "ad": "Bayburt",
-   "tarih": "2026-12-21",
-   "benzin": 76.72,
-   "motorin": 87.81,
+   "tarih": "2026-12-22",
+   "benzin": 76.81,
+   "motorin": 91.05,
    "lpg": 47.79,
    "kaynak": {
     "benzin": "Opet",
@@ -3546,12 +3549,12 @@
    },
    "markalar": {
     "Opet": {
-     "benzin": 76.72,
-     "motorin": 87.81
+     "benzin": 76.81,
+     "motorin": 91.05
     },
     "Petrol Ofisi": {
      "benzin": 76.9,
-     "motorin": 88.0,
+     "motorin": 91.2,
      "lpg": 47.79
     },
     "Shell": {
@@ -3561,18 +3564,18 @@
     },
     "Aytemiz": {
      "benzin": 76.69,
-     "motorin": 87.79,
+     "motorin": 91.12,
      "lpg": 47.94
     }
    },
    "onceki": {
     "Opet": {
-     "benzin": 76.59,
-     "motorin": 87.71
+     "benzin": 76.72,
+     "motorin": 87.81
     },
     "Petrol Ofisi": {
      "benzin": 76.8,
-     "motorin": 87.9
+     "motorin": 88.0
     },
     "Shell": {
      "motorin": 87.7,
@@ -3580,16 +3583,16 @@
     },
     "Aytemiz": {
      "benzin": 64.79,
-     "motorin": 67.1,
+     "motorin": 87.79,
      "lpg": 32.79
     }
    }
   },
   "70": {
    "ad": "Karaman",
-   "tarih": "2026-12-21",
-   "benzin": 76.83,
-   "motorin": 87.92,
+   "tarih": "2026-12-22",
+   "benzin": 76.93,
+   "motorin": 91.16,
    "lpg": 47.11,
    "kaynak": {
     "benzin": "Opet",
@@ -3598,12 +3601,12 @@
    },
    "markalar": {
     "Opet": {
-     "benzin": 76.83,
-     "motorin": 87.92
+     "benzin": 76.93,
+     "motorin": 91.16
     },
     "Petrol Ofisi": {
      "benzin": 76.9,
-     "motorin": 88.0,
+     "motorin": 91.2,
      "lpg": 47.11
     },
     "Shell": {
@@ -3613,18 +3616,18 @@
     },
     "Aytemiz": {
      "benzin": 76.81,
-     "motorin": 87.9,
+     "motorin": 91.12,
      "lpg": 47.21
     }
    },
    "onceki": {
     "Opet": {
-     "benzin": 76.7,
-     "motorin": 87.82
+     "benzin": 76.83,
+     "motorin": 87.92
     },
     "Petrol Ofisi": {
      "benzin": 76.8,
-     "motorin": 87.9
+     "motorin": 88.0
     },
     "Shell": {
      "motorin": 87.8,
@@ -3632,16 +3635,16 @@
     },
     "Aytemiz": {
      "benzin": 64.91,
-     "motorin": 67.24,
+     "motorin": 87.9,
      "lpg": 32.56
     }
    }
   },
   "71": {
    "ad": "Kırıkkale",
-   "tarih": "2026-12-21",
-   "benzin": 76.25,
-   "motorin": 87.32,
+   "tarih": "2026-12-22",
+   "benzin": 76.35,
+   "motorin": 90.56,
    "lpg": 46.49,
    "kaynak": {
     "benzin": "Opet",
@@ -3650,12 +3653,12 @@
    },
    "markalar": {
     "Opet": {
-     "benzin": 76.25,
-     "motorin": 87.32
+     "benzin": 76.35,
+     "motorin": 90.56
     },
     "Petrol Ofisi": {
      "benzin": 76.3,
-     "motorin": 87.4,
+     "motorin": 90.6,
      "lpg": 46.49
     },
     "Shell": {
@@ -3665,18 +3668,18 @@
     },
     "Aytemiz": {
      "benzin": 76.23,
-     "motorin": 87.3,
+     "motorin": 90.52,
      "lpg": 46.55
     }
    },
    "onceki": {
     "Opet": {
-     "benzin": 76.12,
-     "motorin": 87.22
+     "benzin": 76.25,
+     "motorin": 87.32
     },
     "Petrol Ofisi": {
      "benzin": 76.2,
-     "motorin": 87.3
+     "motorin": 87.4
     },
     "Shell": {
      "motorin": 87.3,
@@ -3684,16 +3687,16 @@
     },
     "Aytemiz": {
      "benzin": 64.33,
-     "motorin": 66.64,
+     "motorin": 87.3,
      "lpg": 31.9
     }
    }
   },
   "72": {
    "ad": "Batman",
-   "tarih": "2026-12-21",
-   "benzin": 77.42,
-   "motorin": 88.6,
+   "tarih": "2026-12-22",
+   "benzin": 77.52,
+   "motorin": 91.84,
    "lpg": 47.44,
    "kaynak": {
     "benzin": "Opet",
@@ -3702,12 +3705,12 @@
    },
    "markalar": {
     "Opet": {
-     "benzin": 77.42,
-     "motorin": 88.6
+     "benzin": 77.52,
+     "motorin": 91.84
     },
     "Petrol Ofisi": {
      "benzin": 77.5,
-     "motorin": 88.7,
+     "motorin": 91.9,
      "lpg": 47.44
     },
     "Shell": {
@@ -3717,18 +3720,18 @@
     },
     "Aytemiz": {
      "benzin": 77.4,
-     "motorin": 88.58,
+     "motorin": 91.82,
      "lpg": 47.62
     }
    },
    "onceki": {
     "Opet": {
-     "benzin": 77.29,
-     "motorin": 88.5
+     "benzin": 77.42,
+     "motorin": 88.6
     },
     "Petrol Ofisi": {
      "benzin": 77.4,
-     "motorin": 88.6
+     "motorin": 88.7
     },
     "Shell": {
      "motorin": 88.5,
@@ -3736,16 +3739,16 @@
     },
     "Aytemiz": {
      "benzin": 65.5,
-     "motorin": 67.92,
+     "motorin": 88.58,
      "lpg": 32.57
     }
    }
   },
   "73": {
    "ad": "Şırnak",
-   "tarih": "2026-12-21",
-   "benzin": 77.54,
-   "motorin": 88.72,
+   "tarih": "2026-12-22",
+   "benzin": 77.64,
+   "motorin": 91.96,
    "lpg": 47.65,
    "kaynak": {
     "benzin": "Opet",
@@ -3754,12 +3757,12 @@
    },
    "markalar": {
     "Opet": {
-     "benzin": 77.54,
-     "motorin": 88.72
+     "benzin": 77.64,
+     "motorin": 91.96
     },
     "Petrol Ofisi": {
      "benzin": 77.6,
-     "motorin": 88.8,
+     "motorin": 92.0,
      "lpg": 47.65
     },
     "Shell": {
@@ -3769,18 +3772,18 @@
     },
     "Aytemiz": {
      "benzin": 77.52,
-     "motorin": 88.71,
+     "motorin": 91.92,
      "lpg": 47.8
     }
    },
    "onceki": {
     "Opet": {
-     "benzin": 77.41,
-     "motorin": 88.62
+     "benzin": 77.54,
+     "motorin": 88.72
     },
     "Petrol Ofisi": {
      "benzin": 77.5,
-     "motorin": 88.7
+     "motorin": 88.8
     },
     "Shell": {
      "motorin": 88.6,
@@ -3788,16 +3791,16 @@
     },
     "Aytemiz": {
      "benzin": 65.59,
-     "motorin": 68.02,
+     "motorin": 88.71,
      "lpg": 32.85
     }
    }
   },
   "74": {
    "ad": "Bartın",
-   "tarih": "2026-12-21",
-   "benzin": 76.27,
-   "motorin": 87.16,
+   "tarih": "2026-12-22",
+   "benzin": 76.37,
+   "motorin": 90.4,
    "lpg": 46.49,
    "kaynak": {
     "benzin": "Opet",
@@ -3806,12 +3809,12 @@
    },
    "markalar": {
     "Opet": {
-     "benzin": 76.27,
-     "motorin": 87.16
+     "benzin": 76.37,
+     "motorin": 90.4
     },
     "Petrol Ofisi": {
      "benzin": 76.4,
-     "motorin": 87.3,
+     "motorin": 90.5,
      "lpg": 46.49
     },
     "Shell": {
@@ -3821,18 +3824,18 @@
     },
     "Aytemiz": {
      "benzin": 76.24,
-     "motorin": 87.13,
+     "motorin": 90.42,
      "lpg": 46.67
     }
    },
    "onceki": {
     "Opet": {
-     "benzin": 76.14,
-     "motorin": 87.06
+     "benzin": 76.27,
+     "motorin": 87.16
     },
     "Petrol Ofisi": {
      "benzin": 76.3,
-     "motorin": 87.2
+     "motorin": 87.3
     },
     "Shell": {
      "motorin": 87.1,
@@ -3840,16 +3843,16 @@
     },
     "Aytemiz": {
      "benzin": 64.34,
-     "motorin": 66.47,
+     "motorin": 87.13,
      "lpg": 31.92
     }
    }
   },
   "75": {
    "ad": "Ardahan",
-   "tarih": "2026-12-21",
-   "benzin": 77.02,
-   "motorin": 88.12,
+   "tarih": "2026-12-22",
+   "benzin": 77.12,
+   "motorin": 91.36,
    "lpg": 47.49,
    "kaynak": {
     "benzin": "Opet",
@@ -3858,12 +3861,12 @@
    },
    "markalar": {
     "Opet": {
-     "benzin": 77.02,
-     "motorin": 88.12
+     "benzin": 77.12,
+     "motorin": 91.36
     },
     "Petrol Ofisi": {
      "benzin": 77.1,
-     "motorin": 88.2,
+     "motorin": 91.4,
      "lpg": 47.49
     },
     "Shell": {
@@ -3873,18 +3876,18 @@
     },
     "Aytemiz": {
      "benzin": 76.99,
-     "motorin": 88.1,
+     "motorin": 91.32,
      "lpg": 47.63
     }
    },
    "onceki": {
     "Opet": {
-     "benzin": 76.89,
-     "motorin": 88.02
+     "benzin": 77.02,
+     "motorin": 88.12
     },
     "Petrol Ofisi": {
      "benzin": 77.0,
-     "motorin": 88.1
+     "motorin": 88.2
     },
     "Shell": {
      "motorin": 88.0,
@@ -3892,16 +3895,16 @@
     },
     "Aytemiz": {
      "benzin": 65.09,
-     "motorin": 67.41,
+     "motorin": 88.1,
      "lpg": 32.98
     }
    }
   },
   "76": {
    "ad": "Iğdır",
-   "tarih": "2026-12-21",
-   "benzin": 77.49,
-   "motorin": 88.58,
+   "tarih": "2026-12-22",
+   "benzin": 77.59,
+   "motorin": 91.82,
    "lpg": 48.49,
    "kaynak": {
     "benzin": "Opet",
@@ -3910,12 +3913,12 @@
    },
    "markalar": {
     "Opet": {
-     "benzin": 77.49,
-     "motorin": 88.58
+     "benzin": 77.59,
+     "motorin": 91.82
     },
     "Petrol Ofisi": {
      "benzin": 77.6,
-     "motorin": 88.7,
+     "motorin": 91.9,
      "lpg": 48.49
     },
     "Shell": {
@@ -3925,18 +3928,18 @@
     },
     "Aytemiz": {
      "benzin": 77.47,
-     "motorin": 88.56,
+     "motorin": 91.82,
      "lpg": 48.7
     }
    },
    "onceki": {
     "Opet": {
-     "benzin": 77.36,
-     "motorin": 88.48
+     "benzin": 77.49,
+     "motorin": 88.58
     },
     "Petrol Ofisi": {
      "benzin": 77.5,
-     "motorin": 88.6
+     "motorin": 88.7
     },
     "Shell": {
      "motorin": 88.5,
@@ -3944,16 +3947,16 @@
     },
     "Aytemiz": {
      "benzin": 65.32,
-     "motorin": 67.66,
+     "motorin": 88.56,
      "lpg": 33.25
     }
    }
   },
   "77": {
    "ad": "Yalova",
-   "tarih": "2026-12-21",
-   "benzin": 75.66,
-   "motorin": 86.54,
+   "tarih": "2026-12-22",
+   "benzin": 75.77,
+   "motorin": 89.78,
    "lpg": 45.8,
    "kaynak": {
     "benzin": "Opet",
@@ -3962,12 +3965,12 @@
    },
    "markalar": {
     "Opet": {
-     "benzin": 75.66,
-     "motorin": 86.54
+     "benzin": 75.77,
+     "motorin": 89.78
     },
     "Petrol Ofisi": {
      "benzin": 75.7,
-     "motorin": 86.6,
+     "motorin": 89.8,
      "lpg": 45.8
     },
     "Shell": {
@@ -3977,18 +3980,18 @@
     },
     "Aytemiz": {
      "benzin": 75.65,
-     "motorin": 86.53,
+     "motorin": 89.72,
      "lpg": 45.96
     }
    },
    "onceki": {
     "Opet": {
-     "benzin": 75.53,
-     "motorin": 86.44
+     "benzin": 75.66,
+     "motorin": 86.54
     },
     "Petrol Ofisi": {
      "benzin": 75.6,
-     "motorin": 86.5
+     "motorin": 86.6
     },
     "Shell": {
      "motorin": 86.5,
@@ -3996,16 +3999,16 @@
     },
     "Aytemiz": {
      "benzin": 63.75,
-     "motorin": 65.87,
+     "motorin": 86.53,
      "lpg": 31.41
     }
    }
   },
   "78": {
    "ad": "Karabük",
-   "tarih": "2026-12-21",
-   "benzin": 76.28,
-   "motorin": 87.16,
+   "tarih": "2026-12-22",
+   "benzin": 76.38,
+   "motorin": 90.4,
    "lpg": 46.29,
    "kaynak": {
     "benzin": "Opet",
@@ -4014,12 +4017,12 @@
    },
    "markalar": {
     "Opet": {
-     "benzin": 76.28,
-     "motorin": 87.16
+     "benzin": 76.38,
+     "motorin": 90.4
     },
     "Petrol Ofisi": {
      "benzin": 76.4,
-     "motorin": 87.3,
+     "motorin": 90.5,
      "lpg": 46.29
     },
     "Shell": {
@@ -4029,18 +4032,18 @@
     },
     "Aytemiz": {
      "benzin": 76.26,
-     "motorin": 87.14,
+     "motorin": 90.42,
      "lpg": 46.48
     }
    },
    "onceki": {
     "Opet": {
-     "benzin": 76.15,
-     "motorin": 87.06
+     "benzin": 76.28,
+     "motorin": 87.16
     },
     "Petrol Ofisi": {
      "benzin": 76.3,
-     "motorin": 87.2
+     "motorin": 87.3
     },
     "Shell": {
      "motorin": 87.1,
@@ -4048,16 +4051,16 @@
     },
     "Aytemiz": {
      "benzin": 64.36,
-     "motorin": 66.48,
+     "motorin": 87.14,
      "lpg": 31.73
     }
    }
   },
   "79": {
    "ad": "Kilis",
-   "tarih": "2026-12-21",
-   "benzin": 76.65,
-   "motorin": 87.75,
+   "tarih": "2026-12-22",
+   "benzin": 76.75,
+   "motorin": 91.0,
    "lpg": 47.11,
    "kaynak": {
     "benzin": "Opet",
@@ -4066,12 +4069,12 @@
    },
    "markalar": {
     "Opet": {
-     "benzin": 76.65,
-     "motorin": 87.75
+     "benzin": 76.75,
+     "motorin": 91.0
     },
     "Petrol Ofisi": {
      "benzin": 76.7,
-     "motorin": 87.8,
+     "motorin": 91.0,
      "lpg": 47.11
     },
     "Shell": {
@@ -4081,18 +4084,18 @@
     },
     "Aytemiz": {
      "benzin": 76.63,
-     "motorin": 87.73,
+     "motorin": 90.92,
      "lpg": 47.31
     }
    },
    "onceki": {
     "Opet": {
-     "benzin": 76.52,
-     "motorin": 87.66
+     "benzin": 76.65,
+     "motorin": 87.75
     },
     "Petrol Ofisi": {
      "benzin": 76.6,
-     "motorin": 87.7
+     "motorin": 87.8
     },
     "Shell": {
      "motorin": 87.7,
@@ -4100,16 +4103,16 @@
     },
     "Aytemiz": {
      "benzin": 64.73,
-     "motorin": 67.07,
+     "motorin": 87.73,
      "lpg": 32.46
     }
    }
   },
   "80": {
    "ad": "Osmaniye",
-   "tarih": "2026-12-21",
-   "benzin": 76.66,
-   "motorin": 87.76,
+   "tarih": "2026-12-22",
+   "benzin": 76.76,
+   "motorin": 91.0,
    "lpg": 47.34,
    "kaynak": {
     "benzin": "Opet",
@@ -4118,12 +4121,12 @@
    },
    "markalar": {
     "Opet": {
-     "benzin": 76.66,
-     "motorin": 87.76
+     "benzin": 76.76,
+     "motorin": 91.0
     },
     "Petrol Ofisi": {
      "benzin": 76.7,
-     "motorin": 87.8,
+     "motorin": 91.0,
      "lpg": 47.34
     },
     "Shell": {
@@ -4133,18 +4136,18 @@
     },
     "Aytemiz": {
      "benzin": 76.64,
-     "motorin": 87.74,
+     "motorin": 90.92,
      "lpg": 47.5
     }
    },
    "onceki": {
     "Opet": {
-     "benzin": 76.53,
-     "motorin": 87.66
+     "benzin": 76.66,
+     "motorin": 87.76
     },
     "Petrol Ofisi": {
      "benzin": 76.6,
-     "motorin": 87.7
+     "motorin": 87.8
     },
     "Shell": {
      "motorin": 87.7,
@@ -4152,16 +4155,16 @@
     },
     "Aytemiz": {
      "benzin": 64.72,
-     "motorin": 67.06,
+     "motorin": 87.74,
      "lpg": 32.45
     }
    }
   },
   "81": {
    "ad": "Düzce",
-   "tarih": "2026-12-21",
-   "benzin": 75.87,
-   "motorin": 86.74,
+   "tarih": "2026-12-22",
+   "benzin": 75.97,
+   "motorin": 89.98,
    "lpg": 46.29,
    "kaynak": {
     "benzin": "Opet",
@@ -4170,12 +4173,12 @@
    },
    "markalar": {
     "Opet": {
-     "benzin": 75.87,
-     "motorin": 86.74
+     "benzin": 75.97,
+     "motorin": 89.98
     },
     "Petrol Ofisi": {
      "benzin": 75.9,
-     "motorin": 86.8,
+     "motorin": 90.0,
      "lpg": 46.29
     },
     "Shell": {
@@ -4185,18 +4188,18 @@
     },
     "Aytemiz": {
      "benzin": 75.85,
-     "motorin": 86.72,
+     "motorin": 89.92,
      "lpg": 46.49
     }
    },
    "onceki": {
     "Opet": {
-     "benzin": 75.74,
-     "motorin": 86.64
+     "benzin": 75.87,
+     "motorin": 86.74
     },
     "Petrol Ofisi": {
      "benzin": 75.8,
-     "motorin": 86.7
+     "motorin": 86.8
     },
     "Shell": {
      "motorin": 86.7,
@@ -4204,7 +4207,7 @@
     },
     "Aytemiz": {
      "benzin": 63.95,
-     "motorin": 66.06,
+     "motorin": 86.72,
      "lpg": 31.64
     }
    }
@@ -4220,7 +4223,7 @@
     12.99,
     16.49
    ],
-   "tarih": "2026-12-21",
+   "tarih": "2026-12-22",
    "kaynak": "https://zes.net/tr/fiyatlandirma"
   },
   "Trugo": {
@@ -4232,7 +4235,7 @@
     12.0,
     14.98
    ],
-   "tarih": "2026-12-21",
+   "tarih": "2026-12-22",
    "kaynak": "https://www.trugo.com.tr/price"
   },
   "OtoPriz": {
@@ -4244,7 +4247,7 @@
     9.73,
     13.9
    ],
-   "tarih": "2026-12-21",
+   "tarih": "2026-12-22",
    "kaynak": "https://otopriz.com.tr/uyelik-ve-tarifeler"
   },
   "Aksa Şarj": {
@@ -4256,7 +4259,7 @@
     11.99,
     13.99
    ],
-   "tarih": "2026-12-21",
+   "tarih": "2026-12-22",
    "kaynak": "https://www.aksasarj.com.tr/ucretler"
   },
   "WAT Mobilite": {
@@ -4268,7 +4271,7 @@
     11.99,
     14.49
    ],
-   "tarih": "2026-12-21",
+   "tarih": "2026-12-22",
    "kaynak": "https://www.watmobilite.com/cozumler/kamusal-alanlar"
   },
   "Toger": {
@@ -4280,7 +4283,7 @@
     13.39,
     13.39
    ],
-   "tarih": "2026-12-21",
+   "tarih": "2026-12-22",
    "kaynak": "https://www.toger.co/"
   }
  }
