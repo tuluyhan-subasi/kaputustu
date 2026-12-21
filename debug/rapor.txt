@@ -1,6 +1,6 @@
 1 Adana: benzin=76.78, motorin=87.85, lpg=46.91 | Aytemiz, Opet, Petrol Ofisi, Shell
 2 Adıyaman: benzin=77.13, motorin=88.22, lpg=47.14 | Aytemiz, Opet, Petrol Ofisi, Shell
-3 Afyonkarahisar: benzin=77.06, motorin=88.27, lpg=49.29 | Aytemiz, Opet, Shell
+3 Afyonkarahisar: benzin=77.06, motorin=88.27, lpg=46.5 | Aytemiz, Opet, Petrol Ofisi, Shell
 4 Ağrı: benzin=77.51, motorin=88.59, lpg=48.49 | Aytemiz, Opet, Petrol Ofisi, Shell
 5 Amasya: benzin=76.55, motorin=87.6, lpg=47.09 | Aytemiz, Opet, Petrol Ofisi, Shell
 6 Ankara: benzin=75.95, motorin=87.02, lpg=46.59 | Aytemiz, Opet, Petrol Ofisi, Shell

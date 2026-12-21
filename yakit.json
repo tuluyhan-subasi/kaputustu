@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-20T23:21:58Z",
+ "guncelleme": "2026-12-21T05:13:24Z",
  "aciklama": "İl ortalaması (ilçelerin ortancası), TL/litre. Benzin: kurşunsuz 95, motorin: standart, LPG: otogaz. markalar: şirket şirket il fiyatı; onceki: bir önceki farklı değer; eski: o markanın son alınabildiği tarih.",
  "iller": {
   "1": {
@@ -111,16 +111,21 @@
    "tarih": "2026-12-21",
    "benzin": 77.06,
    "motorin": 88.27,
-   "lpg": 49.29,
+   "lpg": 46.5,
    "kaynak": {
     "benzin": "Opet",
     "motorin": "Opet",
-    "lpg": "Shell"
+    "lpg": "Petrol Ofisi"
    },
    "markalar": {
     "Opet": {
      "benzin": 77.06,
      "motorin": 88.27
+    },
+    "Petrol Ofisi": {
+     "benzin": 77.1,
+     "motorin": 88.3,
+     "lpg": 46.5
     },
     "Shell": {
      "motorin": 88.3,
@@ -131,12 +136,6 @@
      "benzin": 77.03,
      "motorin": 88.25,
      "lpg": 46.85
-    },
-    "Petrol Ofisi": {
-     "benzin": 77.1,
-     "motorin": 88.3,
-     "lpg": 46.5,
-     "eski": "2026-12-20"
     }
    },
    "onceki": {
