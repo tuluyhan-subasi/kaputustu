@@ -1,10 +1,10 @@
 {
- "guncelleme": "2026-12-22T15:47:26Z",
+ "guncelleme": "2026-12-22T21:24:56Z",
  "aciklama": "İl ortalaması (ilçelerin ortancası), TL/litre. Benzin: kurşunsuz 95, motorin: standart, LPG: otogaz. markalar: şirket şirket il fiyatı; onceki: bir önceki farklı değer; eski: o markanın son alınabildiği tarih.",
  "iller": {
   "1": {
    "ad": "Adana",
-   "tarih": "2026-12-22",
+   "tarih": "2026-12-23",
    "benzin": 76.88,
    "motorin": 91.09,
    "lpg": 46.91,
@@ -56,7 +56,7 @@
   },
   "2": {
    "ad": "Adıyaman",
-   "tarih": "2026-12-22",
+   "tarih": "2026-12-23",
    "benzin": 77.23,
    "motorin": 91.45,
    "lpg": 47.14,
@@ -108,7 +108,7 @@
   },
   "3": {
    "ad": "Afyonkarahisar",
-   "tarih": "2026-12-22",
+   "tarih": "2026-12-23",
    "benzin": 77.16,
    "motorin": 91.51,
    "lpg": 46.5,
@@ -159,7 +159,7 @@
   },
   "4": {
    "ad": "Ağrı",
-   "tarih": "2026-12-22",
+   "tarih": "2026-12-23",
    "benzin": 77.61,
    "motorin": 91.83,
    "lpg": 48.49,
@@ -211,7 +211,7 @@
   },
   "5": {
    "ad": "Amasya",
-   "tarih": "2026-12-22",
+   "tarih": "2026-12-23",
    "benzin": 76.65,
    "motorin": 90.84,
    "lpg": 47.09,
@@ -263,7 +263,7 @@
   },
   "6": {
    "ad": "Ankara",
-   "tarih": "2026-12-22",
+   "tarih": "2026-12-23",
    "benzin": 76.05,
    "motorin": 90.26,
    "lpg": 46.59,
@@ -315,7 +315,7 @@
   },
   "7": {
    "ad": "Antalya",
-   "tarih": "2026-12-22",
+   "tarih": "2026-12-23",
    "benzin": 77.31,
    "motorin": 91.57,
    "lpg": 46.7,
@@ -367,7 +367,7 @@
   },
   "8": {
    "ad": "Artvin",
-   "tarih": "2026-12-22",
+   "tarih": "2026-12-23",
    "benzin": 76.95,
    "motorin": 91.17,
    "lpg": 47.99,
@@ -419,7 +419,7 @@
   },
   "9": {
    "ad": "Aydın",
-   "tarih": "2026-12-22",
+   "tarih": "2026-12-23",
    "benzin": 76.55,
    "motorin": 90.8,
    "lpg": 46.6,
@@ -471,7 +471,7 @@
   },
   "10": {
    "ad": "Balıkesir",
-   "tarih": "2026-12-22",
+   "tarih": "2026-12-23",
    "benzin": 76.64,
    "motorin": 90.88,
    "lpg": 46.0,
@@ -523,7 +523,7 @@
   },
   "11": {
    "ad": "Bilecik",
-   "tarih": "2026-12-22",
+   "tarih": "2026-12-23",
    "benzin": 76.02,
    "motorin": 90.02,
    "lpg": 45.9,
@@ -575,7 +575,7 @@
   },
   "12": {
    "ad": "Bingöl",
-   "tarih": "2026-12-22",
+   "tarih": "2026-12-23",
    "benzin": 77.61,
    "motorin": 91.93,
    "lpg": 47.59,
@@ -627,7 +627,7 @@
   },
   "13": {
    "ad": "Bitlis",
-   "tarih": "2026-12-22",
+   "tarih": "2026-12-23",
    "benzin": 77.66,
    "motorin": 92.0,
    "lpg": 47.21,
@@ -679,7 +679,7 @@
   },
   "14": {
    "ad": "Bolu",
-   "tarih": "2026-12-22",
+   "tarih": "2026-12-23",
    "benzin": 76.14,
    "motorin": 90.12,
    "lpg": 46.29,
@@ -731,7 +731,7 @@
   },
   "15": {
    "ad": "Burdur",
-   "tarih": "2026-12-22",
+   "tarih": "2026-12-23",
    "benzin": 77.1,
    "motorin": 91.41,
    "lpg": 46.7,
@@ -783,7 +783,7 @@
   },
   "16": {
    "ad": "Bursa",
-   "tarih": "2026-12-22",
+   "tarih": "2026-12-23",
    "benzin": 76.13,
    "motorin": 90.15,
    "lpg": 45.9,
@@ -835,7 +835,7 @@
   },
   "17": {
    "ad": "Çanakkale",
-   "tarih": "2026-12-22",
+   "tarih": "2026-12-23",
    "benzin": 76.7,
    "motorin": 90.92,
    "lpg": 46.1,
@@ -887,7 +887,7 @@
   },
   "18": {
    "ad": "Çankırı",
-   "tarih": "2026-12-22",
+   "tarih": "2026-12-23",
    "benzin": 76.46,
    "motorin": 90.68,
    "lpg": 46.79,
@@ -939,7 +939,7 @@
   },
   "19": {
    "ad": "Çorum",
-   "tarih": "2026-12-22",
+   "tarih": "2026-12-23",
    "benzin": 76.65,
    "motorin": 90.84,
    "lpg": 46.69,
@@ -991,7 +991,7 @@
   },
   "20": {
    "ad": "Denizli",
-   "tarih": "2026-12-22",
+   "tarih": "2026-12-23",
    "benzin": 76.81,
    "motorin": 91.08,
    "lpg": 46.4,
@@ -1043,7 +1043,7 @@
   },
   "21": {
    "ad": "Diyarbakır",
-   "tarih": "2026-12-22",
+   "tarih": "2026-12-23",
    "benzin": 77.52,
    "motorin": 91.84,
    "lpg": 47.56,
@@ -1095,7 +1095,7 @@
   },
   "22": {
    "ad": "Edirne",
-   "tarih": "2026-12-22",
+   "tarih": "2026-12-23",
    "benzin": 76.18,
    "motorin": 90.41,
    "lpg": 46.6,
@@ -1147,7 +1147,7 @@
   },
   "23": {
    "ad": "Elazığ",
-   "tarih": "2026-12-22",
+   "tarih": "2026-12-23",
    "benzin": 77.7,
    "motorin": 91.98,
    "lpg": 47.11,
@@ -1199,7 +1199,7 @@
   },
   "24": {
    "ad": "Erzincan",
-   "tarih": "2026-12-22",
+   "tarih": "2026-12-23",
    "benzin": 77.06,
    "motorin": 91.29,
    "lpg": 47.99,
@@ -1251,7 +1251,7 @@
   },
   "25": {
    "ad": "Erzurum",
-   "tarih": "2026-12-22",
+   "tarih": "2026-12-23",
    "benzin": 77.11,
    "motorin": 91.35,
    "lpg": 47.69,
@@ -1303,7 +1303,7 @@
   },
   "26": {
    "ad": "Eskişehir",
-   "tarih": "2026-12-22",
+   "tarih": "2026-12-23",
    "benzin": 76.33,
    "motorin": 90.34,
    "lpg": 46.0,
@@ -1355,7 +1355,7 @@
   },
   "27": {
    "ad": "Gaziantep",
-   "tarih": "2026-12-22",
+   "tarih": "2026-12-23",
    "benzin": 77.03,
    "motorin": 91.22,
    "lpg": 46.71,
@@ -1407,7 +1407,7 @@
   },
   "28": {
    "ad": "Giresun",
-   "tarih": "2026-12-22",
+   "tarih": "2026-12-23",
    "benzin": 76.85,
    "motorin": 91.1,
    "lpg": 47.29,
@@ -1459,7 +1459,7 @@
   },
   "29": {
    "ad": "Gümüşhane",
-   "tarih": "2026-12-22",
+   "tarih": "2026-12-23",
    "benzin": 76.82,
    "motorin": 91.05,
    "lpg": 47.29,
@@ -1511,7 +1511,7 @@
   },
   "30": {
    "ad": "Hakkari",
-   "tarih": "2026-12-22",
+   "tarih": "2026-12-23",
    "benzin": 77.69,
    "motorin": 91.99,
    "lpg": 48.27,
@@ -1562,7 +1562,7 @@
   },
   "31": {
    "ad": "Hatay",
-   "tarih": "2026-12-22",
+   "tarih": "2026-12-23",
    "benzin": 76.78,
    "motorin": 91.01,
    "lpg": 46.81,
@@ -1614,7 +1614,7 @@
   },
   "32": {
    "ad": "Isparta",
-   "tarih": "2026-12-22",
+   "tarih": "2026-12-23",
    "benzin": 77.16,
    "motorin": 91.48,
    "lpg": 46.6,
@@ -1666,7 +1666,7 @@
   },
   "33": {
    "ad": "Mersin",
-   "tarih": "2026-12-22",
+   "tarih": "2026-12-23",
    "benzin": 76.88,
    "motorin": 91.08,
    "lpg": 47.21,
@@ -1718,7 +1718,7 @@
   },
   "34": {
    "ad": "İstanbul",
-   "tarih": "2026-12-22",
+   "tarih": "2026-12-23",
    "benzin": 74.89,
    "motorin": 89.07,
    "lpg": 46.5,
@@ -1770,7 +1770,7 @@
   },
   "35": {
    "ad": "İzmir",
-   "tarih": "2026-12-22",
+   "tarih": "2026-12-23",
    "benzin": 76.33,
    "motorin": 90.57,
    "lpg": 46.5,
@@ -1822,7 +1822,7 @@
   },
   "36": {
    "ad": "Kars",
-   "tarih": "2026-12-22",
+   "tarih": "2026-12-23",
    "benzin": 77.12,
    "motorin": 91.35,
    "lpg": 47.59,
@@ -1874,7 +1874,7 @@
   },
   "37": {
    "ad": "Kastamonu",
-   "tarih": "2026-12-22",
+   "tarih": "2026-12-23",
    "benzin": 76.75,
    "motorin": 90.94,
    "lpg": 47.29,
@@ -1926,7 +1926,7 @@
   },
   "38": {
    "ad": "Kayseri",
-   "tarih": "2026-12-22",
+   "tarih": "2026-12-23",
    "benzin": 77.05,
    "motorin": 91.27,
    "lpg": 46.59,
@@ -1978,7 +1978,7 @@
   },
   "39": {
    "ad": "Kırklareli",
-   "tarih": "2026-12-22",
+   "tarih": "2026-12-23",
    "benzin": 76.16,
    "motorin": 90.38,
    "lpg": 46.5,
@@ -2030,7 +2030,7 @@
   },
   "40": {
    "ad": "Kırşehir",
-   "tarih": "2026-12-22",
+   "tarih": "2026-12-23",
    "benzin": 76.39,
    "motorin": 90.62,
    "lpg": 46.49,
@@ -2082,7 +2082,7 @@
   },
   "41": {
    "ad": "Kocaeli",
-   "tarih": "2026-12-22",
+   "tarih": "2026-12-23",
    "benzin": 75.5,
    "motorin": 89.51,
    "lpg": 45.7,
@@ -2134,7 +2134,7 @@
   },
   "42": {
    "ad": "Konya",
-   "tarih": "2026-12-22",
+   "tarih": "2026-12-23",
    "benzin": 77.07,
    "motorin": 91.42,
    "lpg": 46.59,
@@ -2186,7 +2186,7 @@
   },
   "43": {
    "ad": "Kütahya",
-   "tarih": "2026-12-22",
+   "tarih": "2026-12-23",
    "benzin": 77.01,
    "motorin": 91.02,
    "lpg": 46.6,
@@ -2238,7 +2238,7 @@
   },
   "44": {
    "ad": "Malatya",
-   "tarih": "2026-12-22",
+   "tarih": "2026-12-23",
    "benzin": 77.22,
    "motorin": 91.45,
    "lpg": 47.07,
@@ -2290,7 +2290,7 @@
   },
   "45": {
    "ad": "Manisa",
-   "tarih": "2026-12-22",
+   "tarih": "2026-12-23",
    "benzin": 76.41,
    "motorin": 90.64,
    "lpg": 46.5,
@@ -2342,7 +2342,7 @@
   },
   "46": {
    "ad": "Kahramanmaraş",
-   "tarih": "2026-12-22",
+   "tarih": "2026-12-23",
    "benzin": 77.01,
    "motorin": 91.25,
    "lpg": 46.84,
@@ -2394,7 +2394,7 @@
   },
   "47": {
    "ad": "Mardin",
-   "tarih": "2026-12-22",
+   "tarih": "2026-12-23",
    "benzin": 77.53,
    "motorin": 91.85,
    "lpg": 47.24,
@@ -2446,7 +2446,7 @@
   },
   "48": {
    "ad": "Muğla",
-   "tarih": "2026-12-22",
+   "tarih": "2026-12-23",
    "benzin": 76.82,
    "motorin": 91.07,
    "lpg": 46.5,
@@ -2498,7 +2498,7 @@
   },
   "49": {
    "ad": "Muş",
-   "tarih": "2026-12-22",
+   "tarih": "2026-12-23",
    "benzin": 77.66,
    "motorin": 91.97,
    "lpg": 47.58,
@@ -2550,7 +2550,7 @@
   },
   "50": {
    "ad": "Nevşehir",
-   "tarih": "2026-12-22",
+   "tarih": "2026-12-23",
    "benzin": 76.95,
    "motorin": 91.18,
    "lpg": 46.59,
@@ -2602,7 +2602,7 @@
   },
   "51": {
    "ad": "Niğde",
-   "tarih": "2026-12-22",
+   "tarih": "2026-12-23",
    "benzin": 76.88,
    "motorin": 91.08,
    "lpg": 46.29,
@@ -2654,24 +2654,19 @@
   },
   "52": {
    "ad": "Ordu",
-   "tarih": "2026-12-22",
+   "tarih": "2026-12-23",
    "benzin": 76.66,
    "motorin": 90.84,
-   "lpg": 46.89,
+   "lpg": 48.01,
    "kaynak": {
     "benzin": "Opet",
     "motorin": "Opet",
-    "lpg": "Petrol Ofisi"
+    "lpg": "Shell"
    },
    "markalar": {
     "Opet": {
      "benzin": 76.66,
      "motorin": 90.84
-    },
-    "Petrol Ofisi": {
-     "benzin": 76.6,
-     "motorin": 90.9,
-     "lpg": 46.89
     },
     "Shell": {
      "motorin": 90.7,
@@ -2682,16 +2677,18 @@
      "benzin": 76.54,
      "motorin": 90.82,
      "lpg": 46.99
+    },
+    "Petrol Ofisi": {
+     "benzin": 76.6,
+     "motorin": 90.9,
+     "lpg": 46.89,
+     "eski": "2026-12-22"
     }
    },
    "onceki": {
     "Opet": {
      "benzin": 76.56,
      "motorin": 87.6
-    },
-    "Petrol Ofisi": {
-     "benzin": 76.5,
-     "motorin": 87.7
     },
     "Shell": {
      "motorin": 87.6,
@@ -2706,24 +2703,19 @@
   },
   "53": {
    "ad": "Rize",
-   "tarih": "2026-12-22",
+   "tarih": "2026-12-23",
    "benzin": 76.81,
    "motorin": 91.03,
-   "lpg": 47.29,
+   "lpg": 49.29,
    "kaynak": {
     "benzin": "Opet",
     "motorin": "Opet",
-    "lpg": "Petrol Ofisi"
+    "lpg": "Shell"
    },
    "markalar": {
     "Opet": {
      "benzin": 76.81,
      "motorin": 91.03
-    },
-    "Petrol Ofisi": {
-     "benzin": 76.7,
-     "motorin": 91.0,
-     "lpg": 47.29
     },
     "Shell": {
      "motorin": 90.9,
@@ -2734,16 +2726,18 @@
      "benzin": 76.68,
      "motorin": 90.92,
      "lpg": 47.41
+    },
+    "Petrol Ofisi": {
+     "benzin": 76.7,
+     "motorin": 91.0,
+     "lpg": 47.29,
+     "eski": "2026-12-22"
     }
    },
    "onceki": {
     "Opet": {
      "benzin": 76.7,
      "motorin": 87.79
-    },
-    "Petrol Ofisi": {
-     "benzin": 74.5,
-     "motorin": 87.8
     },
     "Shell": {
      "motorin": 87.8,
@@ -2758,24 +2752,19 @@
   },
   "54": {
    "ad": "Sakarya",
-   "tarih": "2026-12-22",
+   "tarih": "2026-12-23",
    "benzin": 75.81,
    "motorin": 89.81,
-   "lpg": 45.8,
+   "lpg": 46.99,
    "kaynak": {
     "benzin": "Opet",
     "motorin": "Opet",
-    "lpg": "Petrol Ofisi"
+    "lpg": "Shell"
    },
    "markalar": {
     "Opet": {
      "benzin": 75.81,
      "motorin": 89.81
-    },
-    "Petrol Ofisi": {
-     "benzin": 75.7,
-     "motorin": 89.8,
-     "lpg": 45.8
     },
     "Shell": {
      "motorin": 89.7,
@@ -2786,16 +2775,18 @@
      "benzin": 75.69,
      "motorin": 89.72,
      "lpg": 45.95
+    },
+    "Petrol Ofisi": {
+     "benzin": 75.7,
+     "motorin": 89.8,
+     "lpg": 45.8,
+     "eski": "2026-12-22"
     }
    },
    "onceki": {
     "Opet": {
      "benzin": 75.71,
      "motorin": 86.57
-    },
-    "Petrol Ofisi": {
-     "benzin": 75.6,
-     "motorin": 86.6
     },
     "Shell": {
      "motorin": 86.6,
@@ -2810,7 +2801,7 @@
   },
   "55": {
    "ad": "Samsun",
-   "tarih": "2026-12-22",
+   "tarih": "2026-12-23",
    "benzin": 76.64,
    "motorin": 90.83,
    "lpg": 46.89,
@@ -2862,7 +2853,7 @@
   },
   "56": {
    "ad": "Siirt",
-   "tarih": "2026-12-22",
+   "tarih": "2026-12-23",
    "benzin": 77.56,
    "motorin": 91.88,
    "lpg": 47.34,
@@ -2914,7 +2905,7 @@
   },
   "57": {
    "ad": "Sinop",
-   "tarih": "2026-12-22",
+   "tarih": "2026-12-23",
    "benzin": 76.7,
    "motorin": 90.89,
    "lpg": 47.19,
@@ -2966,7 +2957,7 @@
   },
   "58": {
    "ad": "Sivas",
-   "tarih": "2026-12-22",
+   "tarih": "2026-12-23",
    "benzin": 77.06,
    "motorin": 91.25,
    "lpg": 46.99,
@@ -3018,7 +3009,7 @@
   },
   "59": {
    "ad": "Tekirdağ",
-   "tarih": "2026-12-22",
+   "tarih": "2026-12-23",
    "benzin": 75.77,
    "motorin": 89.99,
    "lpg": 46.4,
@@ -3070,7 +3061,7 @@
   },
   "60": {
    "ad": "Tokat",
-   "tarih": "2026-12-22",
+   "tarih": "2026-12-23",
    "benzin": 76.7,
    "motorin": 90.89,
    "lpg": 47.29,
@@ -3122,7 +3113,7 @@
   },
   "61": {
    "ad": "Trabzon",
-   "tarih": "2026-12-22",
+   "tarih": "2026-12-23",
    "benzin": 76.79,
    "motorin": 91.02,
    "lpg": 47.29,
@@ -3174,7 +3165,7 @@
   },
   "62": {
    "ad": "Tunceli",
-   "tarih": "2026-12-22",
+   "tarih": "2026-12-23",
    "benzin": 77.64,
    "motorin": 91.93,
    "lpg": 48.01,
@@ -3226,7 +3217,7 @@
   },
   "63": {
    "ad": "Şanlıurfa",
-   "tarih": "2026-12-22",
+   "tarih": "2026-12-23",
    "benzin": 77.2,
    "motorin": 91.43,
    "lpg": 47.09,
@@ -3278,7 +3269,7 @@
   },
   "64": {
    "ad": "Uşak",
-   "tarih": "2026-12-22",
+   "tarih": "2026-12-23",
    "benzin": 76.82,
    "motorin": 91.05,
    "lpg": 46.6,
@@ -3330,7 +3321,7 @@
   },
   "65": {
    "ad": "Van",
-   "tarih": "2026-12-22",
+   "tarih": "2026-12-23",
    "benzin": 77.63,
    "motorin": 91.89,
    "lpg": 47.61,
@@ -3382,7 +3373,7 @@
   },
   "66": {
    "ad": "Yozgat",
-   "tarih": "2026-12-22",
+   "tarih": "2026-12-23",
    "benzin": 76.74,
    "motorin": 90.95,
    "lpg": 46.69,
@@ -3434,7 +3425,7 @@
   },
   "67": {
    "ad": "Zonguldak",
-   "tarih": "2026-12-22",
+   "tarih": "2026-12-23",
    "benzin": 76.32,
    "motorin": 90.33,
    "lpg": 46.59,
@@ -3486,7 +3477,7 @@
   },
   "68": {
    "ad": "Aksaray",
-   "tarih": "2026-12-22",
+   "tarih": "2026-12-23",
    "benzin": 76.96,
    "motorin": 91.16,
    "lpg": 46.59,
@@ -3538,7 +3529,7 @@
   },
   "69": {
    "ad": "Bayburt",
-   "tarih": "2026-12-22",
+   "tarih": "2026-12-23",
    "benzin": 76.81,
    "motorin": 91.05,
    "lpg": 47.79,
@@ -3590,7 +3581,7 @@
   },
   "70": {
    "ad": "Karaman",
-   "tarih": "2026-12-22",
+   "tarih": "2026-12-23",
    "benzin": 76.93,
    "motorin": 91.16,
    "lpg": 47.11,
@@ -3642,7 +3633,7 @@
   },
   "71": {
    "ad": "Kırıkkale",
-   "tarih": "2026-12-22",
+   "tarih": "2026-12-23",
    "benzin": 76.35,
    "motorin": 90.56,
    "lpg": 46.49,
@@ -3694,7 +3685,7 @@
   },
   "72": {
    "ad": "Batman",
-   "tarih": "2026-12-22",
+   "tarih": "2026-12-23",
    "benzin": 77.52,
    "motorin": 91.84,
    "lpg": 47.44,
@@ -3746,7 +3737,7 @@
   },
   "73": {
    "ad": "Şırnak",
-   "tarih": "2026-12-22",
+   "tarih": "2026-12-23",
    "benzin": 77.64,
    "motorin": 91.96,
    "lpg": 47.65,
@@ -3798,7 +3789,7 @@
   },
   "74": {
    "ad": "Bartın",
-   "tarih": "2026-12-22",
+   "tarih": "2026-12-23",
    "benzin": 76.37,
    "motorin": 90.4,
    "lpg": 46.49,
@@ -3850,7 +3841,7 @@
   },
   "75": {
    "ad": "Ardahan",
-   "tarih": "2026-12-22",
+   "tarih": "2026-12-23",
    "benzin": 77.12,
    "motorin": 91.36,
    "lpg": 47.49,
@@ -3902,7 +3893,7 @@
   },
   "76": {
    "ad": "Iğdır",
-   "tarih": "2026-12-22",
+   "tarih": "2026-12-23",
    "benzin": 77.59,
    "motorin": 91.82,
    "lpg": 48.49,
@@ -3954,7 +3945,7 @@
   },
   "77": {
    "ad": "Yalova",
-   "tarih": "2026-12-22",
+   "tarih": "2026-12-23",
    "benzin": 75.77,
    "motorin": 89.78,
    "lpg": 45.8,
@@ -4006,7 +3997,7 @@
   },
   "78": {
    "ad": "Karabük",
-   "tarih": "2026-12-22",
+   "tarih": "2026-12-23",
    "benzin": 76.38,
    "motorin": 90.4,
    "lpg": 46.29,
@@ -4058,7 +4049,7 @@
   },
   "79": {
    "ad": "Kilis",
-   "tarih": "2026-12-22",
+   "tarih": "2026-12-23",
    "benzin": 76.75,
    "motorin": 91.0,
    "lpg": 47.11,
@@ -4110,7 +4101,7 @@
   },
   "80": {
    "ad": "Osmaniye",
-   "tarih": "2026-12-22",
+   "tarih": "2026-12-23",
    "benzin": 76.76,
    "motorin": 91.0,
    "lpg": 47.34,
@@ -4162,7 +4153,7 @@
   },
   "81": {
    "ad": "Düzce",
-   "tarih": "2026-12-22",
+   "tarih": "2026-12-23",
    "benzin": 75.97,
    "motorin": 89.98,
    "lpg": 46.29,
@@ -4223,7 +4214,7 @@
     12.99,
     16.49
    ],
-   "tarih": "2026-12-22",
+   "tarih": "2026-12-23",
    "kaynak": "https://zes.net/tr/fiyatlandirma"
   },
   "Trugo": {
@@ -4235,7 +4226,7 @@
     12.0,
     14.98
    ],
-   "tarih": "2026-12-22",
+   "tarih": "2026-12-23",
    "kaynak": "https://www.trugo.com.tr/price"
   },
   "OtoPriz": {
@@ -4247,7 +4238,7 @@
     9.73,
     13.9
    ],
-   "tarih": "2026-12-22",
+   "tarih": "2026-12-23",
    "kaynak": "https://otopriz.com.tr/uyelik-ve-tarifeler"
   },
   "Aksa Şarj": {
@@ -4259,7 +4250,7 @@
     11.99,
     13.99
    ],
-   "tarih": "2026-12-22",
+   "tarih": "2026-12-23",
    "kaynak": "https://www.aksasarj.com.tr/ucretler"
   },
   "WAT Mobilite": {
@@ -4271,7 +4262,7 @@
     11.99,
     14.49
    ],
-   "tarih": "2026-12-22",
+   "tarih": "2026-12-23",
    "kaynak": "https://www.watmobilite.com/cozumler/kamusal-alanlar"
   },
   "Toger": {
@@ -4283,7 +4274,7 @@
     13.39,
     13.39
    ],
-   "tarih": "2026-12-22",
+   "tarih": "2026-12-23",
    "kaynak": "https://www.toger.co/"
   }
  }
