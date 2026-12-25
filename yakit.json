@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-25T05:41:09Z",
+ "guncelleme": "2026-12-25T13:32:03Z",
  "aciklama": "İl ortalaması (ilçelerin ortancası), TL/litre. Benzin: kurşunsuz 95, motorin: standart, LPG: otogaz. markalar: şirket şirket il fiyatı; onceki: bir önceki farklı değer; eski: o markanın son alınabildiği tarih.",
  "iller": {
   "1": {
@@ -263,7 +263,7 @@
     "Shell": {
      "motorin": 90.3,
      "benzin": 78.4,
-     "lpg": 50.71
+     "lpg": 48.12
     },
     "Aytemiz": {
      "benzin": 78.29,
@@ -283,7 +283,8 @@
     },
     "Shell": {
      "motorin": 90.2,
-     "benzin": 76.1
+     "benzin": 76.1,
+     "lpg": 50.71
     },
     "Aytemiz": {
      "benzin": 75.92,
@@ -312,7 +313,7 @@
     "Shell": {
      "motorin": 91.6,
      "benzin": 79.6,
-     "lpg": 52.32
+     "lpg": 48.96
     },
     "Aytemiz": {
      "benzin": 79.54,
@@ -332,7 +333,8 @@
     },
     "Shell": {
      "motorin": 91.5,
-     "benzin": 77.3
+     "benzin": 77.3,
+     "lpg": 52.32
     },
     "Aytemiz": {
      "benzin": 77.17,
@@ -949,7 +951,7 @@
     "Shell": {
      "motorin": 91.1,
      "benzin": 79.2,
-     "lpg": 51.36
+     "lpg": 47.87
     },
     "Aytemiz": {
      "benzin": 79.05,
@@ -969,7 +971,8 @@
     },
     "Shell": {
      "motorin": 91.0,
-     "benzin": 76.9
+     "benzin": 76.9,
+     "lpg": 51.36
     },
     "Aytemiz": {
      "benzin": 76.68,
@@ -2075,7 +2078,7 @@
     "Shell": {
      "motorin": 91.0,
      "benzin": 79.3,
-     "lpg": 51.95
+     "lpg": 47.87
     },
     "Aytemiz": {
      "benzin": 79.25,
@@ -2095,7 +2098,8 @@
     },
     "Shell": {
      "motorin": 90.9,
-     "benzin": 77.0
+     "benzin": 77.0,
+     "lpg": 51.95
     },
     "Aytemiz": {
      "benzin": 76.88,
@@ -2123,8 +2127,8 @@
     },
     "Shell": {
      "motorin": 91.4,
-     "benzin": 76.5,
-     "lpg": 51.89
+     "benzin": 79.6,
+     "lpg": 48.22
     },
     "Aytemiz": {
      "benzin": 79.47,
@@ -2144,7 +2148,8 @@
     },
     "Shell": {
      "motorin": 91.3,
-     "benzin": 75.35
+     "benzin": 76.5,
+     "lpg": 51.89
     },
     "Aytemiz": {
      "benzin": 77.1,
@@ -2173,7 +2178,7 @@
     "Shell": {
      "motorin": 90.6,
      "benzin": 78.7,
-     "lpg": 50.49
+     "lpg": 47.22
     },
     "Aytemiz": {
      "benzin": 78.66,
@@ -2193,7 +2198,8 @@
     },
     "Shell": {
      "motorin": 90.5,
-     "benzin": 76.4
+     "benzin": 76.4,
+     "lpg": 50.49
     },
     "Aytemiz": {
      "benzin": 76.29,
@@ -2222,7 +2228,7 @@
     "Shell": {
      "motorin": 91.3,
      "benzin": 79.4,
-     "lpg": 51.49
+     "lpg": 47.02
     },
     "Aytemiz": {
      "benzin": 79.25,
@@ -2242,7 +2248,8 @@
     },
     "Shell": {
      "motorin": 91.2,
-     "benzin": 77.1
+     "benzin": 77.1,
+     "lpg": 51.49
     },
     "Aytemiz": {
      "benzin": 76.88,
@@ -2954,7 +2961,7 @@
     "Shell": {
      "motorin": 91.0,
      "benzin": 79.1,
-     "lpg": 52.03
+     "lpg": 49.36
     },
     "Aytemiz": {
      "benzin": 79.04,
@@ -2974,7 +2981,8 @@
     },
     "Shell": {
      "motorin": 90.9,
-     "benzin": 76.8
+     "benzin": 76.8,
+     "lpg": 52.03
     },
     "Aytemiz": {
      "benzin": 76.67,
@@ -3885,7 +3893,7 @@
     "Shell": {
      "motorin": 91.0,
      "benzin": 79.1,
-     "lpg": 49.26
+     "lpg": 45.05
     },
     "Aytemiz": {
      "benzin": 79.01,
@@ -3905,7 +3913,8 @@
     },
     "Shell": {
      "motorin": 90.9,
-     "benzin": 76.8
+     "benzin": 76.8,
+     "lpg": 49.26
     },
     "Aytemiz": {
      "benzin": 76.64,
