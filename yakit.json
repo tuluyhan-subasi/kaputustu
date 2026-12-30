@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-30T14:02:34Z",
+ "guncelleme": "2026-12-30T20:40:42Z",
  "aciklama": "İl ortalaması (ilçelerin ortancası), TL/litre. Benzin: kurşunsuz 95, motorin: standart, LPG: otogaz. markalar: şirket şirket il fiyatı; onceki: bir önceki farklı değer; eski: o markanın son alınabildiği tarih.",
  "iller": {
   "1": {
@@ -19,15 +19,16 @@
      "motorin": 91.1,
      "lpg": 46.91
     },
-    "Shell": {
-     "motorin": 91.2,
-     "benzin": 79.3,
-     "lpg": 47.31
-    },
     "Aytemiz": {
      "benzin": 79.13,
      "motorin": 91.08,
      "lpg": 46.98
+    },
+    "Shell": {
+     "motorin": 91.2,
+     "benzin": 79.3,
+     "lpg": 47.31,
+     "eski": "2026-12-30"
     },
     "Opet": {
      "benzin": 79.15,
@@ -39,10 +40,6 @@
     "Petrol Ofisi": {
      "benzin": 76.8,
      "motorin": 87.9
-    },
-    "Shell": {
-     "motorin": 91.1,
-     "benzin": 79.2
     },
     "Aytemiz": {
      "benzin": 76.76,
@@ -68,15 +65,16 @@
      "motorin": 91.5,
      "lpg": 47.14
     },
-    "Shell": {
-     "motorin": 91.6,
-     "benzin": 79.7,
-     "lpg": 47.21
-    },
     "Aytemiz": {
      "benzin": 79.47,
      "motorin": 91.48,
      "lpg": 47.26
+    },
+    "Shell": {
+     "motorin": 91.6,
+     "benzin": 79.7,
+     "lpg": 47.21,
+     "eski": "2026-12-30"
     },
     "Opet": {
      "benzin": 79.5,
@@ -88,10 +86,6 @@
     "Petrol Ofisi": {
      "benzin": 77.2,
      "motorin": 88.3
-    },
-    "Shell": {
-     "motorin": 91.4,
-     "benzin": 79.6
     },
     "Aytemiz": {
      "benzin": 77.1,
@@ -117,15 +111,16 @@
      "motorin": 91.5,
      "lpg": 46.5
     },
-    "Shell": {
-     "motorin": 91.6,
-     "benzin": 79.6,
-     "lpg": 49.29
-    },
     "Aytemiz": {
      "benzin": 79.4,
      "motorin": 91.48,
      "lpg": 46.85
+    },
+    "Shell": {
+     "motorin": 91.6,
+     "benzin": 79.6,
+     "lpg": 49.29,
+     "eski": "2026-12-30"
     },
     "Opet": {
      "benzin": 79.43,
@@ -134,10 +129,6 @@
     }
    },
    "onceki": {
-    "Shell": {
-     "motorin": 91.5,
-     "benzin": 79.5
-    },
     "Aytemiz": {
      "benzin": 77.03,
      "motorin": 91.42,
@@ -162,15 +153,16 @@
      "motorin": 91.9,
      "lpg": 48.49
     },
-    "Shell": {
-     "motorin": 92.0,
-     "benzin": 80.0,
-     "lpg": 51.92
-    },
     "Aytemiz": {
      "benzin": 79.84,
      "motorin": 91.88,
      "lpg": 48.65
+    },
+    "Shell": {
+     "motorin": 92.0,
+     "benzin": 80.0,
+     "lpg": 51.92,
+     "eski": "2026-12-30"
     },
     "Opet": {
      "benzin": 79.88,
@@ -182,10 +174,6 @@
     "Petrol Ofisi": {
      "benzin": 77.6,
      "motorin": 88.7
-    },
-    "Shell": {
-     "motorin": 91.8,
-     "benzin": 79.9
     },
     "Aytemiz": {
      "benzin": 77.47,
@@ -211,15 +199,16 @@
      "motorin": 90.9,
      "lpg": 47.09
     },
-    "Shell": {
-     "motorin": 91.0,
-     "benzin": 79.1,
-     "lpg": 48.32
-    },
     "Aytemiz": {
      "benzin": 78.89,
      "motorin": 90.88,
      "lpg": 47.25
+    },
+    "Shell": {
+     "motorin": 91.0,
+     "benzin": 79.1,
+     "lpg": 48.32,
+     "eski": "2026-12-30"
     },
     "Opet": {
      "benzin": 78.92,
@@ -231,10 +220,6 @@
     "Petrol Ofisi": {
      "benzin": 76.6,
      "motorin": 87.7
-    },
-    "Shell": {
-     "motorin": 90.8,
-     "benzin": 79.0
     },
     "Aytemiz": {
      "benzin": 76.52,
@@ -260,15 +245,16 @@
      "motorin": 90.3,
      "lpg": 46.59
     },
-    "Shell": {
-     "motorin": 90.4,
-     "benzin": 78.5,
-     "lpg": 48.12
-    },
     "Aytemiz": {
      "benzin": 78.29,
      "motorin": 90.28,
      "lpg": 46.71
+    },
+    "Shell": {
+     "motorin": 90.4,
+     "benzin": 78.5,
+     "lpg": 48.12,
+     "eski": "2026-12-30"
     },
     "Opet": {
      "benzin": 78.32,
@@ -280,11 +266,6 @@
     "Petrol Ofisi": {
      "benzin": 76.0,
      "motorin": 87.1
-    },
-    "Shell": {
-     "motorin": 90.3,
-     "benzin": 78.4,
-     "lpg": 50.71
     },
     "Aytemiz": {
      "benzin": 75.92,
@@ -310,15 +291,16 @@
      "motorin": 91.6,
      "lpg": 46.7
     },
-    "Shell": {
-     "motorin": 91.7,
-     "benzin": 79.7,
-     "lpg": 48.96
-    },
     "Aytemiz": {
      "benzin": 79.54,
      "motorin": 91.58,
      "lpg": 46.91
+    },
+    "Shell": {
+     "motorin": 91.7,
+     "benzin": 79.7,
+     "lpg": 48.96,
+     "eski": "2026-12-30"
     },
     "Opet": {
      "benzin": 79.58,
@@ -330,11 +312,6 @@
     "Petrol Ofisi": {
      "benzin": 77.2,
      "motorin": 88.4
-    },
-    "Shell": {
-     "motorin": 91.6,
-     "benzin": 79.6,
-     "lpg": 52.32
     },
     "Aytemiz": {
      "benzin": 77.17,
@@ -360,15 +337,16 @@
      "motorin": 91.2,
      "lpg": 47.99
     },
-    "Shell": {
-     "motorin": 91.3,
-     "benzin": 79.4,
-     "lpg": 49.57
-    },
     "Aytemiz": {
      "benzin": 79.19,
      "motorin": 91.18,
      "lpg": 48.07
+    },
+    "Shell": {
+     "motorin": 91.3,
+     "benzin": 79.4,
+     "lpg": 49.57,
+     "eski": "2026-12-30"
     },
     "Opet": {
      "benzin": 79.22,
@@ -380,10 +358,6 @@
     "Petrol Ofisi": {
      "benzin": 76.9,
      "motorin": 88.0
-    },
-    "Shell": {
-     "motorin": 91.1,
-     "benzin": 79.3
     },
     "Aytemiz": {
      "benzin": 76.82,
@@ -409,15 +383,16 @@
      "motorin": 90.8,
      "lpg": 46.6
     },
-    "Shell": {
-     "motorin": 90.9,
-     "benzin": 79.0,
-     "lpg": 47.38
-    },
     "Aytemiz": {
      "benzin": 78.79,
      "motorin": 90.78,
      "lpg": 46.8
+    },
+    "Shell": {
+     "motorin": 90.9,
+     "benzin": 79.0,
+     "lpg": 47.38,
+     "eski": "2026-12-30"
     },
     "Opet": {
      "benzin": 78.82,
@@ -429,10 +404,6 @@
     "Petrol Ofisi": {
      "benzin": 76.5,
      "motorin": 87.6
-    },
-    "Shell": {
-     "motorin": 90.8,
-     "benzin": 78.9
     },
     "Aytemiz": {
      "benzin": 76.42,
@@ -458,15 +429,16 @@
      "motorin": 90.9,
      "lpg": 46.0
     },
-    "Shell": {
-     "motorin": 91.0,
-     "benzin": 79.1,
-     "lpg": 47.7
-    },
     "Aytemiz": {
      "benzin": 78.89,
      "motorin": 90.88,
      "lpg": 46.17
+    },
+    "Shell": {
+     "motorin": 91.0,
+     "benzin": 79.1,
+     "lpg": 47.7,
+     "eski": "2026-12-30"
     },
     "Opet": {
      "benzin": 78.91,
@@ -478,10 +450,6 @@
     "Petrol Ofisi": {
      "benzin": 76.6,
      "motorin": 87.7
-    },
-    "Shell": {
-     "motorin": 90.9,
-     "benzin": 79.0
     },
     "Aytemiz": {
      "benzin": 76.52,
@@ -507,15 +475,16 @@
      "motorin": 90.1,
      "lpg": 45.9
     },
-    "Shell": {
-     "motorin": 90.1,
-     "benzin": 78.5,
-     "lpg": 47.76
-    },
     "Aytemiz": {
      "benzin": 78.26,
      "motorin": 90.08,
      "lpg": 46.04
+    },
+    "Shell": {
+     "motorin": 90.1,
+     "benzin": 78.5,
+     "lpg": 47.76,
+     "eski": "2026-12-30"
     },
     "Opet": {
      "benzin": 78.29,
@@ -527,10 +496,6 @@
     "Petrol Ofisi": {
      "benzin": 76.0,
      "motorin": 86.9
-    },
-    "Shell": {
-     "motorin": 90.0,
-     "benzin": 78.4
     },
     "Aytemiz": {
      "benzin": 75.89,
@@ -556,15 +521,16 @@
      "motorin": 92.0,
      "lpg": 47.59
     },
-    "Shell": {
-     "motorin": 92.0,
-     "benzin": 80.0,
-     "lpg": 50.58
-    },
     "Aytemiz": {
      "benzin": 79.86,
      "motorin": 91.98,
      "lpg": 47.82
+    },
+    "Shell": {
+     "motorin": 92.0,
+     "benzin": 80.0,
+     "lpg": 50.58,
+     "eski": "2026-12-30"
     },
     "Opet": {
      "benzin": 79.88,
@@ -576,10 +542,6 @@
     "Petrol Ofisi": {
      "benzin": 77.6,
      "motorin": 88.8
-    },
-    "Shell": {
-     "motorin": 91.9,
-     "benzin": 79.9
     },
     "Aytemiz": {
      "benzin": 77.49,
@@ -605,15 +567,16 @@
      "motorin": 92.0,
      "lpg": 47.21
     },
-    "Shell": {
-     "motorin": 92.1,
-     "benzin": 80.1,
-     "lpg": 50.69
-    },
     "Aytemiz": {
      "benzin": 79.91,
      "motorin": 91.98,
      "lpg": 47.45
+    },
+    "Shell": {
+     "motorin": 92.1,
+     "benzin": 80.1,
+     "lpg": 50.69,
+     "eski": "2026-12-30"
     },
     "Opet": {
      "benzin": 79.94,
@@ -625,10 +588,6 @@
     "Petrol Ofisi": {
      "benzin": 77.7,
      "motorin": 88.8
-    },
-    "Shell": {
-     "motorin": 92.0,
-     "benzin": 80.0
     },
     "Aytemiz": {
      "benzin": 77.54,
@@ -654,15 +613,16 @@
      "motorin": 90.2,
      "lpg": 46.29
     },
-    "Shell": {
-     "motorin": 90.2,
-     "benzin": 78.6,
-     "lpg": 47.3
-    },
     "Aytemiz": {
      "benzin": 78.38,
      "motorin": 90.08,
      "lpg": 46.46
+    },
+    "Shell": {
+     "motorin": 90.2,
+     "benzin": 78.6,
+     "lpg": 47.3,
+     "eski": "2026-12-30"
     },
     "Opet": {
      "benzin": 78.41,
@@ -674,10 +634,6 @@
     "Petrol Ofisi": {
      "benzin": 76.0,
      "motorin": 90.1
-    },
-    "Shell": {
-     "motorin": 90.1,
-     "benzin": 78.5
     },
     "Aytemiz": {
      "benzin": 76.01,
@@ -703,15 +659,16 @@
      "motorin": 91.5,
      "lpg": 46.7
     },
-    "Shell": {
-     "motorin": 91.5,
-     "benzin": 79.5,
-     "lpg": 48.48
-    },
     "Aytemiz": {
      "benzin": 79.35,
      "motorin": 91.48,
      "lpg": 46.86
+    },
+    "Shell": {
+     "motorin": 91.5,
+     "benzin": 79.5,
+     "lpg": 48.48,
+     "eski": "2026-12-30"
     },
     "Opet": {
      "benzin": 79.37,
@@ -723,10 +680,6 @@
     "Petrol Ofisi": {
      "benzin": 77.1,
      "motorin": 88.3
-    },
-    "Shell": {
-     "motorin": 91.4,
-     "benzin": 79.4
     },
     "Aytemiz": {
      "benzin": 76.98,
@@ -752,15 +705,16 @@
      "motorin": 90.2,
      "lpg": 45.9
     },
-    "Shell": {
-     "motorin": 90.3,
-     "benzin": 78.6,
-     "lpg": 47.6
-    },
     "Aytemiz": {
      "benzin": 78.38,
      "motorin": 90.18,
      "lpg": 46.05
+    },
+    "Shell": {
+     "motorin": 90.3,
+     "benzin": 78.6,
+     "lpg": 47.6,
+     "eski": "2026-12-30"
     },
     "Opet": {
      "benzin": 78.4,
@@ -772,10 +726,6 @@
     "Petrol Ofisi": {
      "benzin": 76.1,
      "motorin": 87.0
-    },
-    "Shell": {
-     "motorin": 90.2,
-     "benzin": 78.5
     },
     "Aytemiz": {
      "benzin": 76.01,
@@ -801,15 +751,16 @@
      "motorin": 90.9,
      "lpg": 46.1
     },
-    "Shell": {
-     "motorin": 91.0,
-     "benzin": 79.1,
-     "lpg": 47.61
-    },
     "Aytemiz": {
      "benzin": 78.95,
      "motorin": 90.88,
      "lpg": 46.38
+    },
+    "Shell": {
+     "motorin": 91.0,
+     "benzin": 79.1,
+     "lpg": 47.61,
+     "eski": "2026-12-30"
     },
     "Opet": {
      "benzin": 78.97,
@@ -821,11 +772,6 @@
     "Petrol Ofisi": {
      "benzin": 76.6,
      "motorin": 87.7
-    },
-    "Shell": {
-     "motorin": 90.9,
-     "benzin": 79.0,
-     "lpg": 47.62
     },
     "Aytemiz": {
      "benzin": 76.58,
@@ -851,15 +797,16 @@
      "motorin": 90.7,
      "lpg": 46.79
     },
-    "Shell": {
-     "motorin": 90.8,
-     "benzin": 78.9,
-     "lpg": 48.16
-    },
     "Aytemiz": {
      "benzin": 78.7,
      "motorin": 90.68,
      "lpg": 46.97
+    },
+    "Shell": {
+     "motorin": 90.8,
+     "benzin": 78.9,
+     "lpg": 48.16,
+     "eski": "2026-12-30"
     },
     "Opet": {
      "benzin": 78.73,
@@ -871,10 +818,6 @@
     "Petrol Ofisi": {
      "benzin": 76.4,
      "motorin": 87.5
-    },
-    "Shell": {
-     "motorin": 90.7,
-     "benzin": 78.8
     },
     "Aytemiz": {
      "benzin": 76.33,
@@ -900,15 +843,16 @@
      "motorin": 91.0,
      "lpg": 46.69
     },
-    "Shell": {
-     "motorin": 91.0,
-     "benzin": 79.1,
-     "lpg": 48.93
-    },
     "Aytemiz": {
      "benzin": 78.9,
      "motorin": 90.88,
      "lpg": 46.81
+    },
+    "Shell": {
+     "motorin": 91.0,
+     "benzin": 79.1,
+     "lpg": 48.93,
+     "eski": "2026-12-30"
     },
     "Opet": {
      "benzin": 78.92,
@@ -920,10 +864,6 @@
     "Petrol Ofisi": {
      "benzin": 76.7,
      "motorin": 90.9
-    },
-    "Shell": {
-     "motorin": 90.8,
-     "benzin": 79.0
     },
     "Aytemiz": {
      "benzin": 76.53,
@@ -949,15 +889,16 @@
      "motorin": 91.1,
      "lpg": 46.4
     },
-    "Shell": {
-     "motorin": 91.2,
-     "benzin": 79.3,
-     "lpg": 47.87
-    },
     "Aytemiz": {
      "benzin": 79.05,
      "motorin": 91.08,
      "lpg": 46.48
+    },
+    "Shell": {
+     "motorin": 91.2,
+     "benzin": 79.3,
+     "lpg": 47.87,
+     "eski": "2026-12-30"
     },
     "Opet": {
      "benzin": 79.08,
@@ -969,11 +910,6 @@
     "Petrol Ofisi": {
      "benzin": 76.8,
      "motorin": 87.9
-    },
-    "Shell": {
-     "motorin": 91.1,
-     "benzin": 79.2,
-     "lpg": 51.36
     },
     "Aytemiz": {
      "benzin": 76.68,
@@ -999,15 +935,16 @@
      "motorin": 91.9,
      "lpg": 47.56
     },
-    "Shell": {
-     "motorin": 92.0,
-     "benzin": 79.9,
-     "lpg": 49.03
-    },
     "Aytemiz": {
      "benzin": 79.76,
      "motorin": 91.88,
      "lpg": 47.76
+    },
+    "Shell": {
+     "motorin": 92.0,
+     "benzin": 79.9,
+     "lpg": 49.03,
+     "eski": "2026-12-30"
     },
     "Opet": {
      "benzin": 79.79,
@@ -1019,10 +956,6 @@
     "Petrol Ofisi": {
      "benzin": 77.5,
      "motorin": 88.7
-    },
-    "Shell": {
-     "motorin": 91.8,
-     "benzin": 79.8
     },
     "Aytemiz": {
      "benzin": 77.39,
@@ -1048,15 +981,16 @@
      "motorin": 90.4,
      "lpg": 46.6
     },
-    "Shell": {
-     "motorin": 90.5,
-     "benzin": 78.6,
-     "lpg": 47.74
-    },
     "Aytemiz": {
      "benzin": 78.42,
      "motorin": 90.38,
      "lpg": 46.76
+    },
+    "Shell": {
+     "motorin": 90.5,
+     "benzin": 78.6,
+     "lpg": 47.74,
+     "eski": "2026-12-30"
     },
     "Opet": {
      "benzin": 78.45,
@@ -1068,10 +1002,6 @@
     "Petrol Ofisi": {
      "benzin": 76.1,
      "motorin": 87.2
-    },
-    "Shell": {
-     "motorin": 90.4,
-     "benzin": 78.5
     },
     "Aytemiz": {
      "benzin": 76.05,
@@ -1097,15 +1027,16 @@
      "motorin": 92.0,
      "lpg": 47.11
     },
-    "Shell": {
-     "motorin": 92.1,
-     "benzin": 80.1,
-     "lpg": 49.09
-    },
     "Aytemiz": {
      "benzin": 79.91,
      "motorin": 91.88,
      "lpg": 47.27
+    },
+    "Shell": {
+     "motorin": 92.1,
+     "benzin": 80.1,
+     "lpg": 49.09,
+     "eski": "2026-12-30"
     },
     "Opet": {
      "benzin": 79.97,
@@ -1117,10 +1048,6 @@
     "Petrol Ofisi": {
      "benzin": 77.7,
      "motorin": 91.9
-    },
-    "Shell": {
-     "motorin": 91.9,
-     "benzin": 80.0
     },
     "Aytemiz": {
      "benzin": 77.54,
@@ -1146,15 +1073,16 @@
      "motorin": 91.3,
      "lpg": 47.99
     },
-    "Shell": {
-     "lpg": 50.58,
-     "motorin": 91.4,
-     "benzin": 79.5
-    },
     "Aytemiz": {
      "benzin": 79.3,
      "motorin": 91.28,
      "lpg": 48.15
+    },
+    "Shell": {
+     "lpg": 50.58,
+     "motorin": 91.4,
+     "benzin": 79.5,
+     "eski": "2026-12-30"
     },
     "Opet": {
      "benzin": 79.33,
@@ -1166,10 +1094,6 @@
     "Petrol Ofisi": {
      "benzin": 77.0,
      "motorin": 88.1
-    },
-    "Shell": {
-     "motorin": 91.3,
-     "benzin": 79.4
     },
     "Aytemiz": {
      "benzin": 76.93,
@@ -1195,15 +1119,16 @@
      "motorin": 91.4,
      "lpg": 47.69
     },
-    "Shell": {
-     "motorin": 91.5,
-     "benzin": 79.5,
-     "lpg": 50.84
-    },
     "Aytemiz": {
      "benzin": 79.35,
      "motorin": 91.28,
      "lpg": 47.86
+    },
+    "Shell": {
+     "motorin": 91.5,
+     "benzin": 79.5,
+     "lpg": 50.84,
+     "eski": "2026-12-30"
     },
     "Opet": {
      "benzin": 79.38,
@@ -1215,10 +1140,6 @@
     "Petrol Ofisi": {
      "benzin": 77.0,
      "motorin": 91.3
-    },
-    "Shell": {
-     "motorin": 91.3,
-     "benzin": 79.4
     },
     "Aytemiz": {
      "benzin": 76.98,
@@ -1244,15 +1165,16 @@
      "motorin": 90.3,
      "lpg": 46.0
     },
-    "Shell": {
-     "motorin": 90.5,
-     "benzin": 78.7,
-     "lpg": 48.2
-    },
     "Aytemiz": {
      "benzin": 78.57,
      "motorin": 90.28,
      "lpg": 46.22
+    },
+    "Shell": {
+     "motorin": 90.5,
+     "benzin": 78.7,
+     "lpg": 48.2,
+     "eski": "2026-12-30"
     },
     "Opet": {
      "benzin": 78.6,
@@ -1264,10 +1186,6 @@
     "Petrol Ofisi": {
      "benzin": 76.2,
      "motorin": 87.1
-    },
-    "Shell": {
-     "motorin": 90.3,
-     "benzin": 78.6
     },
     "Aytemiz": {
      "benzin": 76.2,
@@ -1293,15 +1211,16 @@
      "motorin": 91.2,
      "lpg": 46.71
     },
-    "Shell": {
-     "motorin": 91.3,
-     "benzin": 79.4,
-     "lpg": 47.04
-    },
     "Aytemiz": {
      "benzin": 79.27,
      "motorin": 91.18,
      "lpg": 46.85
+    },
+    "Shell": {
+     "motorin": 91.3,
+     "benzin": 79.4,
+     "lpg": 47.04,
+     "eski": "2026-12-30"
     },
     "Opet": {
      "benzin": 79.3,
@@ -1313,10 +1232,6 @@
     "Petrol Ofisi": {
      "benzin": 76.9,
      "motorin": 88.0
-    },
-    "Shell": {
-     "motorin": 91.2,
-     "benzin": 79.3
     },
     "Aytemiz": {
      "benzin": 76.9,
@@ -1342,15 +1257,16 @@
      "motorin": 91.1,
      "lpg": 47.29
     },
-    "Shell": {
-     "motorin": 91.2,
-     "benzin": 79.3,
-     "lpg": 48.04
-    },
     "Aytemiz": {
      "benzin": 79.11,
      "motorin": 91.08,
      "lpg": 47.44
+    },
+    "Shell": {
+     "motorin": 91.2,
+     "benzin": 79.3,
+     "lpg": 48.04,
+     "eski": "2026-12-30"
     },
     "Opet": {
      "benzin": 79.12,
@@ -1362,10 +1278,6 @@
     "Petrol Ofisi": {
      "benzin": 76.8,
      "motorin": 87.9
-    },
-    "Shell": {
-     "motorin": 91.1,
-     "benzin": 79.2
     },
     "Aytemiz": {
      "benzin": 76.74,
@@ -1391,15 +1303,16 @@
      "motorin": 91.0,
      "lpg": 47.29
     },
-    "Shell": {
-     "motorin": 91.2,
-     "benzin": 79.2,
-     "lpg": 48.45
-    },
     "Aytemiz": {
      "benzin": 79.07,
      "motorin": 90.98,
      "lpg": 47.44
+    },
+    "Shell": {
+     "motorin": 91.2,
+     "benzin": 79.2,
+     "lpg": 48.45,
+     "eski": "2026-12-30"
     },
     "Opet": {
      "benzin": 79.09,
@@ -1411,10 +1324,6 @@
     "Petrol Ofisi": {
      "benzin": 76.7,
      "motorin": 87.8
-    },
-    "Shell": {
-     "motorin": 91.0,
-     "benzin": 79.1
     },
     "Aytemiz": {
      "benzin": 76.7,
@@ -1440,14 +1349,15 @@
      "motorin": 92.0,
      "lpg": 48.27
     },
-    "Shell": {
-     "motorin": 92.1,
-     "benzin": 80.1
-    },
     "Aytemiz": {
      "benzin": 79.92,
      "motorin": 91.98,
      "lpg": 48.41
+    },
+    "Shell": {
+     "motorin": 92.1,
+     "benzin": 80.1,
+     "eski": "2026-12-30"
     },
     "Opet": {
      "benzin": 79.97,
@@ -1459,10 +1369,6 @@
     "Petrol Ofisi": {
      "benzin": 77.7,
      "motorin": 88.8
-    },
-    "Shell": {
-     "motorin": 92.0,
-     "benzin": 80.0
     },
     "Aytemiz": {
      "benzin": 77.55,
@@ -1488,15 +1394,16 @@
      "motorin": 91.0,
      "lpg": 46.81
     },
-    "Shell": {
-     "motorin": 91.1,
-     "benzin": 79.2,
-     "lpg": 46.5
-    },
     "Aytemiz": {
      "benzin": 79.03,
      "motorin": 90.98,
      "lpg": 46.94
+    },
+    "Shell": {
+     "motorin": 91.1,
+     "benzin": 79.2,
+     "lpg": 46.5,
+     "eski": "2026-12-30"
     },
     "Opet": {
      "benzin": 79.05,
@@ -1508,10 +1415,6 @@
     "Petrol Ofisi": {
      "benzin": 76.7,
      "motorin": 87.8
-    },
-    "Shell": {
-     "motorin": 91.0,
-     "benzin": 79.1
     },
     "Aytemiz": {
      "benzin": 76.66,
@@ -1537,15 +1440,16 @@
      "motorin": 91.5,
      "lpg": 46.6
     },
-    "Shell": {
-     "motorin": 91.6,
-     "benzin": 79.6,
-     "lpg": 48.63
-    },
     "Aytemiz": {
      "benzin": 79.4,
      "motorin": 91.48,
      "lpg": 46.72
+    },
+    "Shell": {
+     "motorin": 91.6,
+     "benzin": 79.6,
+     "lpg": 48.63,
+     "eski": "2026-12-30"
     },
     "Opet": {
      "benzin": 79.43,
@@ -1557,10 +1461,6 @@
     "Petrol Ofisi": {
      "benzin": 77.1,
      "motorin": 88.3
-    },
-    "Shell": {
-     "motorin": 91.5,
-     "benzin": 79.5
     },
     "Aytemiz": {
      "benzin": 77.03,
@@ -1586,15 +1486,16 @@
      "motorin": 91.1,
      "lpg": 47.21
     },
-    "Shell": {
-     "motorin": 91.2,
-     "benzin": 79.3,
-     "lpg": 48.16
-    },
     "Aytemiz": {
      "benzin": 79.12,
      "motorin": 91.08,
      "lpg": 47.32
+    },
+    "Shell": {
+     "motorin": 91.2,
+     "benzin": 79.3,
+     "lpg": 48.16,
+     "eski": "2026-12-30"
     },
     "Opet": {
      "benzin": 79.15,
@@ -1606,10 +1507,6 @@
     "Petrol Ofisi": {
      "benzin": 76.8,
      "motorin": 87.9
-    },
-    "Shell": {
-     "motorin": 91.1,
-     "benzin": 79.2
     },
     "Aytemiz": {
      "benzin": 76.75,
@@ -1635,15 +1532,16 @@
      "motorin": 89.2,
      "lpg": 46.5
     },
-    "Shell": {
-     "motorin": 89.3,
-     "benzin": 77.5,
-     "lpg": 47.34
-    },
     "Aytemiz": {
      "benzin": 77.29,
      "motorin": 89.18,
      "lpg": 46.71
+    },
+    "Shell": {
+     "motorin": 89.3,
+     "benzin": 77.5,
+     "lpg": 47.34,
+     "eski": "2026-12-30"
     },
     "Opet": {
      "benzin": 77.16,
@@ -1655,10 +1553,6 @@
     "Petrol Ofisi": {
      "benzin": 75.0,
      "motorin": 86.0
-    },
-    "Shell": {
-     "motorin": 89.2,
-     "benzin": 77.4
     },
     "Aytemiz": {
      "benzin": 74.92,
@@ -1684,15 +1578,16 @@
      "motorin": 90.6,
      "lpg": 46.5
     },
-    "Shell": {
-     "motorin": 90.7,
-     "benzin": 78.7,
-     "lpg": 47.3
-    },
     "Aytemiz": {
      "benzin": 78.58,
      "motorin": 90.48,
      "lpg": 46.76
+    },
+    "Shell": {
+     "motorin": 90.7,
+     "benzin": 78.7,
+     "lpg": 47.3,
+     "eski": "2026-12-30"
     },
     "Opet": {
      "benzin": 78.6,
@@ -1704,10 +1599,6 @@
     "Petrol Ofisi": {
      "benzin": 76.3,
      "motorin": 90.5
-    },
-    "Shell": {
-     "motorin": 90.5,
-     "benzin": 78.6
     },
     "Aytemiz": {
      "benzin": 76.21,
@@ -1733,15 +1624,16 @@
      "motorin": 91.4,
      "lpg": 47.59
     },
-    "Shell": {
-     "motorin": 91.5,
-     "benzin": 79.5,
-     "lpg": 51.32
-    },
     "Aytemiz": {
      "benzin": 79.36,
      "motorin": 91.38,
      "lpg": 47.69
+    },
+    "Shell": {
+     "motorin": 91.5,
+     "benzin": 79.5,
+     "lpg": 51.32,
+     "eski": "2026-12-30"
     },
     "Opet": {
      "benzin": 79.39,
@@ -1753,10 +1645,6 @@
     "Petrol Ofisi": {
      "benzin": 77.1,
      "motorin": 88.2
-    },
-    "Shell": {
-     "motorin": 91.3,
-     "benzin": 79.4
     },
     "Aytemiz": {
      "benzin": 76.99,
@@ -1782,15 +1670,16 @@
      "motorin": 91.0,
      "lpg": 47.29
     },
-    "Shell": {
-     "motorin": 91.1,
-     "benzin": 79.2,
-     "lpg": 50.04
-    },
     "Aytemiz": {
      "benzin": 79.0,
      "motorin": 90.98,
      "lpg": 47.53
+    },
+    "Shell": {
+     "motorin": 91.1,
+     "benzin": 79.2,
+     "lpg": 50.04,
+     "eski": "2026-12-30"
     },
     "Opet": {
      "benzin": 79.02,
@@ -1802,10 +1691,6 @@
     "Petrol Ofisi": {
      "benzin": 76.7,
      "motorin": 87.8
-    },
-    "Shell": {
-     "motorin": 90.9,
-     "benzin": 79.1
     },
     "Aytemiz": {
      "benzin": 76.63,
@@ -1831,15 +1716,16 @@
      "motorin": 91.3,
      "lpg": 46.59
     },
-    "Shell": {
-     "motorin": 91.4,
-     "benzin": 79.5,
-     "lpg": 48.27
-    },
     "Aytemiz": {
      "benzin": 79.3,
      "motorin": 91.28,
      "lpg": 46.83
+    },
+    "Shell": {
+     "motorin": 91.4,
+     "benzin": 79.5,
+     "lpg": 48.27,
+     "eski": "2026-12-30"
     },
     "Opet": {
      "benzin": 79.32,
@@ -1851,10 +1737,6 @@
     "Petrol Ofisi": {
      "benzin": 77.0,
      "motorin": 88.1
-    },
-    "Shell": {
-     "motorin": 91.3,
-     "benzin": 79.4
     },
     "Aytemiz": {
      "benzin": 76.93,
@@ -1880,15 +1762,16 @@
      "motorin": 90.4,
      "lpg": 46.5
     },
-    "Shell": {
-     "motorin": 90.5,
-     "benzin": 78.6,
-     "lpg": 47.15
-    },
     "Aytemiz": {
      "benzin": 78.41,
      "motorin": 90.38,
      "lpg": 46.64
+    },
+    "Shell": {
+     "motorin": 90.5,
+     "benzin": 78.6,
+     "lpg": 47.15,
+     "eski": "2026-12-30"
     },
     "Opet": {
      "benzin": 78.43,
@@ -1900,10 +1783,6 @@
     "Petrol Ofisi": {
      "benzin": 76.1,
      "motorin": 87.2
-    },
-    "Shell": {
-     "motorin": 90.4,
-     "benzin": 78.5
     },
     "Aytemiz": {
      "benzin": 76.04,
@@ -1929,15 +1808,16 @@
      "motorin": 90.6,
      "lpg": 46.49
     },
-    "Shell": {
-     "motorin": 90.7,
-     "benzin": 78.8,
-     "lpg": 48.35
-    },
     "Aytemiz": {
      "benzin": 78.64,
      "motorin": 90.58,
      "lpg": 46.61
+    },
+    "Shell": {
+     "motorin": 90.7,
+     "benzin": 78.8,
+     "lpg": 48.35,
+     "eski": "2026-12-30"
     },
     "Opet": {
      "benzin": 78.66,
@@ -1949,10 +1829,6 @@
     "Petrol Ofisi": {
      "benzin": 76.3,
      "motorin": 87.4
-    },
-    "Shell": {
-     "motorin": 90.6,
-     "benzin": 78.7
     },
     "Aytemiz": {
      "benzin": 76.27,
@@ -1978,15 +1854,16 @@
      "motorin": 89.5,
      "lpg": 45.7
     },
-    "Shell": {
-     "motorin": 89.6,
-     "benzin": 77.9,
-     "lpg": 46.89
-    },
     "Aytemiz": {
      "benzin": 77.74,
      "motorin": 89.48,
      "lpg": 45.83
+    },
+    "Shell": {
+     "motorin": 89.6,
+     "benzin": 77.9,
+     "lpg": 46.89,
+     "eski": "2026-12-30"
     },
     "Opet": {
      "benzin": 77.77,
@@ -1998,10 +1875,6 @@
     "Petrol Ofisi": {
      "benzin": 75.4,
      "motorin": 86.3
-    },
-    "Shell": {
-     "motorin": 89.5,
-     "benzin": 77.8
     },
     "Aytemiz": {
      "benzin": 75.37,
@@ -2027,15 +1900,16 @@
      "motorin": 91.4,
      "lpg": 46.59
     },
-    "Shell": {
-     "motorin": 91.6,
-     "benzin": 79.5,
-     "lpg": 48.88
-    },
     "Aytemiz": {
      "benzin": 79.31,
      "motorin": 91.38,
      "lpg": 46.72
+    },
+    "Shell": {
+     "motorin": 91.6,
+     "benzin": 79.5,
+     "lpg": 48.88,
+     "eski": "2026-12-30"
     },
     "Opet": {
      "benzin": 79.34,
@@ -2047,10 +1921,6 @@
     "Petrol Ofisi": {
      "benzin": 77.0,
      "motorin": 88.2
-    },
-    "Shell": {
-     "motorin": 91.4,
-     "benzin": 79.4
     },
     "Aytemiz": {
      "benzin": 76.94,
@@ -2076,15 +1946,16 @@
      "motorin": 91.0,
      "lpg": 46.6
     },
-    "Shell": {
-     "motorin": 91.2,
-     "benzin": 79.4,
-     "lpg": 47.87
-    },
     "Aytemiz": {
      "benzin": 79.25,
      "motorin": 90.98,
      "lpg": 46.73
+    },
+    "Shell": {
+     "motorin": 91.2,
+     "benzin": 79.4,
+     "lpg": 47.87,
+     "eski": "2026-12-30"
     },
     "Opet": {
      "benzin": 79.28,
@@ -2096,11 +1967,6 @@
     "Petrol Ofisi": {
      "benzin": 76.9,
      "motorin": 87.8
-    },
-    "Shell": {
-     "motorin": 91.0,
-     "benzin": 79.3,
-     "lpg": 51.95
     },
     "Aytemiz": {
      "benzin": 76.88,
@@ -2126,15 +1992,16 @@
      "motorin": 91.5,
      "lpg": 47.07
     },
-    "Shell": {
-     "motorin": 91.6,
-     "benzin": 79.7,
-     "lpg": 48.22
-    },
     "Aytemiz": {
      "benzin": 79.47,
      "motorin": 91.38,
      "lpg": 47.19
+    },
+    "Shell": {
+     "motorin": 91.6,
+     "benzin": 79.7,
+     "lpg": 48.22,
+     "eski": "2026-12-30"
     },
     "Opet": {
      "benzin": 79.49,
@@ -2146,11 +2013,6 @@
     "Petrol Ofisi": {
      "benzin": 77.2,
      "motorin": 91.4
-    },
-    "Shell": {
-     "motorin": 91.4,
-     "benzin": 79.6,
-     "lpg": 51.89
     },
     "Aytemiz": {
      "benzin": 77.1,
@@ -2176,15 +2038,16 @@
      "motorin": 90.7,
      "lpg": 46.5
     },
-    "Shell": {
-     "motorin": 90.8,
-     "benzin": 78.8,
-     "lpg": 47.22
-    },
     "Aytemiz": {
      "benzin": 78.66,
      "motorin": 90.58,
      "lpg": 46.63
+    },
+    "Shell": {
+     "motorin": 90.8,
+     "benzin": 78.8,
+     "lpg": 47.22,
+     "eski": "2026-12-30"
     },
     "Opet": {
      "benzin": 78.68,
@@ -2196,11 +2059,6 @@
     "Petrol Ofisi": {
      "benzin": 76.4,
      "motorin": 90.6
-    },
-    "Shell": {
-     "motorin": 90.6,
-     "benzin": 78.7,
-     "lpg": 50.49
     },
     "Aytemiz": {
      "benzin": 76.29,
@@ -2226,15 +2084,16 @@
      "motorin": 91.3,
      "lpg": 46.84
     },
-    "Shell": {
-     "motorin": 91.4,
-     "benzin": 79.5,
-     "lpg": 47.02
-    },
     "Aytemiz": {
      "benzin": 79.25,
      "motorin": 91.28,
      "lpg": 46.94
+    },
+    "Shell": {
+     "motorin": 91.4,
+     "benzin": 79.5,
+     "lpg": 47.02,
+     "eski": "2026-12-30"
     },
     "Opet": {
      "benzin": 79.28,
@@ -2246,11 +2105,6 @@
     "Petrol Ofisi": {
      "benzin": 77.0,
      "motorin": 88.1
-    },
-    "Shell": {
-     "motorin": 91.3,
-     "benzin": 79.4,
-     "lpg": 51.49
     },
     "Aytemiz": {
      "benzin": 76.88,
@@ -2276,15 +2130,16 @@
      "motorin": 91.9,
      "lpg": 47.24
     },
-    "Shell": {
-     "motorin": 92.0,
-     "benzin": 79.9,
-     "lpg": 49.27
-    },
     "Aytemiz": {
      "benzin": 79.78,
      "motorin": 91.88,
      "lpg": 47.49
+    },
+    "Shell": {
+     "motorin": 92.0,
+     "benzin": 79.9,
+     "lpg": 49.27,
+     "eski": "2026-12-30"
     },
     "Opet": {
      "benzin": 79.8,
@@ -2296,10 +2151,6 @@
     "Petrol Ofisi": {
      "benzin": 77.5,
      "motorin": 88.7
-    },
-    "Shell": {
-     "motorin": 91.8,
-     "benzin": 79.8
     },
     "Aytemiz": {
      "benzin": 77.41,
@@ -2325,15 +2176,16 @@
      "motorin": 91.1,
      "lpg": 46.5
     },
-    "Shell": {
-     "motorin": 91.3,
-     "benzin": 79.3,
-     "lpg": 48.8
-    },
     "Aytemiz": {
      "benzin": 79.06,
      "motorin": 91.08,
      "lpg": 46.82
+    },
+    "Shell": {
+     "motorin": 91.3,
+     "benzin": 79.3,
+     "lpg": 48.8,
+     "eski": "2026-12-30"
     },
     "Opet": {
      "benzin": 79.09,
@@ -2345,10 +2197,6 @@
     "Petrol Ofisi": {
      "benzin": 76.8,
      "motorin": 87.9
-    },
-    "Shell": {
-     "motorin": 91.1,
-     "benzin": 79.2
     },
     "Aytemiz": {
      "benzin": 76.69,
@@ -2374,15 +2222,16 @@
      "motorin": 92.0,
      "lpg": 47.58
     },
-    "Shell": {
-     "motorin": 92.1,
-     "benzin": 80.1,
-     "lpg": 50.58
-    },
     "Aytemiz": {
      "benzin": 79.91,
      "motorin": 91.88,
      "lpg": 47.95
+    },
+    "Shell": {
+     "motorin": 92.1,
+     "benzin": 80.1,
+     "lpg": 50.58,
+     "eski": "2026-12-30"
     },
     "Opet": {
      "benzin": 79.93,
@@ -2394,10 +2243,6 @@
     "Petrol Ofisi": {
      "benzin": 77.6,
      "motorin": 91.9
-    },
-    "Shell": {
-     "motorin": 92.0,
-     "benzin": 80.0
     },
     "Aytemiz": {
      "benzin": 77.54,
@@ -2423,15 +2268,16 @@
      "motorin": 91.2,
      "lpg": 46.59
     },
-    "Shell": {
-     "motorin": 91.3,
-     "benzin": 79.4,
-     "lpg": 48.31
-    },
     "Aytemiz": {
      "benzin": 79.2,
      "motorin": 91.18,
      "lpg": 46.64
+    },
+    "Shell": {
+     "motorin": 91.3,
+     "benzin": 79.4,
+     "lpg": 48.31,
+     "eski": "2026-12-30"
     },
     "Opet": {
      "benzin": 79.22,
@@ -2443,10 +2289,6 @@
     "Petrol Ofisi": {
      "benzin": 76.9,
      "motorin": 88.0
-    },
-    "Shell": {
-     "motorin": 91.2,
-     "benzin": 79.3
     },
     "Aytemiz": {
      "benzin": 76.83,
@@ -2472,15 +2314,16 @@
      "motorin": 91.1,
      "lpg": 46.29
     },
-    "Shell": {
-     "motorin": 91.2,
-     "benzin": 79.3,
-     "lpg": 47.39
-    },
     "Aytemiz": {
      "benzin": 79.12,
      "motorin": 91.08,
      "lpg": 46.59
+    },
+    "Shell": {
+     "motorin": 91.2,
+     "benzin": 79.3,
+     "lpg": 47.39,
+     "eski": "2026-12-30"
     },
     "Opet": {
      "benzin": 79.15,
@@ -2492,10 +2335,6 @@
     "Petrol Ofisi": {
      "benzin": 76.8,
      "motorin": 87.9
-    },
-    "Shell": {
-     "motorin": 91.1,
-     "benzin": 79.2
     },
     "Aytemiz": {
      "benzin": 76.75,
@@ -2521,15 +2360,16 @@
      "motorin": 90.9,
      "lpg": 46.89
     },
-    "Shell": {
-     "motorin": 91.0,
-     "benzin": 79.1,
-     "lpg": 48.01
-    },
     "Aytemiz": {
      "benzin": 78.91,
      "motorin": 90.88,
      "lpg": 46.99
+    },
+    "Shell": {
+     "motorin": 91.0,
+     "benzin": 79.1,
+     "lpg": 48.01,
+     "eski": "2026-12-30"
     },
     "Opet": {
      "benzin": 78.93,
@@ -2540,10 +2380,6 @@
    "onceki": {
     "Petrol Ofisi": {
      "benzin": 76.6
-    },
-    "Shell": {
-     "motorin": 90.8,
-     "benzin": 79.0
     },
     "Aytemiz": {
      "benzin": 76.54,
@@ -2569,15 +2405,16 @@
      "motorin": 91.0,
      "lpg": 47.29
     },
-    "Shell": {
-     "motorin": 91.2,
-     "benzin": 79.2,
-     "lpg": 49.29
-    },
     "Aytemiz": {
      "benzin": 79.05,
      "motorin": 90.98,
      "lpg": 47.41
+    },
+    "Shell": {
+     "motorin": 91.2,
+     "benzin": 79.2,
+     "lpg": 49.29,
+     "eski": "2026-12-30"
     },
     "Opet": {
      "benzin": 79.07,
@@ -2588,10 +2425,6 @@
    "onceki": {
     "Petrol Ofisi": {
      "benzin": 76.7
-    },
-    "Shell": {
-     "motorin": 91.0,
-     "benzin": 79.1
     },
     "Aytemiz": {
      "benzin": 76.68,
@@ -2617,15 +2450,16 @@
      "motorin": 89.8,
      "lpg": 45.8
     },
-    "Shell": {
-     "motorin": 89.9,
-     "benzin": 78.2,
-     "lpg": 46.99
-    },
     "Aytemiz": {
      "benzin": 78.06,
      "motorin": 89.78,
      "lpg": 45.95
+    },
+    "Shell": {
+     "motorin": 89.9,
+     "benzin": 78.2,
+     "lpg": 46.99,
+     "eski": "2026-12-30"
     },
     "Opet": {
      "benzin": 78.08,
@@ -2636,10 +2470,6 @@
    "onceki": {
     "Petrol Ofisi": {
      "benzin": 75.7
-    },
-    "Shell": {
-     "motorin": 89.8,
-     "benzin": 78.1
     },
     "Aytemiz": {
      "benzin": 75.69,
@@ -2665,15 +2495,16 @@
      "motorin": 90.9,
      "lpg": 46.89
     },
-    "Shell": {
-     "motorin": 91.0,
-     "benzin": 79.1,
-     "lpg": 48.0
-    },
     "Aytemiz": {
      "benzin": 78.88,
      "motorin": 90.88,
      "lpg": 47.05
+    },
+    "Shell": {
+     "motorin": 91.0,
+     "benzin": 79.1,
+     "lpg": 48.0,
+     "eski": "2026-12-30"
     },
     "Opet": {
      "benzin": 78.91,
@@ -2685,10 +2516,6 @@
     "Petrol Ofisi": {
      "benzin": 76.6,
      "motorin": 87.7
-    },
-    "Shell": {
-     "motorin": 90.8,
-     "benzin": 79.0
     },
     "Aytemiz": {
      "benzin": 76.51,
@@ -2714,15 +2541,16 @@
      "motorin": 91.9,
      "lpg": 47.34
     },
-    "Shell": {
-     "motorin": 92.0,
-     "benzin": 80.0,
-     "lpg": 48.95
-    },
     "Aytemiz": {
      "benzin": 79.81,
      "motorin": 91.88,
      "lpg": 47.6
+    },
+    "Shell": {
+     "motorin": 92.0,
+     "benzin": 80.0,
+     "lpg": 48.95,
+     "eski": "2026-12-30"
     },
     "Opet": {
      "benzin": 79.84,
@@ -2734,10 +2562,6 @@
     "Petrol Ofisi": {
      "benzin": 77.5,
      "motorin": 88.7
-    },
-    "Shell": {
-     "motorin": 91.9,
-     "benzin": 79.9
     },
     "Aytemiz": {
      "benzin": 77.44,
@@ -2763,15 +2587,16 @@
      "motorin": 90.9,
      "lpg": 47.19
     },
-    "Shell": {
-     "motorin": 91.0,
-     "benzin": 79.2,
-     "lpg": 48.58
-    },
     "Aytemiz": {
      "benzin": 78.94,
      "motorin": 90.88,
      "lpg": 47.36
+    },
+    "Shell": {
+     "motorin": 91.0,
+     "benzin": 79.2,
+     "lpg": 48.58,
+     "eski": "2026-12-30"
     },
     "Opet": {
      "benzin": 78.97,
@@ -2783,10 +2608,6 @@
     "Petrol Ofisi": {
      "benzin": 76.6,
      "motorin": 87.7
-    },
-    "Shell": {
-     "motorin": 90.9,
-     "benzin": 79.1
     },
     "Aytemiz": {
      "benzin": 76.57,
@@ -2812,15 +2633,16 @@
      "motorin": 91.3,
      "lpg": 46.99
     },
-    "Shell": {
-     "motorin": 91.4,
-     "benzin": 79.5,
-     "lpg": 49.89
-    },
     "Aytemiz": {
      "benzin": 79.3,
      "motorin": 91.28,
      "lpg": 47.15
+    },
+    "Shell": {
+     "motorin": 91.4,
+     "benzin": 79.5,
+     "lpg": 49.89,
+     "eski": "2026-12-30"
     },
     "Opet": {
      "benzin": 79.33,
@@ -2832,10 +2654,6 @@
     "Petrol Ofisi": {
      "benzin": 77.0,
      "motorin": 88.1
-    },
-    "Shell": {
-     "motorin": 91.3,
-     "benzin": 79.4
     },
     "Aytemiz": {
      "benzin": 76.93,
@@ -2861,15 +2679,16 @@
      "motorin": 90.0,
      "lpg": 46.4
     },
-    "Shell": {
-     "motorin": 90.1,
-     "benzin": 78.2,
-     "lpg": 47.37
-    },
     "Aytemiz": {
      "benzin": 78.01,
      "motorin": 89.98,
      "lpg": 46.45
+    },
+    "Shell": {
+     "motorin": 90.1,
+     "benzin": 78.2,
+     "lpg": 47.37,
+     "eski": "2026-12-30"
     },
     "Opet": {
      "benzin": 78.04,
@@ -2881,10 +2700,6 @@
     "Petrol Ofisi": {
      "benzin": 75.7,
      "motorin": 86.8
-    },
-    "Shell": {
-     "motorin": 90.0,
-     "benzin": 78.1
     },
     "Aytemiz": {
      "benzin": 75.64,
@@ -2910,15 +2725,16 @@
      "motorin": 90.9,
      "lpg": 47.29
     },
-    "Shell": {
-     "motorin": 91.0,
-     "benzin": 79.1,
-     "lpg": 48.39
-    },
     "Aytemiz": {
      "benzin": 78.94,
      "motorin": 90.88,
      "lpg": 47.35
+    },
+    "Shell": {
+     "motorin": 91.0,
+     "benzin": 79.1,
+     "lpg": 48.39,
+     "eski": "2026-12-30"
     },
     "Opet": {
      "benzin": 78.97,
@@ -2930,10 +2746,6 @@
     "Petrol Ofisi": {
      "benzin": 76.6,
      "motorin": 87.7
-    },
-    "Shell": {
-     "motorin": 90.9,
-     "benzin": 79.0
     },
     "Aytemiz": {
      "benzin": 76.57,
@@ -2959,15 +2771,16 @@
      "motorin": 91.0,
      "lpg": 47.29
     },
-    "Shell": {
-     "motorin": 91.2,
-     "benzin": 79.2,
-     "lpg": 49.36
-    },
     "Aytemiz": {
      "benzin": 79.04,
      "motorin": 90.98,
      "lpg": 47.44
+    },
+    "Shell": {
+     "motorin": 91.2,
+     "benzin": 79.2,
+     "lpg": 49.36,
+     "eski": "2026-12-30"
     },
     "Opet": {
      "benzin": 79.06,
@@ -2979,11 +2792,6 @@
     "Petrol Ofisi": {
      "benzin": 76.7,
      "motorin": 87.8
-    },
-    "Shell": {
-     "motorin": 91.0,
-     "benzin": 79.1,
-     "lpg": 52.03
     },
     "Aytemiz": {
      "benzin": 76.67,
@@ -3009,15 +2817,16 @@
      "motorin": 91.9,
      "lpg": 48.01
     },
-    "Shell": {
-     "motorin": 92.0,
-     "benzin": 80.1,
-     "lpg": 49.42
-    },
     "Aytemiz": {
      "benzin": 79.89,
      "motorin": 91.88,
      "lpg": 48.15
+    },
+    "Shell": {
+     "motorin": 92.0,
+     "benzin": 80.1,
+     "lpg": 49.42,
+     "eski": "2026-12-30"
     },
     "Opet": {
      "benzin": 79.91,
@@ -3029,10 +2838,6 @@
     "Petrol Ofisi": {
      "benzin": 77.6,
      "motorin": 88.7
-    },
-    "Shell": {
-     "motorin": 91.9,
-     "benzin": 80.0
     },
     "Aytemiz": {
      "benzin": 77.52,
@@ -3058,15 +2863,16 @@
      "motorin": 91.4,
      "lpg": 47.09
     },
-    "Shell": {
-     "motorin": 91.6,
-     "benzin": 79.6,
-     "lpg": 48.19
-    },
     "Aytemiz": {
      "benzin": 79.45,
      "motorin": 91.38,
      "lpg": 47.22
+    },
+    "Shell": {
+     "motorin": 91.6,
+     "benzin": 79.6,
+     "lpg": 48.19,
+     "eski": "2026-12-30"
     },
     "Opet": {
      "benzin": 79.47,
@@ -3078,10 +2884,6 @@
     "Petrol Ofisi": {
      "benzin": 77.1,
      "motorin": 88.2
-    },
-    "Shell": {
-     "motorin": 91.4,
-     "benzin": 79.5
     },
     "Aytemiz": {
      "benzin": 77.08,
@@ -3107,15 +2909,16 @@
      "motorin": 91.1,
      "lpg": 46.6
     },
-    "Shell": {
-     "motorin": 91.2,
-     "benzin": 79.3,
-     "lpg": 47.59
-    },
     "Aytemiz": {
      "benzin": 79.06,
      "motorin": 91.08,
      "lpg": 46.68
+    },
+    "Shell": {
+     "motorin": 91.2,
+     "benzin": 79.3,
+     "lpg": 47.59,
+     "eski": "2026-12-30"
     },
     "Opet": {
      "benzin": 79.09,
@@ -3127,10 +2930,6 @@
     "Petrol Ofisi": {
      "benzin": 76.8,
      "motorin": 87.9
-    },
-    "Shell": {
-     "motorin": 91.0,
-     "benzin": 79.2
     },
     "Aytemiz": {
      "benzin": 76.69,
@@ -3156,15 +2955,16 @@
      "motorin": 91.9,
      "lpg": 47.61
     },
-    "Shell": {
-     "motorin": 92.0,
-     "benzin": 80.1,
-     "lpg": 51.31
-    },
     "Aytemiz": {
      "benzin": 79.88,
      "motorin": 91.88,
      "lpg": 47.85
+    },
+    "Shell": {
+     "motorin": 92.0,
+     "benzin": 80.1,
+     "lpg": 51.31,
+     "eski": "2026-12-30"
     },
     "Opet": {
      "benzin": 79.9,
@@ -3176,10 +2976,6 @@
     "Petrol Ofisi": {
      "benzin": 77.6,
      "motorin": 88.7
-    },
-    "Shell": {
-     "motorin": 91.9,
-     "benzin": 80.0
     },
     "Aytemiz": {
      "benzin": 77.51,
@@ -3205,15 +3001,16 @@
      "motorin": 91.0,
      "lpg": 46.69
     },
-    "Shell": {
-     "motorin": 91.1,
-     "benzin": 79.1,
-     "lpg": 50.05
-    },
     "Aytemiz": {
      "benzin": 78.98,
      "motorin": 90.88,
      "lpg": 46.81
+    },
+    "Shell": {
+     "motorin": 91.1,
+     "benzin": 79.1,
+     "lpg": 50.05,
+     "eski": "2026-12-30"
     },
     "Opet": {
      "benzin": 79.01,
@@ -3225,10 +3022,6 @@
     "Petrol Ofisi": {
      "benzin": 76.7,
      "motorin": 90.9
-    },
-    "Shell": {
-     "motorin": 90.9,
-     "benzin": 79.0
     },
     "Aytemiz": {
      "benzin": 76.61,
@@ -3254,15 +3047,16 @@
      "motorin": 90.3,
      "lpg": 46.59
     },
-    "Shell": {
-     "motorin": 90.4,
-     "benzin": 78.7,
-     "lpg": 47.88
-    },
     "Aytemiz": {
      "benzin": 78.57,
      "motorin": 90.28,
      "lpg": 46.79
+    },
+    "Shell": {
+     "motorin": 90.4,
+     "benzin": 78.7,
+     "lpg": 47.88,
+     "eski": "2026-12-30"
     },
     "Opet": {
      "benzin": 78.59,
@@ -3274,10 +3068,6 @@
     "Petrol Ofisi": {
      "benzin": 76.2,
      "motorin": 87.1
-    },
-    "Shell": {
-     "motorin": 90.3,
-     "benzin": 78.6
     },
     "Aytemiz": {
      "benzin": 76.2,
@@ -3303,15 +3093,16 @@
      "motorin": 91.2,
      "lpg": 46.59
     },
-    "Shell": {
-     "motorin": 91.3,
-     "benzin": 79.4,
-     "lpg": 48.15
-    },
     "Aytemiz": {
      "benzin": 79.2,
      "motorin": 91.18,
      "lpg": 46.93
+    },
+    "Shell": {
+     "motorin": 91.3,
+     "benzin": 79.4,
+     "lpg": 48.15,
+     "eski": "2026-12-30"
     },
     "Opet": {
      "benzin": 79.23,
@@ -3323,10 +3114,6 @@
     "Petrol Ofisi": {
      "benzin": 76.9,
      "motorin": 88.0
-    },
-    "Shell": {
-     "motorin": 91.1,
-     "benzin": 79.3
     },
     "Aytemiz": {
      "benzin": 76.83,
@@ -3352,15 +3139,16 @@
      "motorin": 91.2,
      "lpg": 47.79
     },
-    "Shell": {
-     "motorin": 91.2,
-     "benzin": 79.3,
-     "lpg": 49.15
-    },
     "Aytemiz": {
      "benzin": 79.06,
      "motorin": 91.18,
      "lpg": 47.94
+    },
+    "Shell": {
+     "motorin": 91.2,
+     "benzin": 79.3,
+     "lpg": 49.15,
+     "eski": "2026-12-30"
     },
     "Opet": {
      "benzin": 79.09,
@@ -3372,10 +3160,6 @@
     "Petrol Ofisi": {
      "benzin": 76.9,
      "motorin": 88.0
-    },
-    "Shell": {
-     "motorin": 91.0,
-     "benzin": 79.2
     },
     "Aytemiz": {
      "benzin": 76.69,
@@ -3401,15 +3185,16 @@
      "motorin": 91.2,
      "lpg": 47.11
     },
-    "Shell": {
-     "motorin": 91.3,
-     "benzin": 79.4,
-     "lpg": 47.89
-    },
     "Aytemiz": {
      "benzin": 79.18,
      "motorin": 91.18,
      "lpg": 47.21
+    },
+    "Shell": {
+     "motorin": 91.3,
+     "benzin": 79.4,
+     "lpg": 47.89,
+     "eski": "2026-12-30"
     },
     "Opet": {
      "benzin": 79.2,
@@ -3421,10 +3206,6 @@
     "Petrol Ofisi": {
      "benzin": 76.9,
      "motorin": 88.0
-    },
-    "Shell": {
-     "motorin": 91.1,
-     "benzin": 79.3
     },
     "Aytemiz": {
      "benzin": 76.81,
@@ -3450,15 +3231,16 @@
      "motorin": 90.6,
      "lpg": 46.49
     },
-    "Shell": {
-     "motorin": 90.7,
-     "benzin": 78.8,
-     "lpg": 47.44
-    },
     "Aytemiz": {
      "benzin": 78.6,
      "motorin": 90.58,
      "lpg": 46.55
+    },
+    "Shell": {
+     "motorin": 90.7,
+     "benzin": 78.8,
+     "lpg": 47.44,
+     "eski": "2026-12-30"
     },
     "Opet": {
      "benzin": 78.62,
@@ -3470,10 +3252,6 @@
     "Petrol Ofisi": {
      "benzin": 76.3,
      "motorin": 87.4
-    },
-    "Shell": {
-     "motorin": 90.6,
-     "benzin": 78.7
     },
     "Aytemiz": {
      "benzin": 76.23,
@@ -3499,15 +3277,16 @@
      "motorin": 91.9,
      "lpg": 47.44
     },
-    "Shell": {
-     "motorin": 92.0,
-     "benzin": 79.9,
-     "lpg": 49.12
-    },
     "Aytemiz": {
      "benzin": 79.77,
      "motorin": 91.88,
      "lpg": 47.62
+    },
+    "Shell": {
+     "motorin": 92.0,
+     "benzin": 79.9,
+     "lpg": 49.12,
+     "eski": "2026-12-30"
     },
     "Opet": {
      "benzin": 79.79,
@@ -3519,10 +3298,6 @@
     "Petrol Ofisi": {
      "benzin": 77.5,
      "motorin": 88.7
-    },
-    "Shell": {
-     "motorin": 91.8,
-     "benzin": 79.8
     },
     "Aytemiz": {
      "benzin": 77.4,
@@ -3548,15 +3323,16 @@
      "motorin": 92.0,
      "lpg": 47.65
     },
-    "Shell": {
-     "motorin": 92.1,
-     "benzin": 80.0,
-     "lpg": 49.99
-    },
     "Aytemiz": {
      "benzin": 79.89,
      "motorin": 91.98,
      "lpg": 47.8
+    },
+    "Shell": {
+     "motorin": 92.1,
+     "benzin": 80.0,
+     "lpg": 49.99,
+     "eski": "2026-12-30"
     },
     "Opet": {
      "benzin": 79.91,
@@ -3568,10 +3344,6 @@
     "Petrol Ofisi": {
      "benzin": 77.6,
      "motorin": 88.8
-    },
-    "Shell": {
-     "motorin": 91.9,
-     "benzin": 79.9
     },
     "Aytemiz": {
      "benzin": 77.52,
@@ -3597,15 +3369,16 @@
      "motorin": 90.5,
      "lpg": 46.49
     },
-    "Shell": {
-     "motorin": 90.5,
-     "benzin": 78.8,
-     "lpg": 48.09
-    },
     "Aytemiz": {
      "benzin": 78.61,
      "motorin": 90.48,
      "lpg": 46.67
+    },
+    "Shell": {
+     "motorin": 90.5,
+     "benzin": 78.8,
+     "lpg": 48.09,
+     "eski": "2026-12-30"
     },
     "Opet": {
      "benzin": 78.64,
@@ -3617,10 +3390,6 @@
     "Petrol Ofisi": {
      "benzin": 76.4,
      "motorin": 87.3
-    },
-    "Shell": {
-     "motorin": 90.4,
-     "benzin": 78.7
     },
     "Aytemiz": {
      "benzin": 76.24,
@@ -3646,15 +3415,16 @@
      "motorin": 91.4,
      "lpg": 47.49
     },
-    "Shell": {
-     "motorin": 91.5,
-     "benzin": 79.5,
-     "lpg": 51.37
-    },
     "Aytemiz": {
      "benzin": 79.36,
      "motorin": 91.38,
      "lpg": 47.63
+    },
+    "Shell": {
+     "motorin": 91.5,
+     "benzin": 79.5,
+     "lpg": 51.37,
+     "eski": "2026-12-30"
     },
     "Opet": {
      "benzin": 79.39,
@@ -3666,10 +3436,6 @@
     "Petrol Ofisi": {
      "benzin": 77.1,
      "motorin": 88.2
-    },
-    "Shell": {
-     "motorin": 91.3,
-     "benzin": 79.4
     },
     "Aytemiz": {
      "benzin": 76.99,
@@ -3695,15 +3461,16 @@
      "motorin": 91.9,
      "lpg": 48.49
     },
-    "Shell": {
-     "motorin": 91.9,
-     "benzin": 80.1,
-     "lpg": 52.0
-    },
     "Aytemiz": {
      "benzin": 79.84,
      "motorin": 91.88,
      "lpg": 48.7
+    },
+    "Shell": {
+     "motorin": 91.9,
+     "benzin": 80.1,
+     "lpg": 52.0,
+     "eski": "2026-12-30"
     },
     "Opet": {
      "benzin": 79.86,
@@ -3715,10 +3482,6 @@
     "Petrol Ofisi": {
      "benzin": 77.6,
      "motorin": 88.7
-    },
-    "Shell": {
-     "motorin": 91.8,
-     "benzin": 80.0
     },
     "Aytemiz": {
      "benzin": 77.47,
@@ -3744,15 +3507,16 @@
      "motorin": 89.8,
      "lpg": 45.8
     },
-    "Shell": {
-     "motorin": 89.9,
-     "benzin": 78.2,
-     "lpg": 46.52
-    },
     "Aytemiz": {
      "benzin": 78.02,
      "motorin": 89.78,
      "lpg": 45.96
+    },
+    "Shell": {
+     "motorin": 89.9,
+     "benzin": 78.2,
+     "lpg": 46.52,
+     "eski": "2026-12-30"
     },
     "Opet": {
      "benzin": 78.03,
@@ -3764,10 +3528,6 @@
     "Petrol Ofisi": {
      "benzin": 75.7,
      "motorin": 86.6
-    },
-    "Shell": {
-     "motorin": 89.8,
-     "benzin": 78.1
     },
     "Aytemiz": {
      "benzin": 75.65,
@@ -3793,15 +3553,16 @@
      "motorin": 90.5,
      "lpg": 46.29
     },
-    "Shell": {
-     "motorin": 90.5,
-     "benzin": 78.8,
-     "lpg": 47.59
-    },
     "Aytemiz": {
      "benzin": 78.63,
      "motorin": 90.48,
      "lpg": 46.48
+    },
+    "Shell": {
+     "motorin": 90.5,
+     "benzin": 78.8,
+     "lpg": 47.59,
+     "eski": "2026-12-30"
     },
     "Opet": {
      "benzin": 78.65,
@@ -3813,10 +3574,6 @@
     "Petrol Ofisi": {
      "benzin": 76.4,
      "motorin": 87.3
-    },
-    "Shell": {
-     "motorin": 90.4,
-     "benzin": 78.7
     },
     "Aytemiz": {
      "benzin": 76.26,
@@ -3842,15 +3599,16 @@
      "motorin": 91.0,
      "lpg": 47.11
     },
-    "Shell": {
-     "motorin": 91.1,
-     "benzin": 79.2,
-     "lpg": 46.6
-    },
     "Aytemiz": {
      "benzin": 79.0,
      "motorin": 90.98,
      "lpg": 47.31
+    },
+    "Shell": {
+     "motorin": 91.1,
+     "benzin": 79.2,
+     "lpg": 46.6,
+     "eski": "2026-12-30"
     },
     "Opet": {
      "benzin": 79.02,
@@ -3862,10 +3620,6 @@
     "Petrol Ofisi": {
      "benzin": 76.7,
      "motorin": 87.8
-    },
-    "Shell": {
-     "motorin": 91.0,
-     "benzin": 79.1
     },
     "Aytemiz": {
      "benzin": 76.63,
@@ -3891,15 +3645,16 @@
      "motorin": 91.0,
      "lpg": 47.34
     },
-    "Shell": {
-     "motorin": 91.1,
-     "benzin": 79.2,
-     "lpg": 45.05
-    },
     "Aytemiz": {
      "benzin": 79.01,
      "motorin": 90.98,
      "lpg": 47.5
+    },
+    "Shell": {
+     "motorin": 91.1,
+     "benzin": 79.2,
+     "lpg": 45.05,
+     "eski": "2026-12-30"
     },
     "Opet": {
      "benzin": 79.03,
@@ -3911,11 +3666,6 @@
     "Petrol Ofisi": {
      "benzin": 76.7,
      "motorin": 87.8
-    },
-    "Shell": {
-     "motorin": 91.0,
-     "benzin": 79.1,
-     "lpg": 49.26
     },
     "Aytemiz": {
      "benzin": 76.64,
@@ -3941,15 +3691,16 @@
      "motorin": 90.0,
      "lpg": 46.29
     },
-    "Shell": {
-     "motorin": 90.1,
-     "benzin": 78.4,
-     "lpg": 46.82
-    },
     "Aytemiz": {
      "benzin": 78.22,
      "motorin": 89.98,
      "lpg": 46.49
+    },
+    "Shell": {
+     "motorin": 90.1,
+     "benzin": 78.4,
+     "lpg": 46.82,
+     "eski": "2026-12-30"
     },
     "Opet": {
      "benzin": 78.24,
@@ -3961,10 +3712,6 @@
     "Petrol Ofisi": {
      "benzin": 75.9,
      "motorin": 86.8
-    },
-    "Shell": {
-     "motorin": 90.0,
-     "benzin": 78.3
     },
     "Aytemiz": {
      "benzin": 75.85,
