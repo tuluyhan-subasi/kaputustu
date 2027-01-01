@@ -1,5 +1,5 @@
 {
- "guncelleme": "2027-01-01T01:22:48Z",
+ "guncelleme": "2027-01-01T09:39:08Z",
  "aciklama": "İl ortalaması (ilçelerin ortancası), TL/litre. Benzin: kurşunsuz 95, motorin: standart, LPG: otogaz. markalar: şirket şirket il fiyatı; onceki: bir önceki farklı değer; eski: o markanın son alınabildiği tarih.",
  "iller": {
   "1": {
@@ -20,9 +20,9 @@
      "lpg": 46.91
     },
     "Shell": {
-     "motorin": 88.0,
-     "benzin": 79.3,
-     "lpg": 47.31
+     "motorin": 86.4,
+     "benzin": 79.5,
+     "lpg": 47.33
     },
     "Aytemiz": {
      "benzin": 79.3,
@@ -41,7 +41,9 @@
      "motorin": 88.1
     },
     "Shell": {
-     "motorin": 91.2
+     "motorin": 88.0,
+     "benzin": 79.3,
+     "lpg": 47.31
     },
     "Aytemiz": {
      "benzin": 79.13,
@@ -68,9 +70,9 @@
      "lpg": 47.14
     },
     "Shell": {
-     "motorin": 88.4,
-     "benzin": 79.7,
-     "lpg": 47.21
+     "motorin": 86.8,
+     "benzin": 79.9,
+     "lpg": 47.23
     },
     "Aytemiz": {
      "benzin": 79.7,
@@ -89,7 +91,9 @@
      "motorin": 88.5
     },
     "Shell": {
-     "motorin": 91.6
+     "motorin": 88.4,
+     "benzin": 79.7,
+     "lpg": 47.21
     },
     "Aytemiz": {
      "benzin": 79.47,
@@ -116,9 +120,9 @@
      "lpg": 46.5
     },
     "Shell": {
-     "motorin": 88.4,
+     "motorin": 86.6,
      "benzin": 79.6,
-     "lpg": 49.29
+     "lpg": 49.31
     },
     "Aytemiz": {
      "benzin": 79.6,
@@ -137,7 +141,8 @@
      "motorin": 88.4
     },
     "Shell": {
-     "motorin": 91.6
+     "motorin": 88.4,
+     "lpg": 49.29
     },
     "Aytemiz": {
      "benzin": 79.4,
@@ -164,9 +169,9 @@
      "lpg": 48.49
     },
     "Shell": {
-     "motorin": 88.8,
-     "benzin": 80.0,
-     "lpg": 51.92
+     "motorin": 87.1,
+     "benzin": 80.1,
+     "lpg": 51.94
     },
     "Aytemiz": {
      "benzin": 80.1,
@@ -185,7 +190,9 @@
      "motorin": 88.9
     },
     "Shell": {
-     "motorin": 92.0
+     "motorin": 88.8,
+     "benzin": 80.0,
+     "lpg": 51.92
     },
     "Aytemiz": {
      "benzin": 79.84,
@@ -212,9 +219,9 @@
      "lpg": 47.09
     },
     "Shell": {
-     "motorin": 87.8,
+     "motorin": 86.1,
      "benzin": 79.1,
-     "lpg": 48.32
+     "lpg": 48.34
     },
     "Aytemiz": {
      "benzin": 79.1,
@@ -233,7 +240,8 @@
      "motorin": 87.8
     },
     "Shell": {
-     "motorin": 91.0
+     "motorin": 87.8,
+     "lpg": 48.32
     },
     "Aytemiz": {
      "benzin": 78.89,
@@ -260,9 +268,9 @@
      "lpg": 46.59
     },
     "Shell": {
-     "motorin": 87.2,
+     "motorin": 85.5,
      "benzin": 78.5,
-     "lpg": 48.12
+     "lpg": 48.14
     },
     "Aytemiz": {
      "benzin": 78.5,
@@ -281,7 +289,8 @@
      "motorin": 87.2
     },
     "Shell": {
-     "motorin": 90.4
+     "motorin": 87.2,
+     "lpg": 48.12
     },
     "Aytemiz": {
      "benzin": 78.29,
@@ -308,9 +317,9 @@
      "lpg": 46.7
     },
     "Shell": {
-     "motorin": 88.5,
-     "benzin": 79.7,
-     "lpg": 48.96
+     "motorin": 86.9,
+     "benzin": 79.9,
+     "lpg": 48.98
     },
     "Aytemiz": {
      "benzin": 79.7,
@@ -329,7 +338,9 @@
      "motorin": 88.5
     },
     "Shell": {
-     "motorin": 91.7
+     "motorin": 88.5,
+     "benzin": 79.7,
+     "lpg": 48.96
     },
     "Aytemiz": {
      "benzin": 79.54,
@@ -356,9 +367,9 @@
      "lpg": 47.99
     },
     "Shell": {
-     "motorin": 88.1,
-     "benzin": 79.4,
-     "lpg": 49.57
+     "motorin": 86.4,
+     "benzin": 79.5,
+     "lpg": 49.59
     },
     "Aytemiz": {
      "benzin": 79.4,
@@ -377,7 +388,9 @@
      "motorin": 88.2
     },
     "Shell": {
-     "motorin": 91.3
+     "motorin": 88.1,
+     "benzin": 79.4,
+     "lpg": 49.57
     },
     "Aytemiz": {
      "benzin": 79.19,
@@ -404,9 +417,9 @@
      "lpg": 46.6
     },
     "Shell": {
-     "motorin": 87.7,
+     "motorin": 85.9,
      "benzin": 79.0,
-     "lpg": 47.38
+     "lpg": 47.4
     },
     "Aytemiz": {
      "benzin": 79.0,
@@ -425,7 +438,8 @@
      "motorin": 87.7
     },
     "Shell": {
-     "motorin": 90.9
+     "motorin": 87.7,
+     "lpg": 47.38
     },
     "Aytemiz": {
      "benzin": 78.79,
@@ -452,9 +466,9 @@
      "lpg": 46.0
     },
     "Shell": {
-     "motorin": 87.8,
+     "motorin": 86.0,
      "benzin": 79.1,
-     "lpg": 47.7
+     "lpg": 47.72
     },
     "Aytemiz": {
      "benzin": 79.1,
@@ -473,7 +487,8 @@
      "motorin": 87.8
     },
     "Shell": {
-     "motorin": 91.0
+     "motorin": 87.8,
+     "lpg": 47.7
     },
     "Aytemiz": {
      "benzin": 78.89,
@@ -500,9 +515,9 @@
      "lpg": 45.9
     },
     "Shell": {
-     "motorin": 86.9,
+     "motorin": 85.1,
      "benzin": 78.5,
-     "lpg": 47.76
+     "lpg": 47.78
     },
     "Aytemiz": {
      "benzin": 78.6,
@@ -521,7 +536,8 @@
      "motorin": 87.1
     },
     "Shell": {
-     "motorin": 90.1
+     "motorin": 86.9,
+     "lpg": 47.76
     },
     "Aytemiz": {
      "benzin": 78.26,
@@ -548,9 +564,9 @@
      "lpg": 47.59
     },
     "Shell": {
-     "motorin": 88.8,
-     "benzin": 80.0,
-     "lpg": 50.58
+     "motorin": 87.2,
+     "benzin": 80.2,
+     "lpg": 50.6
     },
     "Aytemiz": {
      "benzin": 80.1,
@@ -569,7 +585,9 @@
      "motorin": 88.9
     },
     "Shell": {
-     "motorin": 92.0
+     "motorin": 88.8,
+     "benzin": 80.0,
+     "lpg": 50.58
     },
     "Aytemiz": {
      "benzin": 79.86,
@@ -596,9 +614,9 @@
      "lpg": 47.21
     },
     "Shell": {
-     "motorin": 88.9,
-     "benzin": 80.1,
-     "lpg": 50.69
+     "motorin": 87.3,
+     "benzin": 80.3,
+     "lpg": 50.71
     },
     "Aytemiz": {
      "benzin": 80.2,
@@ -617,7 +635,9 @@
      "motorin": 89.0
     },
     "Shell": {
-     "motorin": 92.1
+     "motorin": 88.9,
+     "benzin": 80.1,
+     "lpg": 50.69
     },
     "Aytemiz": {
      "benzin": 79.91,
@@ -644,9 +664,9 @@
      "lpg": 46.29
     },
     "Shell": {
-     "motorin": 87.0,
+     "motorin": 85.2,
      "benzin": 78.6,
-     "lpg": 47.3
+     "lpg": 47.32
     },
     "Aytemiz": {
      "benzin": 78.7,
@@ -665,7 +685,8 @@
      "motorin": 87.2
     },
     "Shell": {
-     "motorin": 90.2
+     "motorin": 87.0,
+     "lpg": 47.3
     },
     "Aytemiz": {
      "benzin": 78.38,
@@ -692,9 +713,9 @@
      "lpg": 46.7
     },
     "Shell": {
-     "motorin": 88.3,
+     "motorin": 86.5,
      "benzin": 79.5,
-     "lpg": 48.48
+     "lpg": 48.5
     },
     "Aytemiz": {
      "benzin": 79.6,
@@ -713,7 +734,8 @@
      "motorin": 88.4
     },
     "Shell": {
-     "motorin": 91.5
+     "motorin": 88.3,
+     "lpg": 48.48
     },
     "Aytemiz": {
      "benzin": 79.35,
@@ -740,9 +762,9 @@
      "lpg": 45.9
     },
     "Shell": {
-     "motorin": 87.1,
+     "motorin": 85.3,
      "benzin": 78.6,
-     "lpg": 47.6
+     "lpg": 47.62
     },
     "Aytemiz": {
      "benzin": 78.7,
@@ -761,7 +783,8 @@
      "motorin": 87.2
     },
     "Shell": {
-     "motorin": 90.3
+     "motorin": 87.1,
+     "lpg": 47.6
     },
     "Aytemiz": {
      "benzin": 78.38,
@@ -788,9 +811,9 @@
      "lpg": 46.1
     },
     "Shell": {
-     "motorin": 87.8,
+     "motorin": 86.0,
      "benzin": 79.1,
-     "lpg": 47.61
+     "lpg": 47.63
     },
     "Aytemiz": {
      "benzin": 79.1,
@@ -809,7 +832,8 @@
      "motorin": 87.8
     },
     "Shell": {
-     "motorin": 91.0
+     "motorin": 87.8,
+     "lpg": 47.61
     },
     "Aytemiz": {
      "benzin": 78.95,
@@ -836,9 +860,9 @@
      "lpg": 46.79
     },
     "Shell": {
-     "motorin": 87.6,
+     "motorin": 85.9,
      "benzin": 78.9,
-     "lpg": 48.16
+     "lpg": 48.18
     },
     "Aytemiz": {
      "benzin": 78.9,
@@ -857,7 +881,8 @@
      "motorin": 87.6
     },
     "Shell": {
-     "motorin": 90.8
+     "motorin": 87.6,
+     "lpg": 48.16
     },
     "Aytemiz": {
      "benzin": 78.7,
@@ -884,9 +909,9 @@
      "lpg": 46.69
     },
     "Shell": {
-     "motorin": 87.8,
+     "motorin": 86.1,
      "benzin": 79.1,
-     "lpg": 48.93
+     "lpg": 48.95
     },
     "Aytemiz": {
      "benzin": 79.2,
@@ -905,7 +930,8 @@
      "motorin": 87.9
     },
     "Shell": {
-     "motorin": 91.0
+     "motorin": 87.8,
+     "lpg": 48.93
     },
     "Aytemiz": {
      "benzin": 78.9,
@@ -932,9 +958,9 @@
      "lpg": 46.4
     },
     "Shell": {
-     "motorin": 88.0,
+     "motorin": 86.2,
      "benzin": 79.3,
-     "lpg": 47.87
+     "lpg": 47.89
     },
     "Aytemiz": {
      "benzin": 79.3,
@@ -953,7 +979,8 @@
      "motorin": 88.0
     },
     "Shell": {
-     "motorin": 91.2
+     "motorin": 88.0,
+     "lpg": 47.87
     },
     "Aytemiz": {
      "benzin": 79.05,
@@ -980,9 +1007,9 @@
      "lpg": 47.56
     },
     "Shell": {
-     "motorin": 88.8,
-     "benzin": 79.9,
-     "lpg": 49.03
+     "motorin": 87.2,
+     "benzin": 80.1,
+     "lpg": 49.05
     },
     "Aytemiz": {
      "benzin": 80.0,
@@ -1001,7 +1028,9 @@
      "motorin": 88.8
     },
     "Shell": {
-     "motorin": 92.0
+     "motorin": 88.8,
+     "benzin": 79.9,
+     "lpg": 49.03
     },
     "Aytemiz": {
      "benzin": 79.76,
@@ -1028,9 +1057,9 @@
      "lpg": 46.6
     },
     "Shell": {
-     "motorin": 87.3,
-     "benzin": 78.6,
-     "lpg": 47.74
+     "motorin": 85.6,
+     "benzin": 78.7,
+     "lpg": 47.76
     },
     "Aytemiz": {
      "benzin": 78.6,
@@ -1049,7 +1078,9 @@
      "motorin": 87.3
     },
     "Shell": {
-     "motorin": 90.5
+     "motorin": 87.3,
+     "benzin": 78.6,
+     "lpg": 47.74
     },
     "Aytemiz": {
      "benzin": 78.42,
@@ -1076,9 +1107,9 @@
      "lpg": 47.11
     },
     "Shell": {
-     "motorin": 88.9,
-     "benzin": 80.1,
-     "lpg": 49.09
+     "motorin": 87.3,
+     "benzin": 80.3,
+     "lpg": 49.11
     },
     "Aytemiz": {
      "benzin": 80.2,
@@ -1097,7 +1128,9 @@
      "motorin": 89.0
     },
     "Shell": {
-     "motorin": 92.1
+     "motorin": 88.9,
+     "benzin": 80.1,
+     "lpg": 49.09
     },
     "Aytemiz": {
      "benzin": 79.91,
@@ -1124,9 +1157,9 @@
      "lpg": 47.99
     },
     "Shell": {
-     "lpg": 50.58,
-     "motorin": 88.2,
-     "benzin": 79.5
+     "lpg": 50.6,
+     "motorin": 86.5,
+     "benzin": 79.6
     },
     "Aytemiz": {
      "benzin": 79.5,
@@ -1145,7 +1178,9 @@
      "motorin": 88.3
     },
     "Shell": {
-     "motorin": 91.4
+     "lpg": 50.58,
+     "motorin": 88.2,
+     "benzin": 79.5
     },
     "Aytemiz": {
      "benzin": 79.3,
@@ -1172,9 +1207,9 @@
      "lpg": 47.69
     },
     "Shell": {
-     "motorin": 88.3,
-     "benzin": 79.5,
-     "lpg": 50.84
+     "motorin": 86.6,
+     "benzin": 79.6,
+     "lpg": 50.86
     },
     "Aytemiz": {
      "benzin": 79.5,
@@ -1193,7 +1228,9 @@
      "motorin": 88.3
     },
     "Shell": {
-     "motorin": 91.5
+     "motorin": 88.3,
+     "benzin": 79.5,
+     "lpg": 50.84
     },
     "Aytemiz": {
      "benzin": 79.35,
@@ -1220,9 +1257,9 @@
      "lpg": 46.0
     },
     "Shell": {
-     "motorin": 87.3,
+     "motorin": 85.5,
      "benzin": 78.7,
-     "lpg": 48.2
+     "lpg": 48.22
     },
     "Aytemiz": {
      "benzin": 78.8,
@@ -1241,7 +1278,8 @@
      "motorin": 87.3
     },
     "Shell": {
-     "motorin": 90.5
+     "motorin": 87.3,
+     "lpg": 48.2
     },
     "Aytemiz": {
      "benzin": 78.57,
@@ -1268,9 +1306,9 @@
      "lpg": 46.71
     },
     "Shell": {
-     "motorin": 88.1,
-     "benzin": 79.4,
-     "lpg": 47.04
+     "motorin": 86.5,
+     "benzin": 79.6,
+     "lpg": 47.06
     },
     "Aytemiz": {
      "benzin": 79.4,
@@ -1289,7 +1327,9 @@
      "motorin": 88.2
     },
     "Shell": {
-     "motorin": 91.3
+     "motorin": 88.1,
+     "benzin": 79.4,
+     "lpg": 47.04
     },
     "Aytemiz": {
      "benzin": 79.27,
@@ -1316,9 +1356,9 @@
      "lpg": 47.29
     },
     "Shell": {
-     "motorin": 88.0,
-     "benzin": 79.3,
-     "lpg": 48.04
+     "motorin": 86.3,
+     "benzin": 79.4,
+     "lpg": 48.06
     },
     "Aytemiz": {
      "benzin": 79.3,
@@ -1337,7 +1377,9 @@
      "motorin": 88.1
     },
     "Shell": {
-     "motorin": 91.2
+     "motorin": 88.0,
+     "benzin": 79.3,
+     "lpg": 48.04
     },
     "Aytemiz": {
      "benzin": 79.11,
@@ -1364,9 +1406,9 @@
      "lpg": 47.29
     },
     "Shell": {
-     "motorin": 88.0,
-     "benzin": 79.2,
-     "lpg": 48.45
+     "motorin": 86.3,
+     "benzin": 79.3,
+     "lpg": 48.47
     },
     "Aytemiz": {
      "benzin": 79.2,
@@ -1385,7 +1427,9 @@
      "motorin": 88.0
     },
     "Shell": {
-     "motorin": 91.2
+     "motorin": 88.0,
+     "benzin": 79.2,
+     "lpg": 48.45
     },
     "Aytemiz": {
      "benzin": 79.07,
@@ -1412,8 +1456,8 @@
      "lpg": 48.27
     },
     "Shell": {
-     "motorin": 88.9,
-     "benzin": 80.1
+     "motorin": 87.3,
+     "benzin": 80.3
     },
     "Aytemiz": {
      "benzin": 80.2,
@@ -1432,7 +1476,8 @@
      "motorin": 89.0
     },
     "Shell": {
-     "motorin": 92.1
+     "motorin": 88.9,
+     "benzin": 80.1
     },
     "Aytemiz": {
      "benzin": 79.92,
@@ -1459,9 +1504,9 @@
      "lpg": 46.81
     },
     "Shell": {
-     "motorin": 87.9,
-     "benzin": 79.2,
-     "lpg": 46.5
+     "motorin": 86.3,
+     "benzin": 79.4,
+     "lpg": 46.52
     },
     "Aytemiz": {
      "benzin": 79.2,
@@ -1480,7 +1525,9 @@
      "motorin": 88.0
     },
     "Shell": {
-     "motorin": 91.1
+     "motorin": 87.9,
+     "benzin": 79.2,
+     "lpg": 46.5
     },
     "Aytemiz": {
      "benzin": 79.03,
@@ -1507,9 +1554,9 @@
      "lpg": 46.6
     },
     "Shell": {
-     "motorin": 88.4,
+     "motorin": 86.6,
      "benzin": 79.6,
-     "lpg": 48.63
+     "lpg": 48.65
     },
     "Aytemiz": {
      "benzin": 79.6,
@@ -1528,7 +1575,8 @@
      "motorin": 88.4
     },
     "Shell": {
-     "motorin": 91.6
+     "motorin": 88.4,
+     "lpg": 48.63
     },
     "Aytemiz": {
      "benzin": 79.4,
@@ -1555,9 +1603,9 @@
      "lpg": 47.21
     },
     "Shell": {
-     "motorin": 88.0,
-     "benzin": 79.3,
-     "lpg": 48.16
+     "motorin": 86.4,
+     "benzin": 79.5,
+     "lpg": 48.18
     },
     "Aytemiz": {
      "benzin": 79.3,
@@ -1576,7 +1624,9 @@
      "motorin": 88.1
     },
     "Shell": {
-     "motorin": 91.2
+     "motorin": 88.0,
+     "benzin": 79.3,
+     "lpg": 48.16
     },
     "Aytemiz": {
      "benzin": 79.12,
@@ -1603,9 +1653,9 @@
      "lpg": 46.5
     },
     "Shell": {
-     "motorin": 86.1,
-     "benzin": 77.5,
-     "lpg": 47.34
+     "motorin": 84.4,
+     "benzin": 77.6,
+     "lpg": 47.36
     },
     "Aytemiz": {
      "benzin": 77.5,
@@ -1624,7 +1674,9 @@
      "motorin": 86.1
     },
     "Shell": {
-     "motorin": 89.3
+     "motorin": 86.1,
+     "benzin": 77.5,
+     "lpg": 47.34
     },
     "Aytemiz": {
      "benzin": 77.29,
@@ -1651,9 +1703,9 @@
      "lpg": 46.5
     },
     "Shell": {
-     "motorin": 87.5,
+     "motorin": 85.7,
      "benzin": 78.7,
-     "lpg": 47.3
+     "lpg": 47.32
     },
     "Aytemiz": {
      "benzin": 78.8,
@@ -1672,7 +1724,8 @@
      "motorin": 87.5
     },
     "Shell": {
-     "motorin": 90.7
+     "motorin": 87.5,
+     "lpg": 47.3
     },
     "Aytemiz": {
      "benzin": 78.58,
@@ -1699,9 +1752,9 @@
      "lpg": 47.59
     },
     "Shell": {
-     "motorin": 88.3,
-     "benzin": 79.5,
-     "lpg": 51.32
+     "motorin": 86.6,
+     "benzin": 79.6,
+     "lpg": 51.34
     },
     "Aytemiz": {
      "benzin": 79.6,
@@ -1720,7 +1773,9 @@
      "motorin": 88.4
     },
     "Shell": {
-     "motorin": 91.5
+     "motorin": 88.3,
+     "benzin": 79.5,
+     "lpg": 51.32
     },
     "Aytemiz": {
      "benzin": 79.36,
@@ -1747,9 +1802,9 @@
      "lpg": 47.29
     },
     "Shell": {
-     "motorin": 87.9,
+     "motorin": 86.2,
      "benzin": 79.2,
-     "lpg": 50.04
+     "lpg": 50.06
     },
     "Aytemiz": {
      "benzin": 79.2,
@@ -1768,7 +1823,8 @@
      "motorin": 87.9
     },
     "Shell": {
-     "motorin": 91.1
+     "motorin": 87.9,
+     "lpg": 50.04
     },
     "Aytemiz": {
      "benzin": 79.0,
@@ -1795,9 +1851,9 @@
      "lpg": 46.59
     },
     "Shell": {
-     "motorin": 88.2,
+     "motorin": 86.5,
      "benzin": 79.5,
-     "lpg": 48.27
+     "lpg": 48.29
     },
     "Aytemiz": {
      "benzin": 79.5,
@@ -1816,7 +1872,8 @@
      "motorin": 88.2
     },
     "Shell": {
-     "motorin": 91.4
+     "motorin": 88.2,
+     "lpg": 48.27
     },
     "Aytemiz": {
      "benzin": 79.3,
@@ -1843,9 +1900,9 @@
      "lpg": 46.5
     },
     "Shell": {
-     "motorin": 87.3,
-     "benzin": 78.6,
-     "lpg": 47.15
+     "motorin": 85.6,
+     "benzin": 78.7,
+     "lpg": 47.17
     },
     "Aytemiz": {
      "benzin": 78.6,
@@ -1864,7 +1921,9 @@
      "motorin": 87.3
     },
     "Shell": {
-     "motorin": 90.5
+     "motorin": 87.3,
+     "benzin": 78.6,
+     "lpg": 47.15
     },
     "Aytemiz": {
      "benzin": 78.41,
@@ -1891,9 +1950,9 @@
      "lpg": 46.49
     },
     "Shell": {
-     "motorin": 87.5,
+     "motorin": 85.8,
      "benzin": 78.8,
-     "lpg": 48.35
+     "lpg": 48.37
     },
     "Aytemiz": {
      "benzin": 78.8,
@@ -1912,7 +1971,8 @@
      "motorin": 87.5
     },
     "Shell": {
-     "motorin": 90.7
+     "motorin": 87.5,
+     "lpg": 48.35
     },
     "Aytemiz": {
      "benzin": 78.64,
@@ -1939,9 +1999,9 @@
      "lpg": 45.7
     },
     "Shell": {
-     "motorin": 86.4,
+     "motorin": 84.6,
      "benzin": 77.9,
-     "lpg": 46.89
+     "lpg": 46.91
     },
     "Aytemiz": {
      "benzin": 78.0,
@@ -1960,7 +2020,8 @@
      "motorin": 86.5
     },
     "Shell": {
-     "motorin": 89.6
+     "motorin": 86.4,
+     "lpg": 46.89
     },
     "Aytemiz": {
      "benzin": 77.74,
@@ -1987,9 +2048,9 @@
      "lpg": 46.59
     },
     "Shell": {
-     "motorin": 88.4,
+     "motorin": 86.7,
      "benzin": 79.5,
-     "lpg": 48.88
+     "lpg": 48.9
     },
     "Aytemiz": {
      "benzin": 79.6,
@@ -2008,7 +2069,8 @@
      "motorin": 88.4
     },
     "Shell": {
-     "motorin": 91.6
+     "motorin": 88.4,
+     "lpg": 48.88
     },
     "Aytemiz": {
      "benzin": 79.31,
@@ -2035,9 +2097,9 @@
      "lpg": 46.6
     },
     "Shell": {
-     "motorin": 88.0,
+     "motorin": 86.2,
      "benzin": 79.4,
-     "lpg": 47.87
+     "lpg": 47.89
     },
     "Aytemiz": {
      "benzin": 79.5,
@@ -2056,7 +2118,8 @@
      "motorin": 88.0
     },
     "Shell": {
-     "motorin": 91.2
+     "motorin": 88.0,
+     "lpg": 47.87
     },
     "Aytemiz": {
      "benzin": 79.25,
@@ -2083,9 +2146,9 @@
      "lpg": 47.07
     },
     "Shell": {
-     "motorin": 88.4,
-     "benzin": 79.7,
-     "lpg": 48.22
+     "motorin": 86.8,
+     "benzin": 79.9,
+     "lpg": 48.24
     },
     "Aytemiz": {
      "benzin": 79.7,
@@ -2104,7 +2167,9 @@
      "motorin": 88.5
     },
     "Shell": {
-     "motorin": 91.6
+     "motorin": 88.4,
+     "benzin": 79.7,
+     "lpg": 48.22
     },
     "Aytemiz": {
      "benzin": 79.47,
@@ -2131,9 +2196,9 @@
      "lpg": 46.5
     },
     "Shell": {
-     "motorin": 87.6,
+     "motorin": 85.8,
      "benzin": 78.8,
-     "lpg": 47.22
+     "lpg": 47.24
     },
     "Aytemiz": {
      "benzin": 78.9,
@@ -2152,7 +2217,8 @@
      "motorin": 87.6
     },
     "Shell": {
-     "motorin": 90.8
+     "motorin": 87.6,
+     "lpg": 47.22
     },
     "Aytemiz": {
      "benzin": 78.66,
@@ -2179,9 +2245,9 @@
      "lpg": 46.84
     },
     "Shell": {
-     "motorin": 88.2,
-     "benzin": 79.5,
-     "lpg": 47.02
+     "motorin": 86.6,
+     "benzin": 79.7,
+     "lpg": 47.04
     },
     "Aytemiz": {
      "benzin": 79.5,
@@ -2200,7 +2266,9 @@
      "motorin": 88.3
     },
     "Shell": {
-     "motorin": 91.4
+     "motorin": 88.2,
+     "benzin": 79.5,
+     "lpg": 47.02
     },
     "Aytemiz": {
      "benzin": 79.25,
@@ -2227,9 +2295,9 @@
      "lpg": 47.24
     },
     "Shell": {
-     "motorin": 88.8,
-     "benzin": 79.9,
-     "lpg": 49.27
+     "motorin": 87.2,
+     "benzin": 80.1,
+     "lpg": 49.29
     },
     "Aytemiz": {
      "benzin": 80.0,
@@ -2248,7 +2316,9 @@
      "motorin": 88.8
     },
     "Shell": {
-     "motorin": 92.0
+     "motorin": 88.8,
+     "benzin": 79.9,
+     "lpg": 49.27
     },
     "Aytemiz": {
      "benzin": 79.78,
@@ -2275,9 +2345,9 @@
      "lpg": 46.5
     },
     "Shell": {
-     "motorin": 88.1,
+     "motorin": 86.3,
      "benzin": 79.3,
-     "lpg": 48.8
+     "lpg": 48.82
     },
     "Aytemiz": {
      "benzin": 79.3,
@@ -2296,7 +2366,8 @@
      "motorin": 88.0
     },
     "Shell": {
-     "motorin": 91.3
+     "motorin": 88.1,
+     "lpg": 48.8
     },
     "Aytemiz": {
      "benzin": 79.06,
@@ -2323,9 +2394,9 @@
      "lpg": 47.58
     },
     "Shell": {
-     "motorin": 88.9,
-     "benzin": 80.1,
-     "lpg": 50.58
+     "motorin": 87.3,
+     "benzin": 80.3,
+     "lpg": 50.6
     },
     "Aytemiz": {
      "benzin": 80.1,
@@ -2344,7 +2415,9 @@
      "motorin": 88.9
     },
     "Shell": {
-     "motorin": 92.1
+     "motorin": 88.9,
+     "benzin": 80.1,
+     "lpg": 50.58
     },
     "Aytemiz": {
      "benzin": 79.91,
@@ -2371,9 +2444,9 @@
      "lpg": 46.59
     },
     "Shell": {
-     "motorin": 88.1,
+     "motorin": 86.4,
      "benzin": 79.4,
-     "lpg": 48.31
+     "lpg": 48.33
     },
     "Aytemiz": {
      "benzin": 79.4,
@@ -2392,7 +2465,8 @@
      "motorin": 88.1
     },
     "Shell": {
-     "motorin": 91.3
+     "motorin": 88.1,
+     "lpg": 48.31
     },
     "Aytemiz": {
      "benzin": 79.2,
@@ -2419,9 +2493,9 @@
      "lpg": 46.29
     },
     "Shell": {
-     "motorin": 88.0,
-     "benzin": 79.3,
-     "lpg": 47.39
+     "motorin": 86.4,
+     "benzin": 79.5,
+     "lpg": 47.41
     },
     "Aytemiz": {
      "benzin": 79.3,
@@ -2440,7 +2514,9 @@
      "motorin": 88.1
     },
     "Shell": {
-     "motorin": 91.2
+     "motorin": 88.0,
+     "benzin": 79.3,
+     "lpg": 47.39
     },
     "Aytemiz": {
      "benzin": 79.12,
@@ -2467,9 +2543,9 @@
      "lpg": 46.89
     },
     "Shell": {
-     "motorin": 87.8,
-     "benzin": 79.1,
-     "lpg": 48.01
+     "motorin": 86.1,
+     "benzin": 79.2,
+     "lpg": 48.03
     },
     "Aytemiz": {
      "benzin": 79.1,
@@ -2488,7 +2564,9 @@
      "motorin": 87.8
     },
     "Shell": {
-     "motorin": 91.0
+     "motorin": 87.8,
+     "benzin": 79.1,
+     "lpg": 48.01
     },
     "Aytemiz": {
      "benzin": 78.91,
@@ -2515,9 +2593,9 @@
      "lpg": 47.29
     },
     "Shell": {
-     "motorin": 88.0,
-     "benzin": 79.2,
-     "lpg": 49.29
+     "motorin": 86.3,
+     "benzin": 79.3,
+     "lpg": 49.31
     },
     "Aytemiz": {
      "benzin": 79.2,
@@ -2536,7 +2614,9 @@
      "motorin": 88.0
     },
     "Shell": {
-     "motorin": 91.2
+     "motorin": 88.0,
+     "benzin": 79.2,
+     "lpg": 49.29
     },
     "Aytemiz": {
      "benzin": 79.05,
@@ -2563,9 +2643,9 @@
      "lpg": 45.8
     },
     "Shell": {
-     "motorin": 86.7,
+     "motorin": 84.9,
      "benzin": 78.2,
-     "lpg": 46.99
+     "lpg": 47.01
     },
     "Aytemiz": {
      "benzin": 78.3,
@@ -2584,7 +2664,8 @@
      "motorin": 86.8
     },
     "Shell": {
-     "motorin": 89.9
+     "motorin": 86.7,
+     "lpg": 46.99
     },
     "Aytemiz": {
      "benzin": 78.06,
@@ -2611,9 +2692,9 @@
      "lpg": 46.89
     },
     "Shell": {
-     "motorin": 87.8,
-     "benzin": 79.1,
-     "lpg": 48.0
+     "motorin": 86.1,
+     "benzin": 79.2,
+     "lpg": 48.02
     },
     "Aytemiz": {
      "benzin": 79.1,
@@ -2632,7 +2713,9 @@
      "motorin": 87.8
     },
     "Shell": {
-     "motorin": 91.0
+     "motorin": 87.8,
+     "benzin": 79.1,
+     "lpg": 48.0
     },
     "Aytemiz": {
      "benzin": 78.88,
@@ -2659,9 +2742,9 @@
      "lpg": 47.34
     },
     "Shell": {
-     "motorin": 88.8,
-     "benzin": 80.0,
-     "lpg": 48.95
+     "motorin": 87.4,
+     "benzin": 80.2,
+     "lpg": 48.97
     },
     "Aytemiz": {
      "benzin": 80.0,
@@ -2680,7 +2763,9 @@
      "motorin": 88.8
     },
     "Shell": {
-     "motorin": 92.0
+     "motorin": 88.8,
+     "benzin": 80.0,
+     "lpg": 48.95
     },
     "Aytemiz": {
      "benzin": 79.81,
@@ -2707,9 +2792,9 @@
      "lpg": 47.19
     },
     "Shell": {
-     "motorin": 87.8,
-     "benzin": 79.2,
-     "lpg": 48.58
+     "motorin": 86.1,
+     "benzin": 79.3,
+     "lpg": 48.6
     },
     "Aytemiz": {
      "benzin": 79.1,
@@ -2728,7 +2813,9 @@
      "motorin": 87.8
     },
     "Shell": {
-     "motorin": 91.0
+     "motorin": 87.8,
+     "benzin": 79.2,
+     "lpg": 48.58
     },
     "Aytemiz": {
      "benzin": 78.94,
@@ -2755,9 +2842,9 @@
      "lpg": 46.99
     },
     "Shell": {
-     "motorin": 88.2,
-     "benzin": 79.5,
-     "lpg": 49.89
+     "motorin": 86.5,
+     "benzin": 79.6,
+     "lpg": 49.91
     },
     "Aytemiz": {
      "benzin": 79.5,
@@ -2776,7 +2863,9 @@
      "motorin": 88.2
     },
     "Shell": {
-     "motorin": 91.4
+     "motorin": 88.2,
+     "benzin": 79.5,
+     "lpg": 49.89
     },
     "Aytemiz": {
      "benzin": 79.3,
@@ -2803,9 +2892,9 @@
      "lpg": 46.4
     },
     "Shell": {
-     "motorin": 86.9,
-     "benzin": 78.2,
-     "lpg": 47.37
+     "motorin": 85.2,
+     "benzin": 78.3,
+     "lpg": 47.39
     },
     "Aytemiz": {
      "benzin": 78.2,
@@ -2824,7 +2913,9 @@
      "motorin": 86.9
     },
     "Shell": {
-     "motorin": 90.1
+     "motorin": 86.9,
+     "benzin": 78.2,
+     "lpg": 47.37
     },
     "Aytemiz": {
      "benzin": 78.01,
@@ -2851,9 +2942,9 @@
      "lpg": 47.29
     },
     "Shell": {
-     "motorin": 87.8,
-     "benzin": 79.1,
-     "lpg": 48.39
+     "motorin": 86.1,
+     "benzin": 79.2,
+     "lpg": 48.41
     },
     "Aytemiz": {
      "benzin": 79.1,
@@ -2872,7 +2963,9 @@
      "motorin": 87.8
     },
     "Shell": {
-     "motorin": 91.0
+     "motorin": 87.8,
+     "benzin": 79.1,
+     "lpg": 48.39
     },
     "Aytemiz": {
      "benzin": 78.94,
@@ -2899,9 +2992,9 @@
      "lpg": 47.29
     },
     "Shell": {
-     "motorin": 88.0,
-     "benzin": 79.2,
-     "lpg": 49.36
+     "motorin": 86.3,
+     "benzin": 79.3,
+     "lpg": 49.38
     },
     "Aytemiz": {
      "benzin": 79.2,
@@ -2920,7 +3013,9 @@
      "motorin": 88.0
     },
     "Shell": {
-     "motorin": 91.2
+     "motorin": 88.0,
+     "benzin": 79.2,
+     "lpg": 49.36
     },
     "Aytemiz": {
      "benzin": 79.04,
@@ -2947,9 +3042,9 @@
      "lpg": 48.01
     },
     "Shell": {
-     "motorin": 88.8,
+     "motorin": 87.4,
      "benzin": 80.1,
-     "lpg": 49.42
+     "lpg": 49.44
     },
     "Aytemiz": {
      "benzin": 80.1,
@@ -2968,7 +3063,8 @@
      "motorin": 88.9
     },
     "Shell": {
-     "motorin": 92.0
+     "motorin": 88.8,
+     "lpg": 49.42
     },
     "Aytemiz": {
      "benzin": 79.89,
@@ -2995,9 +3091,9 @@
      "lpg": 47.09
     },
     "Shell": {
-     "motorin": 88.4,
-     "benzin": 79.6,
-     "lpg": 48.19
+     "motorin": 86.8,
+     "benzin": 79.8,
+     "lpg": 48.21
     },
     "Aytemiz": {
      "benzin": 79.6,
@@ -3016,7 +3112,9 @@
      "motorin": 88.4
     },
     "Shell": {
-     "motorin": 91.6
+     "motorin": 88.4,
+     "benzin": 79.6,
+     "lpg": 48.19
     },
     "Aytemiz": {
      "benzin": 79.45,
@@ -3043,9 +3141,9 @@
      "lpg": 46.6
     },
     "Shell": {
-     "motorin": 88.0,
+     "motorin": 86.2,
      "benzin": 79.3,
-     "lpg": 47.59
+     "lpg": 47.61
     },
     "Aytemiz": {
      "benzin": 79.3,
@@ -3064,7 +3162,8 @@
      "motorin": 88.0
     },
     "Shell": {
-     "motorin": 91.2
+     "motorin": 88.0,
+     "lpg": 47.59
     },
     "Aytemiz": {
      "benzin": 79.06,
@@ -3091,9 +3190,9 @@
      "lpg": 47.61
     },
     "Shell": {
-     "motorin": 88.8,
-     "benzin": 80.1,
-     "lpg": 51.31
+     "motorin": 87.2,
+     "benzin": 80.3,
+     "lpg": 51.33
     },
     "Aytemiz": {
      "benzin": 80.1,
@@ -3112,7 +3211,9 @@
      "motorin": 88.9
     },
     "Shell": {
-     "motorin": 92.0
+     "motorin": 88.8,
+     "benzin": 80.1,
+     "lpg": 51.31
     },
     "Aytemiz": {
      "benzin": 79.88,
@@ -3139,9 +3240,9 @@
      "lpg": 46.69
     },
     "Shell": {
-     "motorin": 87.9,
+     "motorin": 86.2,
      "benzin": 79.1,
-     "lpg": 50.05
+     "lpg": 50.07
     },
     "Aytemiz": {
      "benzin": 79.2,
@@ -3160,7 +3261,8 @@
      "motorin": 87.9
     },
     "Shell": {
-     "motorin": 91.1
+     "motorin": 87.9,
+     "lpg": 50.05
     },
     "Aytemiz": {
      "benzin": 78.98,
@@ -3187,9 +3289,9 @@
      "lpg": 46.59
     },
     "Shell": {
-     "motorin": 87.2,
+     "motorin": 85.4,
      "benzin": 78.7,
-     "lpg": 47.88
+     "lpg": 47.9
     },
     "Aytemiz": {
      "benzin": 78.8,
@@ -3208,7 +3310,8 @@
      "motorin": 87.3
     },
     "Shell": {
-     "motorin": 90.4
+     "motorin": 87.2,
+     "lpg": 47.88
     },
     "Aytemiz": {
      "benzin": 78.57,
@@ -3235,9 +3338,9 @@
      "lpg": 46.59
     },
     "Shell": {
-     "motorin": 88.1,
+     "motorin": 86.4,
      "benzin": 79.4,
-     "lpg": 48.15
+     "lpg": 48.17
     },
     "Aytemiz": {
      "benzin": 79.4,
@@ -3256,7 +3359,8 @@
      "motorin": 88.2
     },
     "Shell": {
-     "motorin": 91.3
+     "motorin": 88.1,
+     "lpg": 48.15
     },
     "Aytemiz": {
      "benzin": 79.2,
@@ -3283,9 +3387,9 @@
      "lpg": 47.79
     },
     "Shell": {
-     "motorin": 88.0,
-     "benzin": 79.3,
-     "lpg": 49.15
+     "motorin": 86.3,
+     "benzin": 79.4,
+     "lpg": 49.17
     },
     "Aytemiz": {
      "benzin": 79.4,
@@ -3304,7 +3408,9 @@
      "motorin": 88.2
     },
     "Shell": {
-     "motorin": 91.2
+     "motorin": 88.0,
+     "benzin": 79.3,
+     "lpg": 49.15
     },
     "Aytemiz": {
      "benzin": 79.06,
@@ -3331,9 +3437,9 @@
      "lpg": 47.11
     },
     "Shell": {
-     "motorin": 88.1,
-     "benzin": 79.4,
-     "lpg": 47.89
+     "motorin": 86.5,
+     "benzin": 79.6,
+     "lpg": 47.91
     },
     "Aytemiz": {
      "benzin": 79.4,
@@ -3352,7 +3458,9 @@
      "motorin": 88.2
     },
     "Shell": {
-     "motorin": 91.3
+     "motorin": 88.1,
+     "benzin": 79.4,
+     "lpg": 47.89
     },
     "Aytemiz": {
      "benzin": 79.18,
@@ -3379,9 +3487,9 @@
      "lpg": 46.49
     },
     "Shell": {
-     "motorin": 87.5,
+     "motorin": 85.8,
      "benzin": 78.8,
-     "lpg": 47.44
+     "lpg": 47.46
     },
     "Aytemiz": {
      "benzin": 78.8,
@@ -3400,7 +3508,8 @@
      "motorin": 87.5
     },
     "Shell": {
-     "motorin": 90.7
+     "motorin": 87.5,
+     "lpg": 47.44
     },
     "Aytemiz": {
      "benzin": 78.6,
@@ -3427,9 +3536,9 @@
      "lpg": 47.44
     },
     "Shell": {
-     "motorin": 88.8,
-     "benzin": 79.9,
-     "lpg": 49.12
+     "motorin": 87.2,
+     "benzin": 80.1,
+     "lpg": 49.14
     },
     "Aytemiz": {
      "benzin": 80.0,
@@ -3448,7 +3557,9 @@
      "motorin": 88.8
     },
     "Shell": {
-     "motorin": 92.0
+     "motorin": 88.8,
+     "benzin": 79.9,
+     "lpg": 49.12
     },
     "Aytemiz": {
      "benzin": 79.77,
@@ -3475,9 +3586,9 @@
      "lpg": 47.65
     },
     "Shell": {
-     "motorin": 88.9,
-     "benzin": 80.0,
-     "lpg": 49.99
+     "motorin": 87.3,
+     "benzin": 80.2,
+     "lpg": 50.01
     },
     "Aytemiz": {
      "benzin": 80.1,
@@ -3496,7 +3607,9 @@
      "motorin": 88.9
     },
     "Shell": {
-     "motorin": 92.1
+     "motorin": 88.9,
+     "benzin": 80.0,
+     "lpg": 49.99
     },
     "Aytemiz": {
      "benzin": 79.89,
@@ -3523,9 +3636,9 @@
      "lpg": 46.49
     },
     "Shell": {
-     "motorin": 87.3,
+     "motorin": 85.5,
      "benzin": 78.8,
-     "lpg": 48.09
+     "lpg": 48.11
     },
     "Aytemiz": {
      "benzin": 79.0,
@@ -3544,7 +3657,8 @@
      "motorin": 87.5
     },
     "Shell": {
-     "motorin": 90.5
+     "motorin": 87.3,
+     "lpg": 48.09
     },
     "Aytemiz": {
      "benzin": 78.61,
@@ -3571,9 +3685,9 @@
      "lpg": 47.49
     },
     "Shell": {
-     "motorin": 88.3,
-     "benzin": 79.5,
-     "lpg": 51.37
+     "motorin": 86.6,
+     "benzin": 79.6,
+     "lpg": 51.39
     },
     "Aytemiz": {
      "benzin": 79.6,
@@ -3592,7 +3706,9 @@
      "motorin": 88.4
     },
     "Shell": {
-     "motorin": 91.5
+     "motorin": 88.3,
+     "benzin": 79.5,
+     "lpg": 51.37
     },
     "Aytemiz": {
      "benzin": 79.36,
@@ -3619,9 +3735,9 @@
      "lpg": 48.49
     },
     "Shell": {
-     "motorin": 88.7,
-     "benzin": 80.1,
-     "lpg": 52.0
+     "motorin": 87.0,
+     "benzin": 80.2,
+     "lpg": 52.02
     },
     "Aytemiz": {
      "benzin": 80.1,
@@ -3640,7 +3756,9 @@
      "motorin": 88.9
     },
     "Shell": {
-     "motorin": 91.9
+     "motorin": 88.7,
+     "benzin": 80.1,
+     "lpg": 52.0
     },
     "Aytemiz": {
      "benzin": 79.84,
@@ -3667,9 +3785,9 @@
      "lpg": 45.8
     },
     "Shell": {
-     "motorin": 86.7,
+     "motorin": 84.9,
      "benzin": 78.2,
-     "lpg": 46.52
+     "lpg": 46.54
     },
     "Aytemiz": {
      "benzin": 78.3,
@@ -3688,7 +3806,8 @@
      "motorin": 86.8
     },
     "Shell": {
-     "motorin": 89.9
+     "motorin": 86.7,
+     "lpg": 46.52
     },
     "Aytemiz": {
      "benzin": 78.02,
@@ -3715,9 +3834,9 @@
      "lpg": 46.29
     },
     "Shell": {
-     "motorin": 87.3,
+     "motorin": 85.5,
      "benzin": 78.8,
-     "lpg": 47.59
+     "lpg": 47.61
     },
     "Aytemiz": {
      "benzin": 79.0,
@@ -3736,7 +3855,8 @@
      "motorin": 87.5
     },
     "Shell": {
-     "motorin": 90.5
+     "motorin": 87.3,
+     "lpg": 47.59
     },
     "Aytemiz": {
      "benzin": 78.63,
@@ -3763,9 +3883,9 @@
      "lpg": 47.11
     },
     "Shell": {
-     "motorin": 87.9,
-     "benzin": 79.2,
-     "lpg": 46.6
+     "motorin": 86.3,
+     "benzin": 79.4,
+     "lpg": 46.62
     },
     "Aytemiz": {
      "benzin": 79.2,
@@ -3784,7 +3904,9 @@
      "motorin": 88.0
     },
     "Shell": {
-     "motorin": 91.1
+     "motorin": 87.9,
+     "benzin": 79.2,
+     "lpg": 46.6
     },
     "Aytemiz": {
      "benzin": 79.0,
@@ -3811,9 +3933,9 @@
      "lpg": 47.34
     },
     "Shell": {
-     "motorin": 87.9,
-     "benzin": 79.2,
-     "lpg": 45.05
+     "motorin": 86.3,
+     "benzin": 79.4,
+     "lpg": 45.07
     },
     "Aytemiz": {
      "benzin": 79.2,
@@ -3832,7 +3954,9 @@
      "motorin": 88.0
     },
     "Shell": {
-     "motorin": 91.1
+     "motorin": 87.9,
+     "benzin": 79.2,
+     "lpg": 45.05
     },
     "Aytemiz": {
      "benzin": 79.01,
@@ -3859,9 +3983,9 @@
      "lpg": 46.29
     },
     "Shell": {
-     "motorin": 86.9,
+     "motorin": 85.1,
      "benzin": 78.4,
-     "lpg": 46.82
+     "lpg": 46.84
     },
     "Aytemiz": {
      "benzin": 78.5,
@@ -3880,7 +4004,8 @@
      "motorin": 87.0
     },
     "Shell": {
-     "motorin": 90.1
+     "motorin": 86.9,
+     "lpg": 46.82
     },
     "Aytemiz": {
      "benzin": 78.22,
